@@ -1,0 +1,20 @@
+# Only the text files that define the mod are tracked.
+# Binary assets stay on disk (~3 GB) and are restored from the original 7z.
+
+# Asset folders
+module/Textures/
+module/Resource/
+module/SceneObj/
+module/Sounds/
+module/Music/
+
+# Binary files anywhere inside the module
+*.wav
+*.dds
+*.bmp
+*.fxo
+*.fx
+*.dll
+*.pp
+*.h
+Thumbs.db

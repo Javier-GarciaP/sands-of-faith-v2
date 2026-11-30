@@ -1,0 +1,208 @@
+p_zendar|Zendar
+p_town_1|Trípoli
+p_town_2|Archas
+p_town_3|Heraclea
+p_town_4|Acre
+p_town_5|Tarso
+p_town_6|Jerusalén
+p_town_7|Tiro
+p_town_8|Antioquía
+p_town_9|Albara
+p_town_10|El Cairo
+p_town_11|Laodicea
+p_town_12|Tortosa
+p_town_13|Edesa
+p_town_14|Tanta
+p_town_15|Seleucia
+p_town_16|Jaffa
+p_town_17|Tanis
+p_town_18|Alejandría
+p_town_19|Damasco
+p_town_20|Adratum
+p_town_21|Homs
+p_town_22|Raqqa
+p_castle_1|Mamistra
+p_castle_2|Avaris
+p_castle_3|Gibellum
+p_castle_4|Saint Simeon
+p_castle_5|Gibelet
+p_castle_6|Montreal
+p_castle_7|Sais
+p_castle_8|Sitsia
+p_castle_9|Zerdan
+p_castle_10|Chastel Rouge
+p_castle_11|Krak des Chevaliers
+p_castle_12|Margat
+p_castle_13|Ibelín
+p_castle_14|Ravendah
+p_castle_15|Alejandreta
+p_castle_16|Cesarea Bizancio
+p_castle_17|Al Suways
+p_castle_18|Marrask
+p_castle_19|Marra
+p_castle_20|Alia
+p_castle_21|Iconium
+p_castle_22|Peluse
+p_castle_23|Kerak
+p_castle_24|Banias
+p_castle_25|Gaza
+p_castle_26|Ascalón
+p_castle_27|Sidón
+p_castle_28|Adana
+p_castle_29|Apamea
+p_castle_30|Damieta
+p_castle_31|Arsuf
+p_castle_32|Mons Ferrandus
+p_castle_33|Urfa
+p_castle_34|Beirut
+p_castle_35|Cesarea
+p_castle_36|Batroun
+p_castle_37|Melitene
+p_castle_38|Al Arish
+p_castle_39|Bakras Kalesi
+p_castle_40|Heliópolis
+p_castle_41|Assalt
+p_castle_42|Manby
+p_castle_43|Harran
+p_castle_44|Baalbek
+p_castle_45|Aleppo
+p_castle_46|Hama
+p_castle_47|Coris
+p_castle_48|Bostra
+p_castle_49|Khanzad
+p_castle_50|Ben Wordan
+p_castle_51|Beaufort
+p_castle_52|Masyaf
+p_castle_53|Qala'At Ibn Maan
+p_village_1|Imbarus
+p_village_2|Baris
+p_village_3|Slinfah
+p_village_4|Al Annazagh
+p_village_5|Saffuriya
+p_village_6|Eilat
+p_village_7|Abu Qir
+p_village_8|Al Hamidiyah
+p_village_9|Al Rawda
+p_village_10|Zaidal
+p_village_11|Fairouzeh
+p_village_12|Rabia
+p_village_13|Al Sisiniyah
+p_village_14|Kafr Qasim
+p_village_15|Doliche
+p_village_16|Serjilla
+p_village_17|Beni Suef
+p_village_18|Zeugma
+p_village_19|Arwad
+p_village_20|Dairut
+p_village_21|Anazarbus
+p_village_22|Baltim
+p_village_23|Dana
+p_village_24|Inkhil
+p_village_25|Al Tina
+p_village_26|Abu Kabir
+p_village_27|Al Bassa
+p_village_28|Lamotis
+p_village_29|Sadad
+p_village_30|Abu Mena
+p_village_31|Kafr Bara
+p_village_32|Marmarita
+p_village_33|Al Sawda
+p_village_34|Baadba
+p_village_35|Kafr Lam
+p_village_36|El Ahmar
+p_village_37|Al Mashayekh
+p_village_38|Biyala
+p_village_39|Eleusa
+p_village_40|Aga
+p_village_41|Amman
+p_village_42|Al Bardah
+p_village_43|Dahuk
+p_village_44|Kasarnaba
+p_village_45|Al Helu
+p_village_46|Al Qadmus
+p_village_47|Al Qamsiyah
+p_village_48|Az Zarqa
+p_village_49|Al Qusayr
+p_village_50|Zweitina
+p_village_51|Al Huwash
+p_village_52|Bodai
+p_village_53|Flaoui
+p_village_54|Jasim
+p_village_55|Kafr Shams
+p_village_56|Al Hirak
+p_village_57|Al Fakiha
+p_village_58|Ras Baalbek
+p_village_59|Al Labweh
+p_village_60|Al Sukhnah
+p_village_61|Tal Afar
+p_village_62|Tel Keppe
+p_village_63|Baiji
+p_village_64|Erbil
+p_village_65|Kirkuk
+p_village_66|Halabja
+p_village_67|Tella d'Mauzalath
+p_village_68|Serug
+p_village_69|Resh Ayna
+p_village_70|Mosul
+p_village_71|Samosata
+p_village_72|Kessab
+p_village_73|Calanthea
+p_village_74|Abu Ghosh
+p_village_75|Al Basha
+p_village_76|Nagidu
+p_village_77|Ain Sukhna
+p_village_78|Abu Zenima
+p_village_79|Bilbeis
+p_village_80|Akhmim
+p_village_81|El Balyana
+p_village_82|Agami
+p_village_83|Abu Hummus
+p_village_84|Abnub
+p_village_85|Al Qaryatayn
+p_village_86|Al Qa'im
+p_village_87|Hatra
+p_village_88|Al Burj
+p_village_89|Damanhur
+p_village_90|Dahab
+p_village_91|Ein Naqquba
+p_village_92|Ein Rafa
+p_village_93|Sinjil
+p_village_94|Nazaret
+p_village_95|Al Salt
+p_village_96|Russeifa
+p_village_97|Arbella
+p_village_98|Al Birwa
+p_village_99|Da'el
+p_village_100|Khabab
+p_village_101|Burraq
+p_village_102|Al Jawlan
+p_village_103|Al Damun
+p_village_104|Asyut
+p_village_105|Atfih
+p_village_106|Mopsuestia
+p_village_107|Holmi
+p_village_108|Douris
+p_village_109|Zahle
+p_village_110|Al Harra
+p_salt_mine|Mina de sal
+p_four_ways_inn|Posada 'Las cuatro direcciones'
+p_test_scene|escenario de prueba
+p_battlefields|Campos de batalla
+p_dhorak_keep|Fuerte Dhorak
+p_training_ground|Campo de entrenamiento
+p_training_ground_1|Campo de entrenamiento
+p_training_ground_2|Campo de entrenamiento
+p_training_ground_3|Campo de entrenamiento
+p_training_ground_4|Campo de entrenamiento
+p_training_ground_5|Campo de entrenamiento
+p_outpost_1|Puesto avanzado
+p_outpost_2|Puesto avanzado
+p_fort|Fuerte
+p_ship_raider_spawn_point_1|el océano
+p_steppe_bandit_spawn_point|las estepas
+p_taiga_bandit_spawn_point|la tundra
+p_forest_bandit_spawn_point|los bosques
+p_mountain_bandit_spawn_point|las tierras altas
+p_sea_raider_spawn_point_1|la costa
+p_sea_raider_spawn_point_2|la costa
+p_desert_bandit_spawn_point|los desiertos

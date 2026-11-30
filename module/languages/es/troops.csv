@@ -1,0 +1,1388 @@
+trp_multiplayer_profile_troop_male|perfil tropa multijugador hombre
+trp_multiplayer_profile_troop_male_pl|perfil tropa multijugador hombre
+trp_multiplayer_profile_troop_female|perfil tropa multijugador mujer
+trp_multiplayer_profile_troop_female_pl|perfil tropa multijugador mujer
+trp_temp_troop|Tropa temporal
+trp_temp_troop_pl|Tropa temporal
+trp_find_item_cheat|encontrar objeto trampa
+trp_find_item_cheat_pl|encontrar objeto trampa
+trp_random_town_sequence|Secuencia al azar de la ciudad
+trp_random_town_sequence_pl|Secuencia al azar de la ciudad
+trp_tournament_participants|Participantes del torneo
+trp_tournament_participants_pl|Participantes del torneo
+trp_tutorial_maceman|Macero
+trp_tutorial_maceman_pl|Macero
+trp_tutorial_archer|Arquero
+trp_tutorial_archer_pl|Arquero
+trp_tutorial_swordsman|Espadachín
+trp_tutorial_swordsman_pl|Espadachines
+trp_novice_fighter|Luchador novicio
+trp_novice_fighter_pl|Luchadores novicios
+trp_regular_fighter|Luchador con experiencia
+trp_regular_fighter_pl|Luchadores con experiencia
+trp_veteran_fighter|Luchador veterano
+trp_veteran_fighter_pl|Luchadores veteranos
+trp_champion_fighter|Luchador campeón
+trp_champion_fighter_pl|Luchadores campeones
+trp_arena_training_fighter_1|Luchador novicio
+trp_arena_training_fighter_1_pl|Luchadores novicios
+trp_arena_training_fighter_2|Luchador novicio
+trp_arena_training_fighter_2_pl|Luchadores novicios
+trp_arena_training_fighter_3|Luchador con experiencia
+trp_arena_training_fighter_3_pl|Luchadores con experiencia
+trp_arena_training_fighter_4|Luchador con experiencia
+trp_arena_training_fighter_4_pl|Luchadores con experiencia
+trp_arena_training_fighter_5|Luchador con experiencia
+trp_arena_training_fighter_5_pl|Luchadores con experiencia
+trp_arena_training_fighter_6|Luchador veterano
+trp_arena_training_fighter_6_pl|Luchadores veteranos
+trp_arena_training_fighter_7|Luchador veterano
+trp_arena_training_fighter_7_pl|Luchadores veteranos
+trp_arena_training_fighter_8|Luchador veterano
+trp_arena_training_fighter_8_pl|Luchadores veteranos
+trp_arena_training_fighter_9|Luchador campeón
+trp_arena_training_fighter_9_pl|Luchadores campeones
+trp_arena_training_fighter_10|Luchador campeón
+trp_arena_training_fighter_10_pl|Luchadores campeones
+trp_cattle|Ganado
+trp_cattle_pl|Ganado
+trp_farmer|Granjero
+trp_farmer_pl|Granjeros
+trp_townsman|Ciudadano
+trp_townsman_pl|Ciudadanos
+trp_refugee|Refugiado
+trp_refugee_pl|Refugiados
+trp_peasant_woman|Campesina
+trp_peasant_woman_pl|Campesinas
+trp_follower_woman|Seguidora del campamento
+trp_follower_woman_pl|Seguidoras del campamento
+trp_hunter_woman|Cazadora
+trp_hunter_woman_pl|Cazadoras
+trp_watchman|Vigilante
+trp_watchman_pl|Vigilantes
+trp_caravan_guard|Guardia de caravanas
+trp_caravan_guard_pl|Guardias de caravanas
+trp_mercenary_swordsman|Mercenario de Infantería
+trp_mercenary_swordsman_pl|Mercenarios de Infantería
+trp_hired_blade|Guardia mercenario
+trp_hired_blade_pl|Guardias mercenarios
+trp_mercenary_crossbowman|Arquero mercenario
+trp_mercenary_crossbowman_pl|Arqueros mercenarios
+trp_mercenary_horseman|Guardia armado de caravana
+trp_mercenary_horseman_pl|Guardias armados de caravana
+trp_mercenary_cavalry|Jinete mercenario
+trp_mercenary_cavalry_pl|Jinetes mercenarios
+trp_manhunter|Turcopolo
+trp_manhunter_pl|Turcopolos
+trp_slave_driver|Turcopolo curtido
+trp_slave_driver_pl|Turcopolos curtidos
+trp_slave_hunter|Turcopolo veterano
+trp_slave_hunter_pl|Turcopolos veteranos
+trp_mercenaries_end|fin mercenario
+trp_mercenaries_end_pl|fin mercenarios
+trp_jerusalem_militia|Peregrino armado de Jerusalén
+trp_jerusalem_militia_pl|Peregrinos armados de Jerusalén
+trp_jerusalem_footman|Soldado de a pie de Jerusalén
+trp_jerusalem_footman_pl|Soldados de a pie de Jerusalén
+trp_jerusalem_infantry|Infantería de Jerusalén
+trp_jerusalem_infantry_pl|Infantería de Jerusalén
+trp_jerusalem_sergeant|Sargento de Jerusalén
+trp_jerusalem_sergeant_pl|Sargentos de Jerusalén
+trp_jerusalem_crossbowman|Ballestero de Jerusalén
+trp_jerusalem_crossbowman_pl|Ballesteros de Jerusalén
+trp_jerusalem_veteran_crossbowman|Ballestero de Jerusalén veterano
+trp_jerusalem_veteran_crossbowman_pl|Ballesteros de Jerusalén veteranos
+trp_jerusalem_squire|Caballero
+trp_jerusalem_squire_pl|Caballeros
+trp_jerusalem_knight|Caballero de Jerusalén
+trp_jerusalem_knight_pl|Caballeros de Jerusalén
+trp_swadian_messenger|Mensajero de Jerusalén
+trp_swadian_messenger_pl|Mensajeros de Jerusalén
+trp_swadian_deserter|Desertor de Jerusalén
+trp_swadian_deserter_pl|Desertores de Jerusalén
+trp_swadian_prison_guard|Guardia del castillo
+trp_swadian_prison_guard_pl|Guardias del castillo
+trp_swadian_castle_guard|Guardia del castillo
+trp_swadian_castle_guard_pl|Guardias del castillo
+trp_swadian_paladin|Guardia de camello de Jerusalén
+trp_swadian_paladin_pl|Guardias de camello de Jerusalén
+trp_swadian_priest|Guardia de Palacio de Jerusalén
+trp_swadian_priest_pl|Guardias de Palacio de Jerusalén
+trp_antioch_militia|Peregrino armado de Antioquía
+trp_antioch_militia_pl|Peregrinos armados de Antioquía
+trp_antioch_footman|Soldado de a pie de Antioquía
+trp_antioch_footman_pl|Soldados de a pie de Antioquía
+trp_antioch_infantry|Infantería de Antioquía
+trp_antioch_infantry_pl|Infantería de Antioquía
+trp_antioch_sergeant|Sargento de Antioquía
+trp_antioch_sergeant_pl|Sargentos de Antioquía
+trp_antioch_crossbowman|Ballestero de Antioquía
+trp_antioch_crossbowman_pl|Ballesteros de Antioquía
+trp_antioch_veteran_crossbowman|Ballestero de Antioquía veterano
+trp_antioch_veteran_crossbowman_pl|Ballesteros de Antioquía veteranos
+trp_antioch_squire|Caballero
+trp_antioch_squire_pl|Caballeros
+trp_antioch_knight|Caballero de Antioquía
+trp_antioch_knight_pl|Caballeros de Antioquía
+trp_vaegir_messenger|Mensajero de Antioquía
+trp_vaegir_messenger_pl|Mensajeros de Antioquía
+trp_vaegir_deserter|Desertor de Antioquía
+trp_vaegir_deserter_pl|Desertores de Antioquía
+trp_vaegir_prison_guard|Guardia del castillo
+trp_vaegir_prison_guard_pl|Guardias del castillo
+trp_vaegir_castle_guard|Guardia del castillo
+trp_vaegir_castle_guard_pl|Guardias del castillo
+trp_vaegir_ivory_sentinel|Caballero normando de Antioquía
+trp_vaegir_ivory_sentinel_pl|Caballeros normandos de Antioquía
+trp_vaegir_knyaz|Caballero desmontado de Antioquía
+trp_vaegir_knyaz_pl|Caballeros desmontados de Antioquía
+trp_seljuk_militia|Miliciano selyúcida
+trp_seljuk_militia_pl|Milicianos selyúcidas
+trp_seljuk_footman|Soldado de a pie selyúcida
+trp_seljuk_footman_pl|Soldados de a pie selyúcidas
+trp_seljuk_infantry|Infantería selyúcida
+trp_seljuk_infantry_pl|Infantería selyúcida
+trp_seljuk_guard|Guardia selyúcida
+trp_seljuk_guard_pl|Guardias selyúcidas
+trp_seljuk_archer|Arquero selyúcida
+trp_seljuk_archer_pl|Arqueros selyúcidas
+trp_seljuk_veteran_archer|Jinete arquero selyúcida
+trp_seljuk_veteran_archer_pl|Jinetes arqueros selyúcidas
+trp_seljuk_horseman|Jinete
+trp_seljuk_horseman_pl|Jinetes
+trp_seljuk_mamluk|Ghulam
+trp_seljuk_mamluk_pl|Ghulams
+trp_khergit_messenger|Mensajero selyúcida
+trp_khergit_messenger_pl|Mensajeros selyúcidas
+trp_khergit_deserter|Desertor selyúcida
+trp_khergit_deserter_pl|Desertores selyúcidas
+trp_khergit_prison_guard|Guardia del castillo
+trp_khergit_prison_guard_pl|Guardias del castillo
+trp_khergit_castle_guard|Guardia del castillo
+trp_khergit_castle_guard_pl|Guardias del castillo
+trp_khergit_guanren|Guardia montado de Tarso
+trp_khergit_guanren_pl|Guardias montados de Tarso
+trp_khergit_keshik|Guardia de Palacio de Tarso
+trp_khergit_keshik_pl|Guardias de Palacio de Tarso
+trp_templar_militia|Peregrino armado Templario
+trp_templar_militia_pl|Peregrinos armados Templarios
+trp_templar_footman|Soldado de a pie Templario
+trp_templar_footman_pl|Soldados de a pie Templarios
+trp_templar_infantry|Infantería Templaria
+trp_templar_infantry_pl|Infantería Templaria
+trp_templar_sergeant|Sargento Templario
+trp_templar_sergeant_pl|Sargentos Templarios
+trp_templar_crossbowman|Ballestero Templario
+trp_templar_crossbowman_pl|Ballesteros Templarios
+trp_templar_veteran_crossbowman|Ballestero Templario veterano
+trp_templar_veteran_crossbowman_pl|Ballesteros Templarios veteranos
+trp_templar_squire|Caballero cofrade
+trp_templar_squire_pl|Caballeros cofrades
+trp_templar_knight|Caballero Templario
+trp_templar_knight_pl|Caballeros Templarios
+trp_nord_messenger|Mensajero Templario
+trp_nord_messenger_pl|Mensajeros Templarios
+trp_nord_deserter|Desertor Templario
+trp_nord_deserter_pl|Desertores Templarios
+trp_nord_prison_guard|Monje
+trp_nord_prison_guard_pl|Monjes
+trp_nord_castle_guard|Monje
+trp_nord_castle_guard_pl|Monjes
+trp_nord_einherjar|Monje montado de Acre
+trp_nord_einherjar_pl|Monjes montados de Acre
+trp_nord_valkyrie|Monje guerrero de Acre
+trp_nord_valkyrie_pl|Monjes guerreros de Acre
+trp_hospitaller_militia|Peregrino armado Hospitalario
+trp_hospitaller_militia_pl|Peregrinos armados Hospitalarios
+trp_hospitaller_footman|Soldado de a pie Hospitalario
+trp_hospitaller_footman_pl|Soldados de a pie Hospitalarios
+trp_hospitaller_infantry|Infantería Hospitalaria
+trp_hospitaller_infantry_pl|Infantería Hospitalaria
+trp_hospitaller_sergeant|Sargento Hospitalario
+trp_hospitaller_sergeant_pl|Sargentos Hospitalarios
+trp_hospitaller_crossbowman|Ballestero Hospitalario
+trp_hospitaller_crossbowman_pl|Ballesteros Hospitalarios
+trp_hospitaller_veteran_crossbowman|Ballestero Hospitalario veterano
+trp_hospitaller_veteran_crossbowman_pl|Ballesteros Hospitalarios veteranos
+trp_hospitaller_squire|Caballero cofrade
+trp_hospitaller_squire_pl|Caballeros cofrades
+trp_hospitaller_knight|Caballero Hospitalario
+trp_hospitaller_knight_pl|Caballeros Hospitalarios
+trp_rhodok_messenger|Mensajero Hospitalario
+trp_rhodok_messenger_pl|Mensajeros Hospitalarios
+trp_rhodok_deserter|Desertor Hospitalario
+trp_rhodok_deserter_pl|Desertores Hospitalarios
+trp_rhodok_prison_guard|Monje
+trp_rhodok_prison_guard_pl|Monjes
+trp_rhodok_castle_guard|Monje
+trp_rhodok_castle_guard_pl|Monjes
+trp_rhodok_arbalest|Monje montado de Archas
+trp_rhodok_arbalest_pl|Monjes montados de Archas
+trp_rhodok_spear_knight|Monje guerrero de Archas
+trp_rhodok_spear_knight_pl|Monjes guerreros de Archas
+trp_ayyubid_militia|Miliciano ayubí
+trp_ayyubid_militia_pl|Milicianos ayubíes
+trp_ayyubid_footman|Soldado de a pie ayubí
+trp_ayyubid_footman_pl|Soldados de a pie ayubíes
+trp_ayyubid_infantry|Infantería ayubí
+trp_ayyubid_infantry_pl|Infantería ayubí 
+trp_ayyubid_guard|Guardia ayubí
+trp_ayyubid_guard_pl|Guardias ayubíes
+trp_ayyubid_archer|Arquero ayubí
+trp_ayyubid_archer_pl|Arqueros ayubíes
+trp_ayyubid_veteran_archer|Jinete Arquero ayubí
+trp_ayyubid_veteran_archer_pl|Jinetes Arqueros ayubíes
+trp_ayyubid_horseman|Jinete
+trp_ayyubid_horseman_pl|Jinetes
+trp_ayyubid_mamluk|Mameluco
+trp_ayyubid_mamluk_pl|Mamelucos
+trp_sarranid_messenger|Mensajero ayubí
+trp_sarranid_messenger_pl|Mensajeros ayubíes
+trp_sarranid_deserter|Desertor ayubí
+trp_sarranid_deserter_pl|Desertores ayubíes
+trp_sarranid_prison_guard|Guardia del castillo
+trp_sarranid_prison_guard_pl|Guardias del castillo
+trp_sarranid_castle_guard|Guardia del castillo
+trp_sarranid_castle_guard_pl|Guardias del castillo
+trp_sarranid_zhayedan|Guardia montado de El Cairo
+trp_sarranid_zhayedan_pl|Guardias montados de El Cairo
+trp_sarranid_spahbod_serden|Guardia de Palacio de El Cairo
+trp_sarranid_spahbod_serden_pl|Guardias de Palacio de El Cairo
+trp_custom_peasant|Peregrino armado Teutónico
+trp_custom_peasant_pl|Peregrinos armados Teutónicos
+trp_custom_peasant_equip|Peregrino armado Teutónico
+trp_custom_peasant_equip_pl|Peregrinos armados Teutónicos
+trp_custom_peasant_selection|Peregrino armado Teutónico
+trp_custom_peasant_selection_pl|Peregrinos armados Teutónicos
+trp_custom_army_recruit|Soldado de a pie Teutónico
+trp_custom_army_recruit_pl|Soldados de a pie Teutónicos
+trp_custom_army_recruit_equip|Soldado de a pie Teutónico
+trp_custom_army_recruit_equip_pl|Soldados de a pie Teutónicos
+trp_custom_army_recruit_selection|Soldado de a pie Teutónico
+trp_custom_army_recruit_selection_pl|Soldados de a pie Teutónicos
+trp_custom_crossbow_militia|Ballestero Teutónico
+trp_custom_crossbow_militia_pl|Ballesteros Teutónicos
+trp_custom_crossbow_militia_equip|Ballestero Teutónico
+trp_custom_crossbow_militia_equip_pl|Ballesteros Teutónicos
+trp_custom_crossbow_militia_selection|Ballestero Teutónico
+trp_custom_crossbow_militia_selection_pl|Ballesteros Teutónicos
+trp_custom_crossbowman|Ballestero Teutónico veterano
+trp_custom_crossbowman_pl|Ballesteros Teutónicos veteranos
+trp_custom_crossbowman_equip|Ballestero Teutónico veterano
+trp_custom_crossbowman_equip_pl|Ballesteros Teutónicos veteranos
+trp_custom_crossbowman_selection|Ballestero Teutónico veterano
+trp_custom_crossbowman_selection_pl|Ballesteros Teutónicos veteranos
+trp_custom_infantry|Infantería Teutónica
+trp_custom_infantry_pl|Infantería Teutónica
+trp_custom_infantry_equip|Infantería Teutónica
+trp_custom_infantry_equip_pl|Infantería Teutónica
+trp_custom_infantry_selection|Infantería Teutónica
+trp_custom_infantry_selection_pl|Infantería Teutónica
+trp_custom_squire|Caballero cofrade
+trp_custom_squire_pl|Caballeros cofrades
+trp_custom_squire_equip|Caballero cofrade
+trp_custom_squire_equip_pl|Caballeros cofrades
+trp_custom_squire_selection|Caballero cofrade
+trp_custom_squire_selection_pl|Caballeros cofrades
+trp_custom_knight|Caballero Teutónico
+trp_custom_knight_pl|Caballeros Teutónicos
+trp_custom_knight_equip|Caballero Teutónico
+trp_custom_knight_equip_pl|Caballeros Teutónicos
+trp_custom_knight_selection|Caballero Teutónico
+trp_custom_knight_selection_pl|Caballeros Teutónicos
+trp_custom_warrior|Sargento Teutónico
+trp_custom_warrior_pl|Sargentos Teutónicos
+trp_custom_warrior_equip|Sargento Teutónico
+trp_custom_warrior_equip_pl|Sargentos Teutónicos
+trp_custom_warrior_selection|Sargento Teutónico
+trp_custom_warrior_selection_pl|Sargentos Teutónicos
+trp_skill_priest_jer|Sacerdote guerrero de Jerusalén
+trp_skill_priest_jer_pl|Sacerdotes guerreros de Jerusalén
+trp_skill_bishop_jer|Obispo guerrero de Jerusalén
+trp_skill_bishop_jer_pl|Obispon guerreron de Jerusalén
+trp_skill_priest_ant|Sacerdote guerrero de Antioquía
+trp_skill_priest_ant_pl|Sacerdotes guerreros de Antioquía
+trp_skill_bishop_ant|Obispo guerrero de Antioquía
+trp_skill_bishop_ant_pl|Obispos guerreros de Antioquía
+trp_skill_mufti_sel|Muftí guerrero de Tarso
+trp_skill_mufti_sel_pl|Muftíes guerreros de Tarso
+trp_skill_grandmufti_sel|Gran Muftí guerrero de Tarso
+trp_skill_grandmufti_sel_pl|Grandes Muftíes guerreros de Tarso
+trp_skill_priest_tem|Sacerdote guerrero de Acre
+trp_skill_priest_tem_pl|Sacerdotes guerreros de Acre
+trp_skill_bishop_tem|Obispo guerrero de Acre
+trp_skill_bishop_tem_pl|Obispos guerreros de Acre
+trp_skill_priest_hos|Sacerdote guerrero de Archas
+trp_skill_priest_hos_pl|Sacerdotes guerreros de Archas
+trp_skill_bishop_hos|Obispo guerrero de Archas
+trp_skill_bishop_hos_pl|Obispos guerreros de Archas
+trp_skill_mufti_ayy|Muftí guerrero de El Cairo
+trp_skill_mufti_ayy_pl|Muftíes guerreros de El Cairo
+trp_skill_grandmufti_ayy|Gran Muftí guerrero de El Cairo
+trp_skill_grandmufti_ayy_pl|Grandes Muftíes guerreros de El Cairo
+trp_skill_priest_teu|Sacerdote guerrero Teutónico
+trp_skill_priest_teu_pl|Sacerdotes guerreros Teutónicos
+trp_skill_bishop_teu|Obispo guerrero Teutónico
+trp_skill_bishop_teu_pl|Obispos guerreros Teutónicos
+trp_skill_end|Fin
+trp_skill_end_pl|Fin
+trp_jerusalem_banner|Portaestandarte de Jerusalén
+trp_jerusalem_banner_pl|Portaestandartes de Jerusalén
+trp_antioch_banner|Portaestandarte de Antioquía
+trp_antioch_banner_pl|Portaestandartes de Antioquía
+trp_seljuk_banner|Portaestandarte selyúcida
+trp_seljuk_banner_pl|Portaestandartes selyúcidas
+trp_templar_banner|Portaestandarte Templario
+trp_templar_banner_pl|Portaestandartes Templarios
+trp_hospitaller_banner|Portaestandarte Hospitalario
+trp_hospitaller_banner_pl|Portaestandartes Hospitalarios
+trp_ayyubid_banner|Portaestandarte ayubí
+trp_ayyubid_banner_pl|Portaestandartes ayubíes
+trp_teutonic_banner|Portaestandarte Teutónico
+trp_teutonic_banner_pl|Portaestandartes Teutónicos
+trp_looter|Beduino
+trp_looter_pl|Beduinos
+trp_bandit|Bandido
+trp_bandit_pl|Bandidos
+trp_brigand|Bandido
+trp_brigand_pl|Bandidos
+trp_forest_bandit|Beduino
+trp_forest_bandit_pl|Beduinos
+trp_taiga_bandit|Bandido
+trp_taiga_bandit_pl|Bandidos
+trp_steppe_bandit|Bandido
+trp_steppe_bandit_pl|Bandidos
+trp_sea_raider|Pirata
+trp_sea_raider_pl|Piratas
+trp_mountain_bandit|Beduino
+trp_mountain_bandit_pl|Beduinos
+trp_desert_bandit|Bandido
+trp_desert_bandit_pl|Bandidos
+trp_chief_forest_bandit|Jefe beduino
+trp_chief_forest_bandit_pl|Jefes beduinos
+trp_chief_taiga_bandit|Jefe bandido
+trp_chief_taiga_bandit_pl|Jefes bandidos
+trp_chief_steppe_bandit|Jefe bandido
+trp_chief_steppe_bandit_pl|Jefes bandidos
+trp_chief_sea_raider|Capitán pirata
+trp_chief_sea_raider_pl|Capitanes piratas
+trp_chief_mountain_bandit|Jefe beduino
+trp_chief_mountain_bandit_pl|Jefes beduinos
+trp_chief_desert_bandit|Jefe bandido
+trp_chief_desert_bandit_pl|Jefes bandidos
+trp_musican_male|Músico
+trp_musican_male_pl|Músicos
+trp_musican_female|Músico
+trp_musican_female_pl|Músicos
+trp_musicans_end| 
+trp_musicans_end_pl| 
+trp_caravan_master|Maestro de caravana
+trp_caravan_master_pl|Maestros de caravana
+trp_ship_captain|Capitán de barco
+trp_ship_captain_pl|Capitanes de barco
+trp_kidnapped_girl|Chica secuestrada
+trp_kidnapped_girl_pl|Chicas secuestradas
+trp_black_khergit_horseman|Jinete oscuro selyúcida
+trp_black_khergit_horseman_pl|Jinetes oscuros selyúcidas
+trp_black_khergit_guard|Guardia oscuro selyúcida
+trp_black_khergit_guard_pl|Guardias oscuros selyúcidas
+trp_black_khergit_lancer|Lancero oscuro selyúcida
+trp_black_khergit_lancer_pl|Lanceros oscuros selyúcidas
+trp_dark_hunter|Cazador oscuro
+trp_dark_hunter_pl|Cazadores oscuros
+trp_dark_sniper|Tirador oscuro
+trp_dark_sniper_pl|Tiradores oscuros
+trp_dark_knight|Caballero oscuro
+trp_dark_knight_pl|Caballeros oscuros
+trp_town_walker_1|Ciudadano
+trp_town_walker_1_pl|Ciudadanos
+trp_town_walker_2|Ciudadana
+trp_town_walker_2_pl|Ciudadanas
+trp_khergit_townsman|Ciudadano
+trp_khergit_townsman_pl|Ciudadanos
+trp_khergit_townswoman|Ciudadana
+trp_khergit_townswoman_pl|Ciudadanas
+trp_sarranid_townsman|Ciudadano
+trp_sarranid_townsman_pl|Ciudadanos
+trp_sarranid_townswoman|Ciudadana
+trp_sarranid_townswoman_pl|Ciudadanas
+trp_village_walker_1|Aldeano
+trp_village_walker_1_pl|Aldeanos
+trp_village_walker_2|Aldeana
+trp_village_walker_2_pl|Aldeanas
+trp_spy_walker_1|Ciudadano
+trp_spy_walker_1_pl|Ciudadanos
+trp_spy_walker_2|Ciudadana
+trp_spy_walker_2_pl|Ciudadanas
+trp_tournament_master|Maestro del torneo
+trp_tournament_master_pl|Maestros del torneo
+trp_trainer|Instructor
+trp_trainer_pl|Instructores
+trp_constable_hareck|Alguacil Hareck
+trp_constable_hareck_pl|Alguacil Hareck
+trp_ramun_the_slave_trader|Ramun, el esclavista
+trp_ramun_the_slave_trader_pl|Ramun, el esclavista
+trp_guide|Jimmy el Rápido
+trp_guide_pl|Jimmy el Rápido
+trp_quickbattle_crossbow_militia|Ballestero miliciano
+trp_quickbattle_crossbow_militia_pl|Ballesteros milicianos
+trp_quickbattle_crossbowman|Ballestero
+trp_quickbattle_crossbowman_pl|Ballestero
+trp_quickbattle_infantry|Infantería
+trp_quickbattle_infantry_pl|Infantería
+trp_quickbattle_warrior|Guerrero
+trp_quickbattle_warrior_pl|Guerrero
+trp_quickbattle_squire|Escudero
+trp_quickbattle_squire_pl|Escudero
+trp_quickbattle_knight|Caballero feudal
+trp_quickbattle_knight_pl|Caballeros feudales
+trp_psf_messenger|Mensajero
+trp_psf_messenger_pl|Mensajeros
+trp_psf_deserter|Desertor
+trp_psf_deserter_pl|Desertores
+trp_psf_prison_guard|Monje
+trp_psf_prison_guard_pl|Monjes
+trp_psf_castle_guard|Monje
+trp_psf_castle_guard_pl|Monjes
+trp_mounted_patrol|Patrulla montada
+trp_mounted_patrol_pl|Patrulla montada
+trp_xerina|Xerina
+trp_xerina_pl|Xerina
+trp_dranton|Dranton
+trp_dranton_pl|Dranton
+trp_kradus|Kradus
+trp_kradus_pl|Kradus
+trp_tutorial_trainer|Maestro del campo de entrenamiento
+trp_tutorial_trainer_pl|Maestros del campo de entrenamiento
+trp_galeas|Galeas
+trp_galeas_pl|Galeas
+trp_farmer_from_bandit_village|Granjero
+trp_farmer_from_bandit_village_pl|Granjeros
+trp_trainer_1|Instructor
+trp_trainer_1_pl|Instructores
+trp_trainer_2|Instructor
+trp_trainer_2_pl|Instructores
+trp_trainer_3|Instructor
+trp_trainer_3_pl|Instructores
+trp_trainer_4|Instructor
+trp_trainer_4_pl|Instructores
+trp_trainer_5|Instructor
+trp_trainer_5_pl|Instructores
+trp_ransom_broker_1|Comisionista de rescates
+trp_ransom_broker_1_pl|Comisionistas de rescates
+trp_ransom_broker_2|Comisionista de rescates
+trp_ransom_broker_2_pl|Comisionistas de rescates
+trp_ransom_broker_3|Comisionista de rescates
+trp_ransom_broker_3_pl|Comisionistas de rescates
+trp_ransom_broker_4|Comisionista de rescates
+trp_ransom_broker_4_pl|Comisionistas de rescates
+trp_ransom_broker_5|Comisionista de rescates
+trp_ransom_broker_5_pl|Comisionistas de rescates
+trp_ransom_broker_6|Comisionista de rescates
+trp_ransom_broker_6_pl|Comisionistas de rescates
+trp_ransom_broker_7|Comisionista de rescates
+trp_ransom_broker_7_pl|Comisionistas de rescates
+trp_ransom_broker_8|Comisionista de rescates
+trp_ransom_broker_8_pl|Comisionistas de rescates
+trp_ransom_broker_9|Comisionista de rescates
+trp_ransom_broker_9_pl|Comisionistas de rescates
+trp_ransom_broker_10|Comisionista de rescates
+trp_ransom_broker_10_pl|Comisionistas de rescates
+trp_tavern_traveler_1|Viajero
+trp_tavern_traveler_1_pl|Viajeros
+trp_tavern_traveler_2|Viajero
+trp_tavern_traveler_2_pl|Viajeros
+trp_tavern_traveler_3|Viajero
+trp_tavern_traveler_3_pl|Viajeros
+trp_tavern_traveler_4|Viajero
+trp_tavern_traveler_4_pl|Viajeros
+trp_tavern_traveler_5|Viajero
+trp_tavern_traveler_5_pl|Viajeros
+trp_tavern_traveler_6|Viajero
+trp_tavern_traveler_6_pl|Viajeros
+trp_tavern_traveler_7|Viajero
+trp_tavern_traveler_7_pl|Viajeros
+trp_tavern_traveler_8|Viajero
+trp_tavern_traveler_8_pl|Viajeros
+trp_tavern_traveler_9|Viajero
+trp_tavern_traveler_9_pl|Viajeros
+trp_tavern_traveler_10|Viajero
+trp_tavern_traveler_10_pl|Viajeros
+trp_tavern_bookseller_1|Mercader de libros
+trp_tavern_bookseller_1_pl|Mercaderes de libros
+trp_tavern_bookseller_2|Mercader de libros
+trp_tavern_bookseller_2_pl|Mercaderes de libros
+trp_tavern_minstrel_1|Ashik errante
+trp_tavern_minstrel_1_pl|Ashik
+trp_tavern_minstrel_2|Ashik errante
+trp_tavern_minstrel_2_pl|Ashik
+trp_tavern_minstrel_3|Ashik errante
+trp_tavern_minstrel_3_pl|Ashik
+trp_tavern_minstrel_4|Ashik errante
+trp_tavern_minstrel_4_pl|Ashik
+trp_tavern_minstrel_5|Ashik errante
+trp_tavern_minstrel_5_pl|Ashik
+trp_kingdom_heroes_including_player_begin|comienzo héroes del reino incluyendo al jugador
+trp_kingdom_heroes_including_player_begin_pl|comienzo héroes del reino incluyendo al jugador
+trp_npc1|Doruk
+trp_npc1_pl|Doruk
+trp_npc2|Aldric
+trp_npc2_pl|Aldric
+trp_npc3|Chryssa
+trp_npc3_pl|Chryssa
+trp_npc4|Afzal
+trp_npc4_pl|Afzal
+trp_npc5|Adil
+trp_npc5_pl|Adil
+trp_npc6|Fulbert
+trp_npc6_pl|Fulbert
+trp_npc7|Cassandra
+trp_npc7_pl|Cassandra
+trp_npc8|Adele
+trp_npc8_pl|Adele
+trp_npc9|Jason
+trp_npc9_pl|Jason
+trp_npc10|Héctor
+trp_npc10_pl|Héctor
+trp_npc11|Jeanne
+trp_npc11_pl|Jeanne
+trp_npc12|Pierre
+trp_npc12_pl|Pierre
+trp_npc13|Haidar
+trp_npc13_pl|Haidar
+trp_npc14|Levon
+trp_npc14_pl|Levon
+trp_npc15|Gautier
+trp_npc15_pl|Gautier
+trp_npc16|Catherine
+trp_npc16_pl|Catherine
+trp_npc17|Walpot von Bassenheim
+trp_npc17_pl|Walpot von Bassenheim
+trp_npc18|Otto von Kerpen
+trp_npc18_pl|Otto von Kerpen
+trp_npc19|Heinrich von Tunna
+trp_npc19_pl|Heinrich von Tunna
+trp_kingdom_1_lord|Rey Balduino IV
+trp_kingdom_1_lord_pl|Balduino IV
+trp_kingdom_2_lord|Príncipe Bohemundo III
+trp_kingdom_2_lord_pl|Bohemundo III
+trp_kingdom_3_lord|Sultán Kilij Arslan II
+trp_kingdom_3_lord_pl|Kilij Arslan II
+trp_kingdom_4_lord|Gran Maestre Gerard de Ridefort
+trp_kingdom_4_lord_pl|Gerard de Ridefort
+trp_kingdom_5_lord|Gran Maestre Roger de Moulins
+trp_kingdom_5_lord_pl|Roger de Moulins
+trp_kingdom_6_lord|Sultán Salah al-Din
+trp_kingdom_6_lord_pl|Salah al-Din
+trp_knight_1_1|Barón Raimundo de Trípoli
+trp_knight_1_1_pl|Raimundo de Trípoli
+trp_knight_1_2|Barón Guy de Lusignan
+trp_knight_1_2_pl|Guy de Lusignan
+trp_knight_1_3|Barón Joscelino de Edesa
+trp_knight_1_3_pl|Joscelino de Edesa
+trp_knight_1_4|Barón Aimeryc de Jerusalén
+trp_knight_1_4_pl|Aimeryc de Jerusalén
+trp_knight_1_5|Barón Reinaldo de Sidón
+trp_knight_1_5_pl|Reinaldo de Sidón
+trp_knight_1_6|Barón Walter Grenier
+trp_knight_1_6_pl|Walter Grenier
+trp_knight_1_7|Barón Walter de Brisebarre
+trp_knight_1_7_pl|Walter de Brisebarre
+trp_knight_1_8|Barón Walter Durus
+trp_knight_1_8_pl|Walter Durus
+trp_knight_1_9|Barón Reinaldo de Chatillon
+trp_knight_1_9_pl|Reinaldo de Chatillon
+trp_knight_1_10|Barón Balián de Ibelín
+trp_knight_1_10_pl|Balián de Ibelín
+trp_knight_2_1|Barón Ralph des Monts
+trp_knight_2_1_pl|Ralph des Monts
+trp_knight_2_2|Barón William de Cava
+trp_knight_2_2_pl|William de Cava
+trp_knight_2_3|Barón Hugh Flauncurt
+trp_knight_2_3_pl|Hugh Flauncurt
+trp_knight_2_4|Barón Gervais de Sarmenia
+trp_knight_2_4_pl|Gervais de Sarmenia
+trp_knight_2_5|Barón Simon Burgevin
+trp_knight_2_5_pl|Simon Burgevin
+trp_knight_2_6|Barón William de Moci
+trp_knight_2_6_pl|William de Moci
+trp_knight_2_7|Barón Guarin Malmuz
+trp_knight_2_7_pl|Guarin Malmuz
+trp_knight_2_8|Barón Peter Salvarici
+trp_knight_2_8_pl|Peter Salvarici
+trp_knight_2_9|Barón Martin de Margat
+trp_knight_2_9_pl|Martin de Margat
+trp_knight_2_10|Barón Bartholomew Tirel
+trp_knight_2_10_pl|Bartholomew Tirel
+trp_knight_3_1|Emir Selim al-Rashid
+trp_knight_3_1_pl|Selim al-Rashid
+trp_knight_3_2|Emir Salih al-Alai
+trp_knight_3_2_pl|Salih al-Alai
+trp_knight_3_3|Emir Mehmed Shah
+trp_knight_3_3_pl|Mehmed Shah
+trp_knight_3_4|Emir Orhan Arikan
+trp_knight_3_4_pl|Orhan Arikan
+trp_knight_3_5|Emir Mehmed al-Alai
+trp_knight_3_5_pl|Mehmed al-Alai
+trp_knight_3_6|Emir Uthman al-Su'ud
+trp_knight_3_6_pl|Uthman al-Su'ud
+trp_knight_3_7|Emir Abaaq al-Khwarazmi
+trp_knight_3_7_pl|Abaaq al-Khwarazmi
+trp_knight_3_8|Emir Muhi ad-Din
+trp_knight_3_8_pl|Muhi ad-Din
+trp_knight_3_9|Emir Zahir ad-Din
+trp_knight_3_9_pl|Zahir ad-Din
+trp_knight_3_10|Emir Taj al-Muluk
+trp_knight_3_10_pl|Taj al-Muluk
+trp_knight_3_11|Emir Shams al-Mulk
+trp_knight_3_11_pl|Shams al-Mulk
+trp_knight_3_12|Emir Shihab ad-Din
+trp_knight_3_12_pl|Shihab ad-Din
+trp_knight_3_13|Emir Jamal ad-Din
+trp_knight_3_13_pl|Jamal ad-Din
+trp_knight_3_14|Emir Mujir ad-Din
+trp_knight_3_14_pl|Mujir ad-Din
+trp_knight_3_15|Emir Sa'id Taj
+trp_knight_3_15_pl|Sa'id Taj
+trp_knight_3_16|Emir Janbirdi al-Ghazali
+trp_knight_3_16_pl|Janbirdi al-Ghazali
+trp_knight_3_17|Emir Mohammad Kuzal
+trp_knight_3_17_pl|Mohammad Kuzal
+trp_knight_3_18|Emir Inal al-Su'ud
+trp_knight_3_18_pl|Inal al-Su'ud
+trp_knight_3_19|Emir Topal Sulayman
+trp_knight_3_19_pl|Topal Sulayman
+trp_knight_3_20|Emir Hadim Sinan
+trp_knight_3_20_pl|Hadim Sinan
+trp_knight_4_1|Maestre Roberto de Sable
+trp_knight_4_1_pl|Roberto de Sable
+trp_knight_4_2|Maestre Aimon de Ais
+trp_knight_4_2_pl|Aimon de Ais
+trp_knight_4_10|Maestre Arn de Gothia
+trp_knight_4_10_pl|Arn de Gothia
+trp_knight_5_1|Maestre Armengol de Aspa
+trp_knight_5_1_pl|Armengol de Aspa
+trp_knight_5_2|Maestre Garnier de Nablus
+trp_knight_5_2_pl|Garnier de Nablus
+trp_knight_5_10|Master Geoffroy de Donjon
+trp_knight_5_10_pl|Geoffroy de Donjon
+trp_knight_6_1|Emir Al Adil
+trp_knight_6_1_pl|Al Adil
+trp_knight_6_2|Emir Al Muzaffar Umar
+trp_knight_6_2_pl|Al Muzaffar Umar
+trp_knight_6_3|Emir Turan Shah
+trp_knight_6_3_pl|Turan Shah
+trp_knight_6_4|Emir Muhammad ibn Shirkuh
+trp_knight_6_4_pl|Muhammad ibn Shirkuh
+trp_knight_6_5|Emir Sayf al-Islam
+trp_knight_6_5_pl|Sayf al-Islam
+trp_knight_6_6|Emir Mu'izz al-Din
+trp_knight_6_6_pl|Mu'izz al-Din
+trp_knight_6_7|Emir Az Zahir Ghazi
+trp_knight_6_7_pl|Az Zahir Ghazi
+trp_knight_6_8|Emir Farrukh Shah
+trp_knight_6_8_pl|Farrukh Shah
+trp_knight_6_9|Emir Al Awhad Ayyub
+trp_knight_6_9_pl|Al Awhad Ayyub
+trp_knight_6_10|Emir An Nasir Ayyub
+trp_knight_6_10_pl|An Nasir Ayyub
+trp_knight_6_11|Emir Al Ashraf
+trp_knight_6_11_pl|Al Ashraf
+trp_knight_6_12|Emir Al Muzaffar Sulayman
+trp_knight_6_12_pl|Al Muzaffar Sulayman
+trp_knight_6_13|Emir Al Mas'ud Yusuf
+trp_knight_6_13_pl|Al Mas'ud Yusuf
+trp_knight_6_14|Emir Al Mansur Muhammad
+trp_knight_6_14_pl|Al Mansur Muhammad
+trp_knight_6_15|Emir Al Muzaffar Ghazi
+trp_knight_6_15_pl|Al Muzaffar Ghazi
+trp_knight_6_16|Emir Al Mujahid
+trp_knight_6_16_pl|Al Mujahid
+trp_knight_6_17|Emir Al Muzaffar Mahmud
+trp_knight_6_17_pl|Al Muzaffar Mahmud
+trp_knight_6_18|Emir An Nasir Dawud
+trp_knight_6_18_pl|An Nasir Dawud
+trp_knight_6_19|Emir As Salih Ayyub
+trp_knight_6_19_pl|As Salih Ayyub
+trp_knight_6_20|Emir Al Awhad
+trp_knight_6_20_pl|Al Awhad
+trp_kingdom_1_pretender|Princesa Sibila
+trp_kingdom_1_pretender_pl|Sibila
+trp_kingdom_2_pretender|Conde Felipe de Alsacia
+trp_kingdom_2_pretender_pl|Felipe de Alsacia
+trp_kingdom_3_pretender|Emir Mesud Kutbeddin
+trp_kingdom_3_pretender_pl|Mesud Kutbeddin
+trp_kingdom_4_pretender|Maestre James de Mailly
+trp_kingdom_4_pretender_pl|James de Mailly
+trp_kingdom_5_pretender|Maestre William Borrel
+trp_kingdom_5_pretender_pl|William Borrel
+trp_kingdom_6_pretender|Amirah Mavia
+trp_kingdom_6_pretender_pl|Mavia
+trp_knight_1_1_wife|Error - esposa de caballero 1 1 no debería aparecer en el juego
+trp_knight_1_1_wife_pl|caballero 1 1 esposa
+trp_kingdom_1_lady_1|Lady Eschiva
+trp_kingdom_1_lady_1_pl|Eschiva
+trp_kingdom_1_lady_2|Lady Constance
+trp_kingdom_1_lady_2_pl|Constance
+trp_knight_1_lady_3|Lady Sibila
+trp_knight_1_lady_3_pl|Sibila
+trp_knight_1_lady_4|Lady Jeanne
+trp_knight_1_lady_4_pl|Jeanne
+trp_kingdom_l_lady_5|Lady Stephanie
+trp_kingdom_l_lady_5_pl|Stephanie
+trp_kingdom_1_lady_6|Lady Alix
+trp_kingdom_1_lady_6_pl|Alix
+trp_kingdom_1_lady_7|Lady Agnes
+trp_kingdom_1_lady_7_pl|Agnes
+trp_kingdom_1_lady_8|Lady Beatrice
+trp_kingdom_1_lady_8_pl|Beatrice
+trp_kingdom_1_lady_9|Lady Heloise
+trp_kingdom_1_lady_9_pl|Heloise
+trp_kingdom_1_lady_10|Lady Euphemia
+trp_kingdom_1_lady_10_pl|Euphemia
+trp_kingdom_1_lady_11|Lady Isabella
+trp_kingdom_1_lady_11_pl|Isabella
+trp_kingdom_1_lady_12|Lady Corinne
+trp_kingdom_1_lady_12_pl|Corinne
+trp_kingdom_l_lady_13|Lady Juliane
+trp_kingdom_l_lady_13_pl|Juliane
+trp_kingdom_1_lady_14|Lady Margaret
+trp_kingdom_1_lady_14_pl|Margaret
+trp_kingdom_1_lady_15|Lady Marie
+trp_kingdom_1_lady_15_pl|Marie
+trp_kingdom_1_lady_16|Lady Adele
+trp_kingdom_1_lady_16_pl|Adele
+trp_kingdom_1_lady_17|Lady Amelie
+trp_kingdom_1_lady_17_pl|Amelie
+trp_kingdom_1_lady_18|Lady Anne
+trp_kingdom_1_lady_18_pl|Anne
+trp_kingdom_2_lady_17|Lady Bourgogne
+trp_kingdom_2_lady_17_pl|Bourgogne
+trp_kingdom_2_lady_18|Lady Melisende
+trp_kingdom_2_lady_18_pl|Melisende
+trp_kingdom_2_lady_1|Lady Catherine
+trp_kingdom_2_lady_1_pl|Catherine
+trp_kingdom_2_lady_2|Lady Christine
+trp_kingdom_2_lady_2_pl|Christine
+trp_kingdom_2_lady_3|Lady Jeanette
+trp_kingdom_2_lady_3_pl|Jeanette
+trp_kingdom_2_lady_4|Lady Josephine
+trp_kingdom_2_lady_4_pl|Josephine
+trp_kingdom_2_lady_5|Lady Nathalie
+trp_kingdom_2_lady_5_pl|Nathalie
+trp_kingdom_2_lady_6|Lady Lucienne
+trp_kingdom_2_lady_6_pl|Lucienne
+trp_kingdom_2_lady_7|Lady Madeleine
+trp_kingdom_2_lady_7_pl|Madeleine
+trp_kingdom_2_lady_8|Lady Lydia
+trp_kingdom_2_lady_8_pl|Lydia
+trp_kingdom_2_lady_9|Lady Sylvaine
+trp_kingdom_2_lady_9_pl|Sylvaine
+trp_kingdom_2_lady_10|Lady Claire
+trp_kingdom_2_lady_10_pl|Claire
+trp_kingdom_2_lady_11|Lady Michele
+trp_kingdom_2_lady_11_pl|Michele
+trp_kingdom_2_lady_12|Lady Monique
+trp_kingdom_2_lady_12_pl|Monique
+trp_kingdom_2_lady_13|Lady Morgaine
+trp_kingdom_2_lady_13_pl|Morgaine
+trp_kingdom_2_lady_14|Lady Nadine
+trp_kingdom_2_lady_14_pl|Nadine
+trp_kingdom_2_lady_15|Lady Nicole
+trp_kingdom_2_lady_15_pl|Nicole
+trp_kingdom_2_lady_16|Lady Valerie
+trp_kingdom_2_lady_16_pl|Valerie
+trp_kingdom_3_lady_1|Sayyida Asli
+trp_kingdom_3_lady_1_pl|Asli
+trp_kingdom_3_lady_2|Sayyida Emine
+trp_kingdom_3_lady_2_pl|Emine
+trp_kingdom_3_lady_3|Sayyida Gizem
+trp_kingdom_3_lady_3_pl|Gizem
+trp_kingdom_3_lady_4|Sayyida Hazan
+trp_kingdom_3_lady_4_pl|Hazan
+trp_kingdom_3_lady_5|Sayyida Sanaz
+trp_kingdom_3_lady_5_pl|Sanaz
+trp_kingdom_3_lady_6|Sayyida Su
+trp_kingdom_3_lady_6_pl|Su
+trp_kingdom_3_lady_7|Sayyida Umut
+trp_kingdom_3_lady_7_pl|Umut
+trp_kingdom_3_lady_8|Sayyida Nesrin
+trp_kingdom_3_lady_8_pl|Nesrin
+trp_kingdom_3_lady_9|Sayyida Esin
+trp_kingdom_3_lady_9_pl|Esin
+trp_kingdom_3_lady_10|Sayyida Ceren
+trp_kingdom_3_lady_10_pl|Ceren
+trp_kingdom_3_lady_11|Sayyida Melek
+trp_kingdom_3_lady_11_pl|Melek
+trp_kingdom_3_lady_12|Sayyida Ayla
+trp_kingdom_3_lady_12_pl|Ayla
+trp_kingdom_3_lady_13|Sayyida Canan
+trp_kingdom_3_lady_13_pl|Canan
+trp_kingdom_3_lady_14|Sayyida Bercu
+trp_kingdom_3_lady_14_pl|Bercu
+trp_kingdom_3_lady_15|Sayyida Elmas
+trp_kingdom_3_lady_15_pl|Elmas
+trp_kingdom_3_lady_16|Sayyida Yildiz
+trp_kingdom_3_lady_16_pl|Yildiz
+trp_kingdom_3_lady_17|Sayyida Tulay
+trp_kingdom_3_lady_17_pl|Tulay
+trp_kingdom_3_lady_18|Sayyida Dilara
+trp_kingdom_3_lady_18_pl|Dilara
+trp_kingdom_3_lady_19|Sayyida Basak
+trp_kingdom_3_lady_19_pl|Basak
+trp_kingdom_3_lady_20|Sayyida Aysu
+trp_kingdom_3_lady_20_pl|Aysu
+trp_kingdom_6_lady_1|Sayyida Aamina
+trp_kingdom_6_lady_1_pl|Aamina
+trp_kingdom_6_lady_2|Sayyida Fahima
+trp_kingdom_6_lady_2_pl|Fahima
+trp_kingdom_6_lady_3|Sayyida Bahija
+trp_kingdom_6_lady_3_pl|Bahija
+trp_kingdom_6_lady_4|Sayyida Fadia
+trp_kingdom_6_lady_4_pl|Fadia
+trp_kingdom_6_lady_5|Sayyida Bawthan
+trp_kingdom_6_lady_5_pl|Bawthan
+trp_kingdom_6_lady_6|Sayyida Fakhriya
+trp_kingdom_6_lady_6_pl|Fakhriya
+trp_kingdom_6_lady_7|Sayyida Ghufran
+trp_kingdom_6_lady_7_pl|Ghufran
+trp_kingdom_6_lady_8|Sayyida Hadiya
+trp_kingdom_6_lady_8_pl|Hadiya
+trp_kingdom_6_lady_9|Sayyida Jamillah
+trp_kingdom_6_lady_9_pl|Jamillah
+trp_kingdom_6_lady_10|Sayyida Khalila
+trp_kingdom_6_lady_10_pl|Khalila
+trp_kingdom_6_lady_11|Sayyida Layla
+trp_kingdom_6_lady_11_pl|Layla
+trp_kingdom_6_lady_12|Sayyida Lawahiz
+trp_kingdom_6_lady_12_pl|Lawahiz
+trp_kingdom_6_lady_13|Sayyida Marwa
+trp_kingdom_6_lady_13_pl|Marwa
+trp_kingdom_6_lady_14|Sayyida Na'ima
+trp_kingdom_6_lady_14_pl|Na'ima
+trp_kingdom_6_lady_15|Sayyida Nuha
+trp_kingdom_6_lady_15_pl|Nuha
+trp_kingdom_6_lady_16|Sayyida Sahar
+trp_kingdom_6_lady_16_pl|Sahar
+trp_kingdom_6_lady_17|Sayyida Batul
+trp_kingdom_6_lady_17_pl|Batul
+trp_kingdom_6_lady_18|Sayyida Widad
+trp_kingdom_6_lady_18_pl|Widad
+trp_kingdom_6_lady_19|Sayyida Tijah
+trp_kingdom_6_lady_19_pl|Tijah
+trp_kingdom_6_lady_20|Sayyida Aidah
+trp_kingdom_6_lady_20_pl|Aidah
+trp_town_1_arena_master|Maestre del torneo
+trp_town_2_arena_master|Maestre del torneo
+trp_town_3_arena_master|Maestre del torneo
+trp_town_4_arena_master|Maestre del torneo
+trp_town_5_arena_master|Maestre del torneo
+trp_town_6_arena_master|Maestre del torneo
+trp_town_7_arena_master|Maestre del torneo
+trp_town_8_arena_master|Maestre del torneo
+trp_town_9_arena_master|Maestre del torneo
+trp_town_10_arena_master|Maestre del torneo
+trp_town_11_arena_master|Maestre del torneo
+trp_town_12_arena_master|Maestre del torneo
+trp_town_13_arena_master|Maestre del torneo
+trp_town_14_arena_master|Maestre del torneo
+trp_town_15_arena_master|Maestre del torneo
+trp_town_16_arena_master|Maestre del torneo
+trp_town_17_arena_master|Maestre del torneo
+trp_town_18_arena_master|Maestre del torneo
+trp_town_19_arena_master|Maestre del torneo
+trp_town_20_arena_master|Maestre del torneo
+trp_town_21_arena_master|Maestre del torneo
+trp_town_22_arena_master|Maestre del torneo
+trp_town_1_armorer|Herrero
+trp_town_2_armorer|Herrero
+trp_town_3_armorer|Herrero
+trp_town_4_armorer|Herrero
+trp_town_5_armorer|Herrero
+trp_town_6_armorer|Herrero
+trp_town_7_armorer|Herrero
+trp_town_8_armorer|Herrero
+trp_town_9_armorer|Herrero
+trp_town_10_armorer|Herrero
+trp_town_11_armorer|Herrero
+trp_town_12_armorer|Herrero
+trp_town_13_armorer|Herrero
+trp_town_14_armorer|Herrero
+trp_town_15_armorer|Herrero
+trp_town_16_armorer|Herrero
+trp_town_17_armorer|Herrero
+trp_town_18_armorer|Herrero
+trp_town_19_armorer|Herrero
+trp_town_20_armorer|Herrero
+trp_town_21_armorer|Herrero
+trp_town_22_armorer|Herrero
+trp_town_1_weaponsmith|Armero
+trp_town_2_weaponsmith|Armero
+trp_town_3_weaponsmith|Armero
+trp_town_4_weaponsmith|Armero
+trp_town_5_weaponsmith|Armero
+trp_town_6_weaponsmith|Armero
+trp_town_7_weaponsmith|Armero
+trp_town_8_weaponsmith|Armero
+trp_town_9_weaponsmith|Armero
+trp_town_10_weaponsmith|Armero
+trp_town_11_weaponsmith|Armero
+trp_town_12_weaponsmith|Armero
+trp_town_13_weaponsmith|Armero
+trp_town_14_weaponsmith|Armero
+trp_town_15_weaponsmith|Armero
+trp_town_16_weaponsmith|Armero
+trp_town_17_weaponsmith|Armero
+trp_town_18_weaponsmith|Armero
+trp_town_19_weaponsmith|Armero
+trp_town_20_weaponsmith|Armero
+trp_town_21_weaponsmith|Armero
+trp_town_22_weaponsmith|Armero
+trp_town_1_tavernkeeper|Tabernero
+trp_town_2_tavernkeeper|Tabernero
+trp_town_3_tavernkeeper|Tabernero
+trp_town_4_tavernkeeper|Tabernero
+trp_town_5_tavernkeeper|Tabernero
+trp_town_6_tavernkeeper|Tabernero
+trp_town_7_tavernkeeper|Tabernero
+trp_town_8_tavernkeeper|Tabernero
+trp_town_9_tavernkeeper|Tabernero
+trp_town_10_tavernkeeper|Tabernero
+trp_town_11_tavernkeeper|Tabernero
+trp_town_12_tavernkeeper|Tabernero
+trp_town_13_tavernkeeper|Tabernero
+trp_town_14_tavernkeeper|Tabernero
+trp_town_15_tavernkeeper|Tabernero
+trp_town_16_tavernkeeper|Tabernero
+trp_town_17_tavernkeeper|Tabernero
+trp_town_18_tavernkeeper|Tabernero
+trp_town_19_tavernkeeper|Tabernero
+trp_town_20_tavernkeeper|Tabernero
+trp_town_21_tavernkeeper|Tabernero
+trp_town_22_tavernkeeper|Tabernero
+trp_town_1_merchant|Mercader
+trp_town_2_merchant|Mercader
+trp_town_3_merchant|Mercader
+trp_town_4_merchant|Mercader
+trp_town_5_merchant|Mercader
+trp_town_6_merchant|Mercader
+trp_town_7_merchant|Mercader
+trp_town_8_merchant|Mercader
+trp_town_9_merchant|Mercader
+trp_town_10_merchant|Mercader
+trp_town_11_merchant|Mercader
+trp_town_12_merchant|Mercader
+trp_town_13_merchant|Mercader
+trp_town_14_merchant|Mercader
+trp_town_15_merchant|Mercader
+trp_town_16_merchant|Mercader
+trp_town_17_merchant|Mercader
+trp_town_18_merchant|Mercader
+trp_town_19_merchant|Mercader
+trp_town_20_merchant|Mercader
+trp_town_21_merchant|Mercader
+trp_town_22_merchant|Mercader
+trp_salt_mine_merchant|Barezan
+trp_salt_mine_merchant_pl|Barezan
+trp_town_1_horse_merchant|Mercader de caballos
+trp_town_2_horse_merchant|Mercader de caballos
+trp_town_3_horse_merchant|Mercader de caballos
+trp_town_4_horse_merchant|Mercader de caballos
+trp_town_5_horse_merchant|Mercader de caballos
+trp_town_6_horse_merchant|Mercader de caballos
+trp_town_7_horse_merchant|Mercader de caballos
+trp_town_8_horse_merchant|Mercader de caballos
+trp_town_9_horse_merchant|Mercader de caballos
+trp_town_10_horse_merchant|Mercader de caballos
+trp_town_11_horse_merchant|Mercader de caballos
+trp_town_12_horse_merchant|Mercader de caballos
+trp_town_13_horse_merchant|Mercader de caballos
+trp_town_14_horse_merchant|Mercader de caballos
+trp_town_15_horse_merchant|Mercader de caballos
+trp_town_16_horse_merchant|Mercader de caballos
+trp_town_17_horse_merchant|Mercader de caballos
+trp_town_18_horse_merchant|Mercader de caballos
+trp_town_19_horse_merchant|Mercader de caballos
+trp_town_20_horse_merchant|Mercader de caballos
+trp_town_21_horse_merchant|Mercader de caballos
+trp_town_22_horse_merchant|Mercader de caballos
+trp_town_1_mayor|Obispo
+trp_town_2_mayor|Arzobispo
+trp_town_3_mayor|Muftí
+trp_town_4_mayor|Arzobispo
+trp_town_5_mayor|Gran Muftí
+trp_town_6_mayor|Arzobispo
+trp_town_7_mayor|Obispo
+trp_town_8_mayor|Arzobispo
+trp_town_9_mayor|Obispo
+trp_town_10_mayor|Gran Muftí
+trp_town_11_mayor|Obispo
+trp_town_12_mayor|Obispo
+trp_town_13_mayor|Muftí
+trp_town_14_mayor|Muftí
+trp_town_15_mayor|Muftí
+trp_town_16_mayor|Obispo
+trp_town_17_mayor|Muftí
+trp_town_18_mayor|Muftí
+trp_town_19_mayor|Muftí
+trp_town_20_mayor|Obispo
+trp_town_21_mayor|Muftí
+trp_town_22_mayor|Muftí
+trp_village_1_elder|Muftí
+trp_village_2_elder|Muftí
+trp_village_3_elder|Sacerdote
+trp_village_4_elder|Sacerdote
+trp_village_5_elder|Sacerdote
+trp_village_6_elder|Sacerdote
+trp_village_7_elder|Muftí
+trp_village_8_elder|Sacerdote
+trp_village_9_elder|Muftí
+trp_village_10_elder|Sacerdote
+trp_village_11_elder|Sacerdote
+trp_village_12_elder|Sacerdote
+trp_village_13_elder|Muftí
+trp_village_14_elder|Sacerdote
+trp_village_15_elder|Muftí
+trp_village_16_elder|Muftí
+trp_village_17_elder|Muftí
+trp_village_18_elder|Muftí
+trp_village_19_elder|Sacerdote
+trp_village_20_elder|Sacerdote
+trp_village_21_elder|Muftí
+trp_village_22_elder|Muftí
+trp_village_23_elder|Sacerdote
+trp_village_24_elder|Muftí
+trp_village_25_elder|Sacerdote
+trp_village_26_elder|Sacerdote
+trp_village_27_elder|Sacerdote
+trp_village_28_elder|Muftí
+trp_village_29_elder|Sacerdote
+trp_village_30_elder|Muftí
+trp_village_31_elder|Sacerdote
+trp_village_32_elder|Sacerdote
+trp_village_33_elder|Sacerdote
+trp_village_34_elder|Sacerdote
+trp_village_35_elder|Sacerdote
+trp_village_36_elder|Muftí
+trp_village_37_elder|Muftí
+trp_village_38_elder|Muftí
+trp_village_39_elder|Muftí
+trp_village_40_elder|Muftí
+trp_village_41_elder|Sacerdote
+trp_village_42_elder|Muftí
+trp_village_43_elder|Muftí
+trp_village_44_elder|Muftí
+trp_village_45_elder|Sacerdote
+trp_village_46_elder|Muftí
+trp_village_47_elder|Muftí
+trp_village_48_elder|Sacerdote
+trp_village_49_elder|Sacerdote
+trp_village_50_elder|Muftí
+trp_village_51_elder|Sacerdote
+trp_village_52_elder|Sacerdote
+trp_village_53_elder|Muftí
+trp_village_54_elder|Muftí
+trp_village_55_elder|Muftí
+trp_village_56_elder|Muftí
+trp_village_57_elder|Muftí
+trp_village_58_elder|Muftí
+trp_village_59_elder|Muftí
+trp_village_60_elder|Muftí
+trp_village_61_elder|Muftí
+trp_village_62_elder|Muftí
+trp_village_63_elder|Muftí
+trp_village_64_elder|Muftí
+trp_village_65_elder|Muftí
+trp_village_66_elder|Muftí
+trp_village_67_elder|Muftí
+trp_village_68_elder|Muftí
+trp_village_69_elder|Muftí
+trp_village_70_elder|Muftí
+trp_village_71_elder|Muftí
+trp_village_72_elder|Sacerdote
+trp_village_73_elder|Muftí
+trp_village_74_elder|Sacerdote
+trp_village_75_elder|Sacerdote
+trp_village_76_elder|Muftí
+trp_village_77_elder|Muftí
+trp_village_78_elder|Muftí
+trp_village_79_elder|Muftí
+trp_village_80_elder|Muftí
+trp_village_81_elder|Muftí
+trp_village_82_elder|Muftí
+trp_village_83_elder|Muftí
+trp_village_84_elder|Muftí
+trp_village_85_elder|Muftí
+trp_village_86_elder|Muftí
+trp_village_87_elder|Muftí
+trp_village_88_elder|Sacerdote
+trp_village_89_elder|Sacerdote
+trp_village_90_elder|Muftí
+trp_village_91_elder|Sacerdote
+trp_village_92_elder|Sacerdote
+trp_village_93_elder|Sacerdote
+trp_village_94_elder|Sacerdote
+trp_village_95_elder|Sacerdote
+trp_village_96_elder|Muftí
+trp_village_97_elder|Sacerdote
+trp_village_98_elder|Sacerdote
+trp_village_99_elder|Muftí
+trp_village_100_elder|Muftí
+trp_village_101_elder|Muftí
+trp_village_102_elder|Muftí
+trp_village_103_elder|Sacerdote
+trp_village_104_elder|Muftí
+trp_village_105_elder|Muftí
+trp_village_106_elder|Muftí
+trp_village_107_elder|Muftí
+trp_village_108_elder|Muftí
+trp_village_109_elder|Sacerdote
+trp_village_110_elder|Muftí
+trp_merchants_end|fin de mercader
+trp_merchants_end_pl|fin de mercaderes
+trp_local_merchant|Mercader local
+trp_local_merchant_pl|Mercaderes local
+trp_tax_rebel|Campesino rebelde
+trp_tax_rebel_pl|Campesinos rebeldes
+trp_trainee_peasant|Campesino
+trp_trainee_peasant_pl|Campesinos
+trp_fugitive|Hombre nervioso
+trp_fugitive_pl|Hombres nerviosos
+trp_belligerent_drunk|Borracho beligerante
+trp_belligerent_drunk_pl|Borrachos beligerantes
+trp_hired_assassin|Borracho beligerante
+trp_hired_assassin_pl|Borrachos beligerantes
+trp_fight_promoter|Individuo siniestro
+trp_fight_promoter_pl|Individuos siniestros
+trp_spy|Ciudadano común
+trp_spy_pl|Ciudadanos comunes
+trp_spy_partner|Ciudadano sin nada en especial
+trp_spy_partner_pl|Ciudadanos sin nada en especial
+trp_nurse_for_lady|Nodriza
+trp_nurse_for_lady_pl|Nodrizas
+trp_temporary_minister|Administrador
+trp_temporary_minister_pl|Administradores
+trp_finances_array_this|las finanzas ponen en orden esto
+trp_finances_array_this_pl|las finanzas ponen en orden esto
+trp_finances_array_last|las finanzas ponen el último orden
+trp_finances_array_last_pl|las finanzas ponen el último orden
+trp_swadian_crossbowman_multiplayer_ai|Ballestero Swadiano
+trp_swadian_crossbowman_multiplayer_ai_pl|Ballesteros Swadianos
+trp_swadian_infantry_multiplayer_ai|Infantería Swadiana
+trp_swadian_infantry_multiplayer_ai_pl|Infanterías Swadiana
+trp_swadian_man_at_arms_multiplayer_ai|Hombre de armas Swadiano
+trp_swadian_man_at_arms_multiplayer_ai_pl|Hombres de armas Swadianos
+trp_vaegir_archer_multiplayer_ai|Arquero Vaegir 
+trp_vaegir_archer_multiplayer_ai_pl|Arqueros Vaegir 
+trp_vaegir_spearman_multiplayer_ai|Lancero Vaegir 
+trp_vaegir_spearman_multiplayer_ai_pl|Lanceros Vaegir 
+trp_vaegir_horseman_multiplayer_ai|Jinete Vaegir 
+trp_vaegir_horseman_multiplayer_ai_pl|Jinetes Vaegir 
+trp_khergit_dismounted_lancer_multiplayer_ai|Lancero Khergita
+trp_khergit_dismounted_lancer_multiplayer_ai_pl|Lanceros Khergita
+trp_khergit_veteran_horse_archer_multiplayer_ai|Arquero montado Khergita
+trp_khergit_veteran_horse_archer_multiplayer_ai_pl|Arqueros montados Khergitas
+trp_khergit_lancer_multiplayer_ai|Lancero montado Khergita
+trp_khergit_lancer_multiplayer_ai_pl|Lanceros montados Khergitas
+trp_nord_veteran_multiplayer_ai|Soldado a pie Nórdico
+trp_nord_veteran_multiplayer_ai_pl|Soldados a pie Nórdicos
+trp_nord_scout_multiplayer_ai|Explorador Nórdico
+trp_nord_scout_multiplayer_ai_pl|Exploradores Nórdicos
+trp_nord_archer_multiplayer_ai|Arquero Nórdico
+trp_nord_archer_multiplayer_ai_pl|Arqueros Nórdicos
+trp_rhodok_veteran_crossbowman_multiplayer_ai|Ballestero Rhodok 
+trp_rhodok_veteran_crossbowman_multiplayer_ai_pl|Ballesteros Rhodoks 
+trp_rhodok_veteran_spearman_multiplayer_ai|Lancero Rhodok 
+trp_rhodok_veteran_spearman_multiplayer_ai_pl|Lanceros Rhodok 
+trp_rhodok_scout_multiplayer_ai|Explorador Rhodok
+trp_rhodok_scout_multiplayer_ai_pl|Exploradores Rhodok
+trp_sarranid_infantry_multiplayer_ai|Infantería sarraní
+trp_sarranid_infantry_multiplayer_ai_pl|Infantería sarraní
+trp_sarranid_archer_multiplayer_ai|Arquero sarraní
+trp_sarranid_archer_multiplayer_ai_pl|Arqueros sarraníes
+trp_sarranid_horseman_multiplayer_ai|Jinete sarraní
+trp_sarranid_horseman_multiplayer_ai_pl|Jinetes sarraníes
+trp_swadian_crossbowman_multiplayer|Ballestero Swadiano
+trp_swadian_crossbowman_multiplayer_pl|Ballesteros Swadianos
+trp_swadian_infantry_multiplayer|Infantería Swadiana
+trp_swadian_infantry_multiplayer_pl|Infanterías Swadiana
+trp_swadian_man_at_arms_multiplayer|Hombre de armas Swadiano
+trp_swadian_man_at_arms_multiplayer_pl|Hombres de armas Swadianos
+trp_vaegir_archer_multiplayer|Arquero Vaegir 
+trp_vaegir_archer_multiplayer_pl|Arqueros Vaegires
+trp_vaegir_spearman_multiplayer|Lancero Vaegir 
+trp_vaegir_spearman_multiplayer_pl|Lanceros Vaegir 
+trp_vaegir_horseman_multiplayer|Jinete Vaegir 
+trp_vaegir_horseman_multiplayer_pl|Jinetes Vaegires
+trp_khergit_veteran_horse_archer_multiplayer|Arquero montado Khergita
+trp_khergit_veteran_horse_archer_multiplayer_pl|Arqueros montados Khergitas
+trp_khergit_lancer_multiplayer|Lancero montado Khergita
+trp_khergit_lancer_multiplayer_pl|Lanceros montados Khergitas
+trp_nord_archer_multiplayer|Arquero Nórdico
+trp_nord_archer_multiplayer_pl|Arqueros Nórdicos
+trp_nord_veteran_multiplayer|Huscarl Nórdico
+trp_nord_veteran_multiplayer_pl|Huscarls Nórdicos
+trp_nord_scout_multiplayer|Explorador Nórdico
+trp_nord_scout_multiplayer_pl|Exploradores Nórdicos
+trp_rhodok_veteran_crossbowman_multiplayer|Ballestero Rhodok 
+trp_rhodok_veteran_crossbowman_multiplayer_pl|Ballesteros Rhodok 
+trp_rhodok_sergeant_multiplayer|Sargento Rhodok 
+trp_rhodok_sergeant_multiplayer_pl|Sargentos Rhodok 
+trp_rhodok_horseman_multiplayer|Jinete Rhodok 
+trp_rhodok_horseman_multiplayer_pl|Jinetes Rhodok
+trp_sarranid_archer_multiplayer|Arquero sarraní
+trp_sarranid_archer_multiplayer_pl|Arqueros sarraníes
+trp_sarranid_footman_multiplayer|Soldado sarraní
+trp_sarranid_footman_multiplayer_pl|Soldados sarraníes
+trp_sarranid_mamluke_multiplayer|Mameluco sarraní
+trp_sarranid_mamluke_multiplayer_pl|Mamelucos sarraníes
+trp_nurse|Nodriza
+trp_quick_battle_troop_1|Rey Balduino IV
+trp_quick_battle_troop_1_pl|Balduino IV
+trp_quick_battle_troop_2|Príncipe Bohemundo III
+trp_quick_battle_troop_2_pl|Bohemundo III
+trp_quick_battle_troop_3|Sultán Kilij Arslan II
+trp_quick_battle_troop_3_pl|Kilij Arslan II
+trp_quick_battle_troop_4|Gran Maestre Gerard de Ridefort
+trp_quick_battle_troop_4_pl|Gerard de Ridefort
+trp_quick_battle_troop_5|Gran Maestre Roger de Moulins
+trp_quick_battle_troop_5_pl|Roger de Moulins
+trp_quick_battle_troop_6|Sultán Salah al-Din
+trp_quick_battle_troop_6_pl|Salah al-Din
+trp_quick_battle_troop_7|Barón Balian de Ibelin
+trp_quick_battle_troop_7_pl|Balian de Ibelin
+trp_quick_battle_troop_8|Maestre Arn de Gothia
+trp_quick_battle_troop_8_pl|Arn de Gothia
+trp_quick_battle_troop_9|Barón Reinaldo de Chatillon
+trp_quick_battle_troop_9_pl|Reinaldo de Chatillon
+trp_quick_battle_troop_10|Barón Raimundo de Tripoli
+trp_quick_battle_troop_10_pl|Raimundo de Tripoli
+trp_quick_battle_troop_11|Barón Guy de Lusignan
+trp_quick_battle_troop_11_pl|Guy de Lusignan
+trp_tutorial_fighter_1|Luchador novicio
+trp_tutorial_fighter_1_pl|Luchadores novicios
+trp_tutorial_fighter_2|Luchador novicio
+trp_tutorial_fighter_2_pl|Luchadores novicios
+trp_tutorial_fighter_3|Luchador con experiencia
+trp_tutorial_fighter_3_pl|Luchadores con experiencia
+trp_tutorial_fighter_4|Luchador veterano
+trp_tutorial_fighter_4_pl|Luchadores veteranos
+trp_tutorial_archer_1|Arquero
+trp_tutorial_archer_1_pl|Arqueros
+trp_tutorial_master_archer|Instructor de arquería
+trp_tutorial_master_archer_pl|Instructores de arquería
+trp_tutorial_rider_1|Jinete
+trp_tutorial_rider_2|Arquero montado
+trp_tutorial_master_horseman|Instructor de caballería
+trp_tutorial_master_horseman_pl|Instructores de caballería
+trp_swadian_merchant|Mercader de Praven
+trp_vaegir_merchant|Mercader de Reyvadin
+trp_khergit_merchant|Mercader de Tulga
+trp_nord_merchant|Mercader de Sargoth
+trp_rhodok_merchant|Mercader de Jelkala
+trp_sarranid_merchant|Mercader de Shariz
+trp_startup_merchants_end|fin de mercaderes iniciales
+trp_startup_merchants_end_pl|fin de mercaderes iniciales
+trp_sea_raider_leader|Capitán pirata
+trp_sea_raider_leader_pl|Piratas
+trp_looter_leader|Jefe beduino
+trp_looter_leader_pl|Jefe beduinos
+trp_bandit_leaders_end|fin de líderes bandidos
+trp_bandit_leaders_end_pl|fin líderes bandidos
+trp_relative_of_merchant|Hermano del mercader
+trp_relative_of_merchants_end|fin familia del mercader
+trp_relative_of_merchants_end_pl|fin familia del mercader
+trp_dplmc_chamberlain|Chambelán
+trp_dplmc_chamberlain_pl|Chambelanes
+trp_dplmc_constable|Alguacil
+trp_dplmc_constable_pl|Alguaciles
+trp_dplmc_chancellor|Canciller
+trp_dplmc_chancellor_pl|Cancilleres
+trp_dplmc_messenger|Mensajero
+trp_dplmc_messenger_pl|Mensajeros
+trp_dplmc_scout|Explorador
+trp_dplmc_scout_pl|Exploradores
+trp_dplmc_recruiter|Reclutador
+trp_dplmc_recruiter_pl|Reclutadores
+trp_fort_walker|Patrulla
+trp_fort_walker_pl|Guardias
+trp_fort_rider|Patrulla
+trp_fort_rider_pl|Guardias
+trp_fort_slave|Esclavo
+trp_fort_slave_pl|Esclavos
+trp_fort_captain|Capitán del Fuerte
+trp_fort_captain_pl|Capitán del Fuerte
+trp_tpe_settings|TPE Persistent Settings
+trp_tpe_settings_pl|TPE Scaled Troops
+trp_tpe_appearance|TPE Appearance Settings
+trp_tpe_appearance_pl|TPE Scaled Troops
+trp_tpe_weapons|TPE Weapon Definitions
+trp_tpe_weapons_pl|TPE Scaled Troops
+trp_tpe_center_menus|TPE Appearance Menu Choices
+trp_tpe_center_menus_pl|TPE Scaled Troops
+trp_tpe_options|TPE Player Settings
+trp_tpe_options_pl|TPE Scaled Troops
+trp_tpe_generic_troop_1|TPE Scaled Troop 01
+trp_tpe_generic_troop_1_pl|TPE Scaled Troops
+trp_tpe_generic_troop_2|TPE Scaled Troop 02
+trp_tpe_generic_troop_2_pl|TPE Scaled Troops
+trp_tpe_generic_troop_3|TPE Scaled Troop 03
+trp_tpe_generic_troop_3_pl|TPE Scaled Troops
+trp_tpe_generic_troop_4|TPE Scaled Troop 04
+trp_tpe_generic_troop_4_pl|TPE Scaled Troops
+trp_tpe_generic_troop_5|TPE Scaled Troop 05
+trp_tpe_generic_troop_5_pl|TPE Scaled Troops
+trp_tpe_generic_troop_6|TPE Scaled Troop 06
+trp_tpe_generic_troop_6_pl|TPE Scaled Troops
+trp_tpe_generic_troop_7|TPE Scaled Troop 07
+trp_tpe_generic_troop_7_pl|TPE Scaled Troops
+trp_tpe_generic_troop_8|TPE Scaled Troop 08
+trp_tpe_generic_troop_8_pl|TPE Scaled Troops
+trp_tpe_generic_troop_9|TPE Scaled Troop 09
+trp_tpe_generic_troop_9_pl|TPE Scaled Troops
+trp_tpe_generic_troop_10|TPE Scaled Troop 10
+trp_tpe_generic_troop_10_pl|TPE Scaled Troops
+trp_tpe_generic_troop_11|TPE Scaled Troop 11
+trp_tpe_generic_troop_11_pl|TPE Scaled Troops
+trp_tpe_generic_troop_12|TPE Scaled Troop 12
+trp_tpe_generic_troop_12_pl|TPE Scaled Troops
+trp_tpe_generic_troop_13|TPE Scaled Troop 13
+trp_tpe_generic_troop_13_pl|TPE Scaled Troops
+trp_tpe_generic_troop_14|TPE Scaled Troop 14
+trp_tpe_generic_troop_14_pl|TPE Scaled Troops
+trp_tpe_generic_troop_15|TPE Scaled Troop 15
+trp_tpe_generic_troop_15_pl|TPE Scaled Troops
+trp_tpe_generic_troop_16|TPE Scaled Troop 16
+trp_tpe_generic_troop_16_pl|TPE Scaled Troops
+trp_tpe_generic_troop_17|TPE Scaled Troop 17
+trp_tpe_generic_troop_17_pl|TPE Scaled Troops
+trp_tpe_generic_troop_18|TPE Scaled Troop 18
+trp_tpe_generic_troop_18_pl|TPE Scaled Troops
+trp_tpe_generic_troop_19|TPE Scaled Troop 19
+trp_tpe_generic_troop_19_pl|TPE Scaled Troops
+trp_tpe_generic_troop_20|TPE Scaled Troop 20
+trp_tpe_generic_troop_20_pl|TPE Scaled Troops
+trp_tpe_generic_troop_21|TPE Scaled Troop 21
+trp_tpe_generic_troop_21_pl|TPE Scaled Troops
+trp_tpe_generic_troop_22|TPE Scaled Troop 22
+trp_tpe_generic_troop_22_pl|TPE Scaled Troops
+trp_tpe_generic_troop_23|TPE Scaled Troop 23
+trp_tpe_generic_troop_23_pl|TPE Scaled Troops
+trp_tpe_generic_troop_24|TPE Scaled Troop 24
+trp_tpe_generic_troop_24_pl|TPE Scaled Troops
+trp_tpe_generic_troop_25|TPE Scaled Troop 25
+trp_tpe_generic_troop_25_pl|TPE Scaled Troops
+trp_tpe_generic_troop_26|TPE Scaled Troop 26
+trp_tpe_generic_troop_26_pl|TPE Scaled Troops
+trp_tpe_generic_troop_27|TPE Scaled Troop 27
+trp_tpe_generic_troop_27_pl|TPE Scaled Troops
+trp_tpe_generic_troop_28|TPE Scaled Troop 28
+trp_tpe_generic_troop_28_pl|TPE Scaled Troops
+trp_tpe_generic_troop_29|TPE Scaled Troop 29
+trp_tpe_generic_troop_29_pl|TPE Scaled Troops
+trp_tpe_generic_troop_30|TPE Scaled Troop 30
+trp_tpe_generic_troop_30_pl|TPE Scaled Troops
+trp_tpe_generic_troop_31|TPE Scaled Troop 31
+trp_tpe_generic_troop_31_pl|TPE Scaled Troops
+trp_tpe_generic_troop_32|TPE Scaled Troop 31
+trp_tpe_generic_troop_32_pl|TPE Scaled Troops

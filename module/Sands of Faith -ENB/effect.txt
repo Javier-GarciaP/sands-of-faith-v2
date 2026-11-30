@@ -1,0 +1,456 @@
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//ENBSeries: boris-vorontsov@yandex.ru, boris-vorontsov.narod.ru
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+/*
+THIS IS HLSL (HIGH LEVEL SHADER LANGUAGE) FILE FOR EXECUTING ADDITIONAL
+HARDWARE EFFECTS. MAKE THE COPY BEFORE CHANGING IT!
+*/
+
+//keyboard controled variables
+float	tempF1;
+float	tempF2;
+float	tempF3;
+float	tempF4;
+float	tempF5;
+float	tempF6;
+float	tempF7;
+float	tempF8;
+float	tempF9;
+float	tempF0;
+
+
+//global variables, already set before executing this code
+float	ScreenSize;	//width of the display resolution (1024 f.e.)
+float	ScreenScaleY;	//screen proportions (1.333 for 1024/768)
+float4	ScreenBrightness;//rgba(0..1) color of the screen with time dependent inertia
+float	ScreenBrightnessAdaptation;//(-10..10) for bloom it controls how much to dark in the night or when scene is dark (user defined constant factor)
+float	bloomPower;//(0..10) actually used for bloom, but may be useful here (user defined constant factor)
+float	useBloom;//(0 or 1) if bloom enabled by user
+
+
+
+
+//textures
+texture2D texColor;
+texture2D texBloom;
+
+sampler2D SamplerColor = sampler_state
+{
+	Texture   = <texColor>;
+	MinFilter = LINEAR;
+	MagFilter = LINEAR;
+	MipFilter = LINEAR;//NONE;
+	AddressU  = Clamp;
+	AddressV  = Clamp;
+	SRGBTexture=FALSE;
+};
+
+sampler2D SamplerBloom = sampler_state
+{
+	Texture   = <texBloom>;
+	MinFilter = LINEAR;
+	MagFilter = LINEAR;
+	MipFilter = NONE;//NONE;
+	AddressU  = Clamp;
+	AddressV  = Clamp;
+	SRGBTexture=FALSE;
+};
+
+struct VS_OUTPUT_POST {
+	float4 vpos  : POSITION;
+	float2 txcoord : TEXCOORD0;
+};
+
+struct VS_INPUT_POST {
+	float3 pos  : POSITION;
+	float2 txcoord : TEXCOORD0;
+};
+
+
+
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+VS_OUTPUT_POST VS_PostProcess(VS_INPUT_POST IN)
+{
+	VS_OUTPUT_POST OUT;
+
+	float4 pos=float4(IN.pos.x,IN.pos.y,IN.pos.z,1.0);
+
+	OUT.vpos=pos;
+	OUT.txcoord.xy=IN.txcoord.xy;
+
+	return OUT;
+}
+
+
+
+
+float4 PS_PostProcess(VS_OUTPUT_POST In) : COLOR
+{
+
+	float2 offset[4]=
+	{
+		float2(-1.0,-1.0),
+		float2(-1.0, 1.0),
+		float2( 1.0, 1.0),
+		float2( 1.0,-1.0)
+
+	};
+	float4 res=0.0;
+	float4 coord=0.0;
+	coord.xy=In.txcoord.xy;
+	float4 origcolor=tex2D(SamplerColor, coord.xy);
+	float origgray=max(origcolor.r, max(origcolor.g, origcolor.b));
+	res+=origcolor;
+	float range=0.000*tempF9/ScreenSize;
+	for (int i=0; i<4; i++)
+	{
+
+		coord.xy=In.txcoord+offset[i]*range;
+		float4 color;
+		float gray;
+		color=tex2D(SamplerColor, coord.xy);
+		float4 colordiff=abs(origcolor-color);
+		gray=dot(colordiff.rgb,0.333);
+		float lerpfact=saturate(6.0*abs(gray)*color.a);//saturate
+		res+=lerp(origcolor, color, lerpfact);
+	}
+	res=res*0.2;
+
+
+
+
+//res=origcolor;
+
+coord.xy=In.txcoord.xy;
+coord.w=2.5*tempF1;
+float4 envcol1=tex2Dbias(SamplerColor, coord);
+coord.w=3.5*tempF2;
+float4 envcol2=tex2Dbias(SamplerColor, coord);
+float4 envcol3=tex2D(SamplerBloom, coord.xy);
+float4 bloom=envcol3;
+
+
+float4 envcol=(envcol1+envcol2+envcol3)*0.777;
+
+
+//envcol=tempF5*pow(envcol,tempF4);
+
+//envcol=envcol*tempF7/(1.0+envcol*tempF8);
+
+//envcol=dot(envcol.xyz,0.333);
+//envcol=max(envcol.x, max(envcol.y, envcol.z));
+float4 tempcol;//=max(envcol.x, max(envcol.y, envcol.z));
+//envcol=lerp(tempcol, envcol, tempF3);
+
+//tempcol.xyz=saturate(res.xyz-envcol.xyz);
+//float diff=dot(tempcol.xyz, 0.333);
+
+//float srcgray=dot(res.xyz,0.333);
+//envcol.xyz=res.xyz-(tempF7*envcol.xyz)*(1.0-saturate(srcgray));
+
+envcol=tempF5*pow(envcol,tempF4);
+res=lerp(res, res*envcol, tempF6);
+//res=res*tempF7/(1.0+res*tempF8);
+//res+=tempF7*pow(bloom,4.0*tempF8);
+
+
+//desaturate
+	float middlegray=(res.r+res.g+res.b)*0.333;
+	float3 diffcolor=res.rgb-middlegray;
+	res.rgb-=diffcolor*0.4*tempF0;
+
+if (tempF3>1.1) res=origcolor;
+
+	res.a=1.0;
+	return res;
+}
+
+
+
+/*
+
+float4 PS_PostProcess(VS_OUTPUT_POST In) : COLOR
+{
+
+	float2 offset[4]=
+	{
+		float2(-1.0,-1.0),
+		float2(-1.0, 1.0),
+		float2( 1.0, 1.0),
+		float2( 1.0,-1.0)
+	};
+	float4 res=0.0;
+	float4 coord=0.0;
+	coord.xy=In.txcoord.xy;
+	float4 origcolor=tex2Dlod(SamplerColor, coord);
+	float origgray=max(origcolor.r, max(origcolor.g, origcolor.b));
+	res+=origcolor;
+	float range=tempF5*0.000;// /ScreenSize.x
+	for (int i=0; i<4; i++)
+	{
+		coord.xy=In.txcoord+offset[i]*range;
+		float4 color;
+		float gray;
+		color=tex2Dlod(SamplerColor, coord);
+		float4 colordiff=abs(origcolor-color);
+		gray=max(colordiff.r, max(colordiff.g, colordiff.b));
+		float lerpfact=saturate(tempF6*abs(gray));//saturate
+		res+=lerp(origcolor, color, lerpfact);
+	}
+	res=res/5.0;
+
+	res.a=1.0;
+	return res;
+}
+*/
+
+float4x4 World;
+float4x4 View;
+float4x4 Projection;
+float4x4 WorldInverseTranspose;
+ 
+float4 TintColor = float4(1, 1, 1, 1);
+float3 CameraPosition;
+ 
+Texture SkyboxTexture; 
+samplerCUBE SkyboxSampler = sampler_state 
+{ 
+   texture = <SkyboxTexture>; 
+   magfilter = LINEAR; 
+   minfilter = LINEAR; 
+   mipfilter = LINEAR; 
+   AddressU = Mirror; 
+   AddressV = Mirror; 
+};
+ 
+struct VertexShaderInput
+{
+    float4 Position : POSITION0;
+    float4 Normal : NORMAL0;
+};
+ 
+struct VertexShaderOutput
+{
+    float4 Position : POSITION0;
+    float3 Reflection : TEXCOORD0;
+};
+ 
+VertexShaderOutput VertexShaderFunction(VertexShaderInput input)
+{
+    VertexShaderOutput output;
+ 
+    float4 worldPosition = mul(input.Position, World);
+    float4 viewPosition = mul(worldPosition, View);
+    output.Position = mul(viewPosition, Projection);
+ 
+    float4 VertexPosition = mul(input.Position, World);
+    float3 ViewDirection = CameraPosition - VertexPosition;
+ 
+    float3 Normal = normalize(mul(input.Normal, WorldInverseTranspose));
+    output.Reflection = reflect(-normalize(ViewDirection), normalize(Normal));
+ 
+    return output;
+}
+ 
+float4 PixelShaderFunction(VertexShaderOutput input) : COLOR0
+{
+    return TintColor * texCUBE(SkyboxSampler, normalize(input.Reflection));
+}
+ 
+technique Reflection
+{
+    pass Pass1
+    {
+        VertexShader = compile vs_2_0 VertexShaderFunction();
+        PixelShader = compile ps_2_0 PixelShaderFunction();
+    }
+}
+
+float Script : STANDARDSGLOBAL <
+    string UIWidget = "none";
+    string ScriptClass = "object";
+    string ScriptOrder = "standard";
+    string ScriptOutput = "color";
+    string Script = "Technique=Technique?BumpReflect;";
+> = 0.8;
+
+/// un-tweakables //////////////////////
+
+float4x4 WorldXf : World < string UIWidget="None"; >;
+float4x4 WVPXf : WorldViewProjection < string UIWidget="None"; >;
+float4x4 WorldViewXf : WorldView < string UIWidget="None"; >;
+float4x4 WorldViewIXf : WorldViewInverse < string UIWidget="None"; >;
+float4x4 ViewIXf : ViewInverse < string UIWidget="None"; >;
+// float4x4 ViewXf : View < string UIWidget="None"; >;
+
+// Tweakables /////////////////
+
+float bumpHeight <
+    string UIWidget = "slider";
+    float UIMin = 0.0;
+    float UIMax = 2.0;
+    float UIStep = 0.1;
+	string UIName = "Bump Height";
+> = 0.5;
+
+// Depth of field parameters
+float fFocusBias = 5.0; // bigger values for nearsightedness, smaller for farsightedness (lens focal point distance)
+float fDofCutoff = 0.7; // manages the smoothness of the DoF (bigger value results in wider depth of field)
+float fDofBias = 0.9; // distance not taken into account in DoF (all closer then the distance is in focus)
+float fBlurScale = 3.5; // governs image blur scale (the bigger value, the stronger blur)
+float fBlurCutoff = 0.5; // bluring tolerance depending on the pixel and sample depth (smaller causes objects edges to be preserved)
+
+///////////////////
+
+texture normalMap : NORMAL <
+    string ResourceName = "default_bump_normal.dds";
+    string ResourceType = "2D";
+	string UIName = "Normal Map";
+>;
+
+texture cubeMap : ENVIRONMENT <
+    string ResourceName = "default_reflection.dds";
+    string ResourceType = "Cube";
+	string UIName = "Environment CubeMap";
+>;
+
+sampler2D normalMapSampler = sampler_state
+{
+    Texture = <normalMap>;
+    MinFilter = Linear;
+    MagFilter = Linear;
+    MipFilter = Linear;
+};
+
+samplerCUBE envMapSampler = sampler_state
+{
+    Texture = <cubeMap>;
+    MinFilter = Linear;
+    MagFilter = Linear;
+    MipFilter = Linear;
+};
+
+////////// CONNECTOR STRUCTS ///////////////////
+
+struct AppData {
+    float4 Position : POSITION; //in object space
+    float3 TexCoord : TEXCOORD0;
+    float3 Normal : NORMAL; //in object space    
+    float3 Tangent : TANGENT0; //in object space
+    float3 Binormal : BINORMAL0; //in object space
+};
+
+struct VertexOutput {
+    float4 Position : POSITION; //in projection space
+    float4 TexCoord : TEXCOORD0;
+    float4 TexCoord1 : TEXCOORD1; //first row of the 3x3 transform from tangent to cube space
+    float4 TexCoord2 : TEXCOORD2; //second row of the 3x3 transform from tangent to cube space
+    float4 TexCoord3 : TEXCOORD3; //third row of the 3x3 transform from tangent to cube space
+};
+
+///////////////// VERTEX SHADER //////////////////
+
+VertexOutput BumpReflectVS(AppData IN,
+        uniform float4x4 WorldViewProj,
+        uniform float4x4 World,
+        uniform float4x4 ViewIT)
+{
+    VertexOutput OUT;
+    // Position in screen space.
+    OUT.Position = mul(IN.Position, WorldViewProj);
+    // pass texture coordinates for fetching the normal map
+    OUT.TexCoord.xyz = IN.TexCoord;
+    OUT.TexCoord.w = 1.0;
+    // compute the 4x4 tranform from tangent space to object space
+    float3x3 TangentToObjSpace;
+    // first rows are the tangent and binormal scaled by the bump scale
+    TangentToObjSpace[0] = float3(IN.Tangent.x, IN.Binormal.x, IN.Normal.x);
+    TangentToObjSpace[1] = float3(IN.Tangent.y, IN.Binormal.y, IN.Normal.y);
+    TangentToObjSpace[2] = float3(IN.Tangent.z, IN.Binormal.z, IN.Normal.z);
+    OUT.TexCoord1.x = dot(World[0].xyz, TangentToObjSpace[0]);
+    OUT.TexCoord1.y = dot(World[1].xyz, TangentToObjSpace[0]);
+    OUT.TexCoord1.z = dot(World[2].xyz, TangentToObjSpace[0]);
+    OUT.TexCoord2.x = dot(World[0].xyz, TangentToObjSpace[1]);
+    OUT.TexCoord2.y = dot(World[1].xyz, TangentToObjSpace[1]);
+    OUT.TexCoord2.z = dot(World[2].xyz, TangentToObjSpace[1]);
+    OUT.TexCoord3.x = dot(World[0].xyz, TangentToObjSpace[2]);
+    OUT.TexCoord3.y = dot(World[1].xyz, TangentToObjSpace[2]);
+    OUT.TexCoord3.z = dot(World[2].xyz, TangentToObjSpace[2]);
+    float4 worldPos = mul(IN.Position, World);
+    // compute the eye vector (going from shaded point to eye) in cube space
+    float4 eyeVector = worldPos - ViewIT[3]; // view inv. transpose contains eye position in world space in last row.
+    OUT.TexCoord1.w = eyeVector.x;
+    OUT.TexCoord2.w = eyeVector.y;
+    OUT.TexCoord3.w = eyeVector.z;
+    return OUT;
+}
+
+///////////////// PIXEL SHADER //////////////////
+
+float4 BumpReflectPS(VertexOutput IN,
+                uniform sampler2D NormalMap,
+                uniform samplerCUBE EnvironmentMap,
+                uniform float BumpScale) : COLOR
+{
+    // fetch the bump normal from the normal map
+    float3 Nt = tex2D(NormalMap, IN.TexCoord.xy).xyz * 2.0 - 1.0;
+    Nt = normalize(float3(Nt.x * BumpScale, Nt.y * BumpScale, Nt.z)); 
+    // transform the bump normal into cube space
+    // then use the transformed normal and eye vector to compute a reflection vector
+    // used to fetch the cube map
+    // (we multiply by 2 only to increase brightness)
+    float3 eyevec = float3(IN.TexCoord1.w, IN.TexCoord2.w, IN.TexCoord3.w);
+    float3 Nw;
+    Nw.x = dot(IN.TexCoord1.xyz,Nt);
+    Nw.y = dot(IN.TexCoord2.xyz,Nt);
+    Nw.z = dot(IN.TexCoord3.xyz,Nt);
+    float3 lookup = reflect(eyevec, Nw);
+    return texCUBE(EnvironmentMap, lookup); 
+//    return float4(Nt *0.5 + 0.5, 1);
+}
+
+////////////////////////////////////////////////////////////
+//////////////////////////////// TECHNIQUES ////////////////
+////////////////////////////////////////////////////////////
+
+technique BumpReflect <
+    string Script = "Pass=p0;";
+> {
+    pass p0 <
+        string Script = "Draw=geometry;";
+    > {
+        VertexShader = compile vs_2_0 BumpReflectVS(WVPXf,WorldXf,ViewIXf);
+        
+        Zenable = true;
+        ZWriteEnable = true;
+        CullMode = None;
+
+        PixelShader = compile ps_2_0 BumpReflectPS(normalMapSampler,envMapSampler,bumpHeight);
+    }
+}
+
+/////////////////////// eof ///
+
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+technique PostProcess
+{
+    pass P0
+    {
+	VertexShader = compile vs_2_0 VS_PostProcess();
+	PixelShader  = compile ps_2_0 PS_PostProcess();
+
+	FogEnable=FALSE;
+	ALPHATESTENABLE=FALSE;
+	SEPARATEALPHABLENDENABLE=FALSE;
+	AlphaBlendEnable=FALSE;
+	FogEnable=FALSE;
+	SRGBWRITEENABLE=FALSE;
+	}
+}
+

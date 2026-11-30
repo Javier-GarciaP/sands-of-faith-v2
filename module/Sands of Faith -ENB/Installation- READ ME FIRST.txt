@@ -1,0 +1,19 @@
+-----------------------------------------------------------
+|     ENBWB-ELPADRINO SHADERS            
+|                     Sands of Faith Dedicated 1.0                                          
+-----------------------------------------------------------
+
+"SoF v1.0"
+
+
+INSTALATION :
+
+1. Extract all files in your Warband main directory (where there is the .exe launcher)
+2. Click on "YES" when they ask to remplace files.
+3. It is done.
+4. Launch your game
+5. Press SHIFT+F12 to enable shaders or disable them.
+
+Enjoy,
+
+ElPadrino

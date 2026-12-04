@@ -1,5 +1,5 @@
 itemsfile version 3
-1352
+1394
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 16384 103 0 90 0 522 528
  0
 0
@@ -656,19 +656,16 @@ itemsfile version 3
 
  itm_arrows Arrows Arrows 3  arrow_tyrk_a 0  flying_missile 2305843009213693952  kolchan_tyrk_a 3458764513820540928  98309 2147483648 72 0 3.000000 160 0 0 0 0 0 0 0 95 30 257 0
  0
-
 1
 -52.000000  24 2071 1 1224979098644774912 31 2 144115188075856922 1 1700 1 1224979098644774913 4 0 31 2 1224979098644774912 1224979098644774913 1710 2 2 1224979098644774912 1714 2 1224979098644774914 1224979098644774913 4 0 32 2 1224979098644774914 -1 722 2 2 220 5 0 722 2 2 150 3 0 710 3 1224979098644774915 1 2 2123 3 72057594037927997 1224979098644774915 100 2119 3 72057594037927998 1224979098644774915 100 4 0 2147483678 2 72057594037927998 10 2320 2 1 1585267068834414592 5 0 2320 2 1 1585267068834414593 3 0 1106 2 1585267068834414594 13421772 3 0 
 
  itm_arrows1 Arrows Arrows 3  arrow_tyrk_b 0  flying_missile 2305843009213693952  kolchan_tyrk_b 3458764513820540928  98309 2147483648 72 0 3.000000 160 0 0 0 0 0 0 0 95 30 257 0
  0
-
 1
 -52.000000  24 2071 1 1224979098644774912 31 2 144115188075856922 1 1700 1 1224979098644774913 4 0 31 2 1224979098644774912 1224979098644774913 1710 2 2 1224979098644774912 1714 2 1224979098644774914 1224979098644774913 4 0 32 2 1224979098644774914 -1 722 2 2 220 5 0 722 2 2 150 3 0 710 3 1224979098644774915 1 2 2123 3 72057594037927997 1224979098644774915 100 2119 3 72057594037927998 1224979098644774915 100 4 0 2147483678 2 72057594037927998 10 2320 2 1 1585267068834414592 5 0 2320 2 1 1585267068834414593 3 0 1106 2 1585267068834414594 13421772 3 0 
 
  itm_arrows2 Arrows Arrows 3  arrow_tyrk_c 0  flying_missile 2305843009213693952  kolchan_tyrk_c 3458764513820540928  98309 2147483648 72 0 3.000000 160 0 0 0 0 0 0 0 95 30 257 0
  0
-
 1
 -52.000000  24 2071 1 1224979098644774912 31 2 144115188075856922 1 1700 1 1224979098644774913 4 0 31 2 1224979098644774912 1224979098644774913 1710 2 2 1224979098644774912 1714 2 1224979098644774914 1224979098644774913 4 0 32 2 1224979098644774914 -1 722 2 2 220 5 0 722 2 2 150 3 0 710 3 1224979098644774915 1 2 2123 3 72057594037927997 1224979098644774915 100 2119 3 72057594037927998 1224979098644774915 100 4 0 2147483678 2 72057594037927998 10 2320 2 1 1585267068834414592 5 0 2320 2 1 1585267068834414593 3 0 1106 2 1585267068834414594 13421772 3 0 
 
@@ -1592,7 +1589,7 @@ itemsfile version 3
  0
 0
 
- itm_dagger Falchion Falchion 2  falshion_1 0  falshion_1_scab  3458764513820540928  4194306 9223388564182532110 105 0 2.500000 100 0 0 0 0 30720 96 0 73 0 256 30
+ itm_dagger Falchion Falchion 2  falshion_1 0  falshion_1_scab 3458764513820540928  4194306 9223388564182532110 105 0 2.500000 100 0 0 0 0 30720 96 0 73 0 256 30
  4
  17 18 20 21
 0
@@ -1650,7 +1647,7 @@ itemsfile version 3
  21
 0
 
- itm_sword_viking_1 Sword Sword 2  saracin_sword_b 0  scab_saracin_sword_b  3458764513820540928  4194306 9223388564182532111 147 0 1.500000 100 0 0 0 0 28672 99 0 94 0 276 28
+ itm_sword_viking_1 Sword Sword 2  saracin_sword_b 0  scab_saracin_sword_b 3458764513820540928  4194306 9223388564182532111 147 0 1.500000 100 0 0 0 0 28672 99 0 94 0 276 28
  0
 0
 
@@ -1682,7 +1679,7 @@ itemsfile version 3
  0
 0
 
- itm_falchion Falchion Falchion 2  falshion_1 0  falshion_1_scab  3458764513820540928  4259842 9223388564182532110 105 0 2.500000 100 0 0 0 0 30720 96 0 73 0 256 30
+ itm_falchion Falchion Falchion 2  falshion_1 0  falshion_1_scab 3458764513820540928  4259842 9223388564182532110 105 0 2.500000 100 0 0 0 0 30720 96 0 73 0 256 30
  4
  17 18 20 21
 0
@@ -2982,7 +2979,6 @@ itemsfile version 3
 
  itm_dplmc_coat_of_plates_red_constable Rich_Outfit Rich_Outfit 1  noble6 0  553652237 0 3828 0 25.000000 100 0 52 16 0 0 0 0 0 0 0 0
  0
-
 0
 
  itm_dedal_kufel Kufel Kufel 1  dedal_kufelL 0  15 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
@@ -6179,6 +6175,174 @@ itemsfile version 3
 0
 
  itm_items_end Items_End Items_End 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_01 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_02 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_03 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_04 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_05 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_06 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_07 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_08 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_09 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_10 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_11 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_12 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_13 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_14 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_15 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_lineage_16 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_relic_01 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_relic_02 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_relic_03 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_relic_04 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_relic_05 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_relic_06 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_01 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_02 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_03 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_04 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_05 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_06 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_07 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_08 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_09 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_10 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_11 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_12 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_13 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_14 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_15 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_16 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_17 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_18 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_19 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sof_pool_trophy_20 {!}Reserved {!}Reserved 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 

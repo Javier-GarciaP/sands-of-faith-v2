@@ -1,5 +1,5 @@
 partytemplatesfile version 1
-76
+84
 pt_none none 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_rescued_prisoners Rescued_Prisoners 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_enemy Enemy 2 0 28 7 -1 -1 -1 -1 -1 -1 
@@ -76,3 +76,11 @@ pt_dplmc_gift_caravan Your_Caravan 7036874421960750 0 1 11 191 1 1 0 32 5 25 0 -
 pt_dplmc_recruiter Recruiter 4194319 0 3 7 943 1 1 0 -1 -1 -1 -1 -1 
 pt_rigale_treasure_spot An_X_marks_the_spot 1221 0 3 7 -1 -1 -1 -1 -1 -1 
 pt_entrench Entrenchment 541905 0 3 312 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_relief_column {!}Relief_Column 4194319 0 3 137 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_corsair_fleet {!}Corsair_Fleet 4194339 0 2 312 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_aux_fleet {!}Auxiliary_Fleet 4194339 0 3 137 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_fire_ship {!}Fire_Ship 4194339 0 3 137 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_hajj_caravan {!}Pilgrim_Caravan 5629499538407470 0 1 11 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_party_01 {!}Reserved_Party_01 15 0 3 137 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_party_02 {!}Reserved_Party_02 15 0 3 137 -1 -1 -1 -1 -1 -1 
+pt_sof_pool_party_03 {!}Reserved_Party_03 15 0 3 137 -1 -1 -1 -1 -1 -1 

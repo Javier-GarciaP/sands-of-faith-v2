@@ -2198,6 +2198,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_economy",
+      [],
+      "Economia_Levantina_y_Banca_(Spec_#5).",
+      [
+        (jump_to_menu, "mnu_sof_economy_camp"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -11601,6 +11609,17 @@ game_menus = [
       ]
       ),
 
+      ("center_sof_economy",
+      [
+        (this_or_next|party_slot_eq, "$g_encountered_party", 0, 3),
+        (party_slot_eq, "$g_encountered_party", 0, 2),
+      ],
+      "Politicas_economicas_y_Fondacos_(Spec_#5).",
+      [
+        (jump_to_menu, "mnu_sof_economy_center_policy"),
+      ]
+      ),
+
       ("go_back_dot",
       [],
       "Go_back.",
@@ -15354,6 +15373,14 @@ game_menus = [
         (else_try),
           (start_presentation, "prsnt_jq_companions_quickview"),
         (end_try),
+      ]
+      ),
+
+      ("town_trade_sof_economy",
+      [],
+      "Banca_Templaria_/_Hawala_y_Comercio_(Spec_#5).",
+      [
+        (jump_to_menu, "mnu_sof_economy_town_hub"),
       ]
       ),
 
@@ -27510,3 +27537,7 @@ game_menus = [
   ),
 
 ]
+
+# --- Spec #5: levant-economy-and-honorable-wealth ---
+from sof_economy import SOF_ECONOMY_MENUS
+game_menus.extend(SOF_ECONOMY_MENUS)

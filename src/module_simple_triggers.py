@@ -7775,3 +7775,7 @@ simple_triggers = [
   ]),
 
 ]
+
+# --- Spec #5: levant-economy-and-honorable-wealth ---
+from sof_economy import SOF_ECONOMY_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_ECONOMY_SIMPLE_TRIGGERS)

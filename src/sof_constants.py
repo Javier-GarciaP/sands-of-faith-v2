@@ -23,6 +23,25 @@ spt_sof_outpost = 35
 spt_sof_fort = 53
 
 # ---------------------------------------------------------------------------
+# Constantes de dominio Spec #5 (Economía levantina y riqueza honorable)
+# ---------------------------------------------------------------------------
+# Políticas arancelarias (#9 — acotado a 3 políticas simples por ciudad)
+SOF_TARIFF_BALANCED = 0
+SOF_TARIFF_FREE_TRADE = 1
+SOF_TARIFF_PROTECTIONIST = 2
+
+# Repúblicas Marítimas para concesiones de Fondacos (#3)
+SOF_REPUBLIC_NONE = 0
+SOF_REPUBLIC_VENICE = 1
+SOF_REPUBLIC_GENOA = 2
+SOF_REPUBLIC_PISA = 3
+
+# Flags bitmask de infraestructura regional (#10)
+SOF_INFRA_KHAN = 1
+SOF_INFRA_CISTERN = 2
+SOF_INFRA_ROAD = 4
+
+# ---------------------------------------------------------------------------
 # Anclas posicionales de la línea base v2.3 y tamaños de pools reservados
 # ---------------------------------------------------------------------------
 SOF_BASE_TROOPS_COUNT = 992
@@ -87,6 +106,14 @@ slot_sof_lord_loan_amount = 458
 slot_sof_lord_loan_due_day = 459
 slot_sof_lord_pledge_center = 460
 slot_sof_accounting_favors = 461
+slot_sof_hawala_balance = 462
+slot_sof_bank_debt_due_day = 463
+slot_sof_merchant_seal_tier = 464
+slot_sof_commenda_party_id = 465
+slot_sof_civic_contract_center = 466
+slot_sof_civic_contract_type = 467
+slot_sof_civic_contract_due_day = 468
+slot_sof_lord_pledge_enforced = 469
 
 # 470..484: Guardia Juramentada, veteranos, Orden propia, arma de linaje y Loadout
 slot_sof_sworn_guard_slot = 470
@@ -131,6 +158,19 @@ slot_sof_center_monopoly_good = 638
 slot_sof_center_auction_state = 639
 slot_sof_center_wonder_id = 640
 slot_sof_center_wonder_progress = 641
+slot_sof_center_guild_workshop_tier = 642
+slot_sof_center_horse_breeding_tier = 643
+slot_sof_center_infra_flags = 644
+slot_sof_center_trade_safety_memory = 645
+slot_sof_center_monopoly_until_day = 646
+slot_sof_center_auction_lot_item = 647
+slot_sof_center_auction_high_bid = 648
+slot_sof_center_auction_high_bidder = 649
+slot_sof_center_auction_end_day = 650
+slot_sof_center_auto_order_good = 651
+slot_sof_center_auto_order_thresholds = 652
+slot_sof_center_warehouse_stock_value = 653
+slot_sof_party_commenda_state = 654
 
 # 655..674: Asedios avanzados y Mesa de Asedio
 slot_sof_siege_sap_progress = 655
@@ -161,6 +201,10 @@ slot_sof_faction_hudna_until_day = 221
 slot_sof_faction_embargo_target = 222
 slot_sof_faction_inflation_rate = 223
 slot_sof_faction_embassy_flags = 224
+slot_sof_faction_inflation_until_day = 225
+slot_sof_faction_fondaco_bonuses = 226
+slot_sof_faction_trade_season_mod = 227
+slot_sof_faction_tariff_revenue = 228
 
 # 235..249: Grandes cargos de corte y votos de Capítulo en Órdenes Militares
 slot_sof_faction_seneschal = 235

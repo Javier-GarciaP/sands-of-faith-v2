@@ -776,3 +776,15 @@ scenes = [
  ("town_21_arena_alternate", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c",[], [], "outer_terrain_desert"),
  ("town_22_arena_alternate", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c",[], [], "outer_terrain_desert"),
 ]
+
+# Pool posicional reservado de Sands of Faith V2 y DLC (8 escenas reutilizables, append-only)
+scenes.extend([
+  ("sof_pool_bridge_ford", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_naval_boarding", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_amphibious_beach", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_siege_breach", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_concentric_citadel", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_fidai_tent", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_village_rescue", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+  ("sof_pool_scene_01", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000002200005000005f57b00005885000046bd00006d9c", [], [], "outer_terrain_desert"),
+])

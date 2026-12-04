@@ -108,3 +108,15 @@ party_templates = [
   ("rigale_treasure_spot", "An_X_marks_the_spot", icon_bandit_lair|pf_is_static, 0, fac_neutral, merchant_personality, []),
   ("entrench", "Entrenchment", icon_camp_entrench_last|pf_is_static|pf_always_visible|pf_no_label, 0, fac_neutral, bandit_personality, []),
 ]
+
+# Pool posicional reservado de Sands of Faith V2 y DLC (8 plantillas de partida, append-only)
+party_templates.extend([
+  ("sof_pool_relief_column", "{!}Relief_Column", icon_khergit|pf_show_faction, 0, fac_neutral, soldier_personality, []),
+  ("sof_pool_corsair_fleet", "{!}Corsair_Fleet", icon_ship|pf_show_faction, 0, fac_outlaws, bandit_personality, []),
+  ("sof_pool_aux_fleet", "{!}Auxiliary_Fleet", icon_ship|pf_show_faction, 0, fac_neutral, soldier_personality, []),
+  ("sof_pool_fire_ship", "{!}Fire_Ship", icon_ship|pf_show_faction, 0, fac_neutral, soldier_personality, []),
+  ("sof_pool_hajj_caravan", "{!}Pilgrim_Caravan", icon_mule|carries_goods(20)|pf_show_faction, 0, fac_commoners, escorted_merchant_personality, []),
+  ("sof_pool_party_01", "{!}Reserved_Party_01", icon_khergit, 0, fac_neutral, soldier_personality, []),
+  ("sof_pool_party_02", "{!}Reserved_Party_02", icon_khergit, 0, fac_neutral, soldier_personality, []),
+  ("sof_pool_party_03", "{!}Reserved_Party_03", icon_khergit, 0, fac_neutral, soldier_personality, []),
+])

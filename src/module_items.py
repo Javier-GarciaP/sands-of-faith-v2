@@ -2592,3 +2592,13 @@ items = [
   ["tpe_enhanced_throwing_daggers_melee","Practice_Dagger", [("dagger_b", 0)], itp_type_one_handed_wpn| itp_no_parry|itp_wooden_attack|itp_primary|itp_secondary, itcf_carry_dagger_front_left|itc_dagger,2, weight(0.5)|abundance(100)|hit_points(20480)|spd_rtng(115)|weapon_length(47)|thrust_damage(20, blunt)|swing_damage(20, blunt), imodbits_none, []],
   ["items_end","Items_End", [("shield_round_a", 0)], 0, 0,1, weight(0)|abundance(100), imodbits_none, []],
 ]
+
+# Pool posicional reservado de Sands of Faith V2 y DLC (42 ítems, tras items_end y sin itp_merchandise)
+def _sof_pool_item(iid):
+  return [iid, "{!}Reserved", [("shield_round_a", 0)], 0, 0, 1, weight(0)|abundance(0), imodbits_none, []]
+
+items.extend(
+  [_sof_pool_item(f"sof_pool_lineage_{i:02d}") for i in range(1, 17)] +
+  [_sof_pool_item(f"sof_pool_relic_{i:02d}") for i in range(1, 7)] +
+  [_sof_pool_item(f"sof_pool_trophy_{i:02d}") for i in range(1, 21)]
+)

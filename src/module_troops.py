@@ -3118,6 +3118,29 @@ troops = [
   [],
   strength(7)|agility(5)|intellect(4)|charisma(4)|level(1), wp(100), knows_inventory_management_10,0x0000000000000000000000000000000000000000000000000000000000000000, 0x0000000000000000000000000000000000000000000000000000000000000000],
 ]
+
+# Pool posicional reservado de Sands of Faith V2 y DLC (115 tropas, append-only)
+def _sof_pool_troop(tid, flags):
+  return [
+    tid, "{!}Reserved", "{!}Reserved", flags, 0, 0, fac_commoners,
+    [],
+    strength(7)|agility(5)|intellect(4)|charisma(4)|level(1), wp(100),
+    knows_inventory_management_10 if (flags & tf_hero) else 0,
+    0x0000000000000000000000000000000000000000000000000000000000000000,
+    0x0000000000000000000000000000000000000000000000000000000000000000,
+  ]
+
+troops.extend(
+  [_sof_pool_troop(f"sof_pool_advisor_{i:02d}", tf_hero) for i in range(1, 13)] +
+  [_sof_pool_troop(f"sof_pool_captain_{i:02d}", tf_hero) for i in range(1, 9)] +
+  [_sof_pool_troop(f"sof_pool_heir_{i:02d}", tf_hero) for i in range(1, 17)] +
+  [_sof_pool_troop(f"sof_pool_chapter_knight_{i:02d}", tf_hero) for i in range(1, 13)] +
+  [_sof_pool_troop(f"sof_pool_nemesis_{i:02d}", tf_hero) for i in range(1, 25)] +
+  [_sof_pool_troop(f"sof_pool_agent_{i:02d}", tf_hero) for i in range(1, 17)] +
+  [_sof_pool_troop(f"sof_pool_sworn_guard_{i:02d}", 0) for i in range(1, 13)] +
+  [_sof_pool_troop(f"sof_pool_loadout_chest_{i:02d}", tf_hero|tf_is_merchant) for i in range(1, 4)] +
+  [_sof_pool_troop(f"sof_pool_order_troop_{i:02d}", 0) for i in range(1, 13)]
+)
 upgrade(troops,"farmer","watchman")
 upgrade(troops,"townsman","watchman")
 upgrade2(troops,"watchman","caravan_guard","mercenary_crossbowman")

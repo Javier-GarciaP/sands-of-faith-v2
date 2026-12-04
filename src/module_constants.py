@@ -26,3 +26,4 @@ from ID_sounds import *
 from ID_strings import *
 from ID_tableau_materials import *
 from ID_troops import *
+from sof_constants import *

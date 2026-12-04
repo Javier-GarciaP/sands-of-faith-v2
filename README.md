@@ -124,22 +124,41 @@ Built seamlessly atop V2's pre-allocated savegame-compatible architecture:
 ## Repository Structure & Development Workflow
 
 ```text
-module/         Plain-text Warband module data (.txt, .ini, .xml, translations).
-tools/          Helper scripts for syncing, building, and round-trip verification.
+src/            Decompiled Python 3 Warband Module System source (header_*, process_*, module_*, ID_*).
+module/         Compiled Warband module data (.txt, .ini, .xml, translations) loaded by the game.
+tools/          Build, parity verification, sync, and .NET 10 decompiler CLI (tools/decomp_cli/).
+build/          Gitignored staging output from tools/build.py.
 ```
 
 *(Active engineering specs and the full technical roadmap live on the `dev` and `feature/*` branches).*
 
-### Local Testing (Contributors)
+### Build, Verify & Local Testing (Contributors)
 
-1. Restore or place the binary asset folders (`Textures/`, `Resource/`, `SceneObj/`, `Sounds/`, `Music/`) inside `module/` from the standalone release package.
-2. Mirror `module/` into your Warband `Modules/` directory:
+1. Compile `src/` into `build/` (seeding `variables.txt` and `quick_strings.txt` from `module/`):
+
+```bash
+python3 tools/build.py
+```
+
+2. Verify 100% token-for-token (float-equivalent) parity against baseline `module/`:
+
+```bash
+python3 tools/verify_roundtrip.py
+```
+
+3. To compile directly into `module/` after a verified source edit, pass `--out module`:
+
+```bash
+python3 tools/build.py --out module
+```
+
+4. Restore or place the binary asset folders (`Textures/`, `Resource/`, `SceneObj/`, `Sounds/`, `Music/`) inside `module/` from the standalone release package, then mirror `module/` into your Warband `Modules/` directory:
 
 ```bash
 GAME_MODULES="/path/to/Mount&Blade Warband/Modules" ./tools/sync.sh
 ```
 
-3. Launch **Mount & Blade: Warband (1.174)** and select **Sands of Faith V2**.
+5. Launch **Mount & Blade: Warband (1.174)** and select **Sands of Faith V2**.
 
 ---
 

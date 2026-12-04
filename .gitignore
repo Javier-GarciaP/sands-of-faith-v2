@@ -18,3 +18,12 @@ module/Music/
 *.pp
 *.h
 Thumbs.db
+
+# Build artifacts & tooling caches
+build/
+__pycache__/
+*.pyc
+src/module_info.py
+tools/decomp_cli/bin/
+tools/decomp_cli/obj/
+

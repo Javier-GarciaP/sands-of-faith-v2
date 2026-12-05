@@ -385,3 +385,7 @@ menu_sof_battles_encounter_hub = 383
 menu_sof_villages_camp_hub = 384
 menu_sof_villages_contracts_board = 385
 menu_sof_villages_manage_village = 386
+menu_sof_court_camp_hub = 387
+menu_sof_court_advisors = 388
+menu_sof_court_garrisons = 389
+menu_sof_court_audience = 390

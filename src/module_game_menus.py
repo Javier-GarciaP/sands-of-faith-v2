@@ -2227,6 +2227,12 @@ game_menus = [
       "Campamento_Vivo_y_Flota_(Spec_#4).",
       [
         (jump_to_menu, "mnu_sof_sieges_camp_hub"),
+
+      ("camp_sof_court",
+      [],
+      "Corte_Cultural,_Guarniciones_y_Capitanes_(Specs_#7-#8).",
+      [
+        (jump_to_menu, "mnu_sof_court_camp_hub"),
       ]
       ),
 
@@ -27616,3 +27622,7 @@ game_menus.extend(SOF_VILLAGES_MENUS)
 # --- Spec #4: sieges-naval-and-levant-warfare ---
 from sof_sieges import SOF_SIEGES_MENUS
 game_menus.extend(SOF_SIEGES_MENUS)
+
+# --- Specs #7 y #8: household-court-and-captains ---
+from sof_court import SOF_COURT_MENUS
+game_menus.extend(SOF_COURT_MENUS)

@@ -7786,3 +7786,7 @@ simple_triggers.extend(SOF_BATTLES_SIMPLE_TRIGGERS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_SIMPLE_TRIGGERS
 simple_triggers.extend(SOF_VILLAGES_SIMPLE_TRIGGERS)
+
+# --- Spec #4: sieges-naval-and-levant-warfare ---
+from sof_sieges import SOF_SIEGES_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_SIEGES_SIMPLE_TRIGGERS)

@@ -139,7 +139,7 @@ slot_sof_murder_grievance_score = 407
 slot_sof_tournament_wins_count = 408
 slot_sof_tournament_last_win_day = 409
 
-# 410..424: Compañeros y capitanes plebeyos
+# 410..424: Compañeros, capitanes plebeyos, consejeros y ayudante de campamento (Specs #7 y #8)
 slot_sof_companion_trust = 410
 slot_sof_companion_respect = 411
 slot_sof_companion_bond = 412
@@ -147,6 +147,14 @@ slot_sof_captain_role = 413
 slot_sof_captain_loot_share = 414
 slot_sof_captain_party_id = 415
 slot_sof_captain_origin_rank = 416
+slot_sof_companion_favors_done = 417
+slot_sof_companion_last_favor_day = 418
+slot_sof_advisor_office = 419
+slot_sof_advisor_culture = 420
+slot_sof_advisor_wage = 421
+slot_sof_camp_aide_active = 422
+slot_sof_camp_chest_gold = 423
+slot_sof_camp_ration_policy = 424
 
 # 425..439: Dinastía, herederos, envejecimiento, tutoría, votos, medicina y sucesión
 slot_sof_dynasty_parent_id = 425
@@ -317,12 +325,22 @@ slot_sof_faction_fondaco_bonuses = 226
 slot_sof_faction_trade_season_mod = 227
 slot_sof_faction_tariff_revenue = 228
 
-# 235..249: Grandes cargos de corte y votos de Capítulo en Órdenes Militares
+# 235..249: Grandes cargos de corte, consejero proactivo, audiencias y votos de Capítulo (Specs #7 y #8)
 slot_sof_faction_seneschal = 235
 slot_sof_faction_constable = 236
 slot_sof_faction_marshal_office = 237
 slot_sof_faction_chancellor = 238
 slot_sof_faction_chapter_votes = 239
+slot_sof_faction_chamberlain = 240
+slot_sof_faction_court_culture = 241
+slot_sof_faction_advisor_rec_1 = 242
+slot_sof_faction_advisor_rec_2 = 243
+slot_sof_faction_active_recruiters = 244
+slot_sof_faction_active_patrols = 245
+slot_sof_faction_active_captains = 246
+slot_sof_faction_audience_pending = 247
+slot_sof_faction_coexistence_policy = 248
+slot_sof_faction_office_power_cd_day = 249
 
 # 250..264: Contrainteligencia, Masyaf/Hashashin y Cruzada/Yihad por Reliquias
 slot_sof_faction_counterintel_alert = 250
@@ -396,4 +414,59 @@ SOF_KWF_REGROUP_COUNTER = 4
 
 # Tecla libre por defecto para shield_bash (V = 47, sin conflicto con clic izq. 224)
 SOF_KEY_SHIELD_BASH_DEFAULT = 47
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Specs #7 y #8 (Corte Cultural, Guarniciones y Capitanes)
+# ---------------------------------------------------------------------------
+# Cultura de corte (slot_sof_faction_court_culture / slot_sof_advisor_culture)
+SOF_COURT_CULTURE_CRUSADER = 0
+SOF_COURT_CULTURE_ISLAMIC = 1
+
+# Grandes cargos de corte (1..5)
+SOF_OFFICE_NONE = 0
+SOF_OFFICE_SENESCHAL_WAZIR = 1
+SOF_OFFICE_CONSTABLE_ATABEG = 2
+SOF_OFFICE_MARSHAL_HAJIB = 3
+SOF_OFFICE_CHANCELLOR_QADI = 4
+SOF_OFFICE_CHAMBERLAIN_MUHTASIB = 5
+
+# Políticas de raciones del Ayudante de Campamento (slot_sof_camp_ration_policy)
+SOF_RATION_NORMAL = 0
+SOF_RATION_GENEROUS = 1
+SOF_RATION_STRICT = 2
+
+# Políticas de convivencia cultural (slot_sof_faction_coexistence_policy)
+SOF_COEXIST_BALANCED = 0
+SOF_COEXIST_TOLERANT = 1
+SOF_COEXIST_STRICT = 2
+
+# Recomendaciones proactivas del consejero (slot_sof_faction_advisor_rec_1/2)
+SOF_ADVISOR_REC_NONE = 0
+SOF_ADVISOR_REC_REINFORCE_GARRISON = 1
+SOF_ADVISOR_REC_SEND_RECRUITER = 2
+SOF_ADVISOR_REC_HOLD_AUDIENCE = 3
+SOF_ADVISOR_REC_COEXISTENCE_REFUGEES = 4
+SOF_ADVISOR_REC_DEPLOY_PATROL = 5
+SOF_ADVISOR_REC_MOBILIZE_CAPTAIN = 6
+SOF_ADVISOR_REC_RESUPPLY_CAMP = 7
+SOF_ADVISOR_REC_USE_OFFICE_POWER = 8
+
+# Casos de audiencia Cour des Bourgeois / Mazalim (slot_sof_faction_audience_pending)
+SOF_AUDIENCE_NONE = 0
+SOF_AUDIENCE_IRRIGATION = 1
+SOF_AUDIENCE_MARKET_FRAUD = 2
+SOF_AUDIENCE_REFUGEES = 3
+SOF_AUDIENCE_SETTLER_FRICTION = 4
+
+# Roles tácticos de capitanes plebeyos (slot_sof_captain_role)
+SOF_CAPTAIN_ROLE_NONE = 0
+SOF_CAPTAIN_ROLE_PATROL = 1
+SOF_CAPTAIN_ROLE_FORAGE = 2
+SOF_CAPTAIN_ROLE_RELIEF = 3
+
+# Origen del capitán (slot_sof_captain_origin_rank)
+SOF_CAPTAIN_ORIGIN_COMMONER = 0
+SOF_CAPTAIN_ORIGIN_COMPANION = 1
+SOF_CAPTAIN_ORIGIN_BARON = 2
+
 

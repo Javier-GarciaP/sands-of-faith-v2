@@ -7564,8 +7564,7 @@ simple_triggers = [
       (party_slot_ge, ":var0", 7, 0),
       (party_slot_eq, ":var0", 35, 0),
       (party_slot_eq, ":var0", 129, 1),
-      (store_random_in_range, ":var1", 100, 1000),
-      (party_set_slot, ":var0", 556, ":var1"),
+      (party_set_slot, ":var0", 556, 0),
     (end_try),
   ]),
 
@@ -7783,3 +7782,7 @@ simple_triggers.extend(SOF_ECONOMY_SIMPLE_TRIGGERS)
 # --- Spec #3: tactical-battles-and-epic-war ---
 from sof_battles import SOF_BATTLES_SIMPLE_TRIGGERS
 simple_triggers.extend(SOF_BATTLES_SIMPLE_TRIGGERS)
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_VILLAGES_SIMPLE_TRIGGERS)

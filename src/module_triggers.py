@@ -929,3 +929,7 @@ triggers.extend(SOF_ECONOMY_TRIGGERS)
 # --- Spec #3: tactical-battles-and-epic-war ---
 from sof_battles import SOF_BATTLES_TRIGGERS
 triggers.extend(SOF_BATTLES_TRIGGERS)
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_TRIGGERS
+triggers.extend(SOF_VILLAGES_TRIGGERS)

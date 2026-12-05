@@ -42,6 +42,76 @@ SOF_INFRA_CISTERN = 2
 SOF_INFRA_ROAD = 4
 
 # ---------------------------------------------------------------------------
+# Constantes de dominio Spec #6 (Ascenso plebeyo, aldeas, torneos y contratos)
+# ---------------------------------------------------------------------------
+# Política fiscal de aldeas
+SOF_VILLAGE_TAX_BALANCED = 0
+SOF_VILLAGE_TAX_LOW = 1
+SOF_VILLAGE_TAX_HIGH = 2
+
+# Bitmask de mejoras productivas medievales de aldea (cuadrícula 2x3)
+SOF_VILLAGE_UPG_IRRIGATION = 1
+SOF_VILLAGE_UPG_MILL = 2
+SOF_VILLAGE_UPG_MARKET = 4
+SOF_VILLAGE_UPG_SMITHY = 8
+SOF_VILLAGE_UPG_GRANARY = 16
+SOF_VILLAGE_UPG_MILITIA_HALL = 32
+
+# Títulos menores honoríficos de torneo
+SOF_TOURNAMENT_TITLE_NONE = 0
+SOF_TOURNAMENT_TITLE_CHAMPION = 1
+SOF_TOURNAMENT_TITLE_ROYAL_JOUSTER = 2
+SOF_TOURNAMENT_TITLE_LAUREATE = 3
+SOF_TOURNAMENT_TITLE_GRAND_PALADIN = 4
+
+# Legados personales (#28)
+SOF_LEGACY_NONE = 0
+SOF_LEGACY_FINANCIER = 1
+SOF_LEGACY_POLYGLOT = 2
+SOF_LEGACY_ARTISAN_PATRON = 3
+SOF_LEGACY_MEDIATOR = 4
+
+# Epítetos dinámicos (#27)
+SOF_EPITHET_NONE = 0
+SOF_EPITHET_THE_JUST = 1
+SOF_EPITHET_THE_MERCHANT = 2
+SOF_EPITHET_THE_WISE = 3
+SOF_EPITHET_THE_OATHBREAKER = 4
+SOF_EPITHET_THE_CHAMPION = 5
+SOF_EPITHET_THE_PROTECTOR = 6
+
+# Tipos de contratos del tablón (#25, #35, #77-#88)
+SOF_CONTRACT_NONE = 0
+SOF_CONTRACT_GUILD = 1
+SOF_CONTRACT_OUTLAW_BOUNTY = 2
+SOF_CONTRACT_PILGRIM_HAJJ = 3
+SOF_CONTRACT_SPICE_CARAVAN = 4
+SOF_CONTRACT_MERCENARY = 5
+SOF_CONTRACT_PRISONER_RESCUE = 6
+SOF_CONTRACT_EXPEDITION_RELIC = 7
+SOF_CONTRACT_BORDER_PATROL = 8
+SOF_CONTRACT_MILITARY_ORDER = 9
+SOF_CONTRACT_FUTUWWA_GHAZI = 10
+SOF_CONTRACT_SUPPLY_CONVOY = 11
+SOF_CONTRACT_REGIONAL_CRISIS = 12
+
+# Bitmask de tratados traducidos (#29 Scriptorium / Bayt al-Hikma)
+SOF_TREATISE_AGRONOMY = 1
+SOF_TREATISE_MEDICINE = 2
+SOF_TREATISE_ENGINEERING = 4
+SOF_TREATISE_LAW = 8
+
+# Bitmask de hitos de campaña (#26)
+SOF_MILESTONE_FIRST_TOURNEY = 1
+SOF_MILESTONE_FIEF_HOLDER = 2
+SOF_MILESTONE_VILLAGE_PROSPERITY = 4
+SOF_MILESTONE_PILGRIM_GUARDIAN = 8
+SOF_MILESTONE_BOUNTY_HUNTER = 16
+SOF_MILESTONE_GUILD_MASTER = 32
+SOF_MILESTONE_SCHOLAR_PATRON = 64
+SOF_MILESTONE_ORDER_ALLY = 128
+
+# ---------------------------------------------------------------------------
 # Anclas posicionales de la línea base v2.3 y tamaños de pools reservados
 # ---------------------------------------------------------------------------
 SOF_BASE_TROOPS_COUNT = 992
@@ -66,6 +136,8 @@ slot_sof_fief_de_bourse_center = 404
 slot_sof_fief_de_bourse_rent = 405
 slot_sof_tournament_patron_title = 406
 slot_sof_murder_grievance_score = 407
+slot_sof_tournament_wins_count = 408
+slot_sof_tournament_last_win_day = 409
 
 # 410..424: Compañeros y capitanes plebeyos
 slot_sof_companion_trust = 410
@@ -136,6 +208,17 @@ slot_sof_spy_network_level = 485
 slot_sof_spy_target_center = 486
 slot_sof_guild_reputation = 487
 slot_sof_dynamic_epithet_id = 488
+slot_sof_milestone_flags = 489
+slot_sof_active_contract_type = 490
+slot_sof_active_contract_target = 491
+slot_sof_active_contract_stage = 492
+slot_sof_active_contract_reward = 493
+slot_sof_active_contract_due_day = 494
+slot_sof_active_contract_party_id = 495
+slot_sof_guild_orders_tier = 496
+slot_sof_scholar_treatise_flags = 497
+slot_sof_regional_crisis_arc_id = 498
+slot_sof_bounty_kills_total = 499
 
 # ===========================================================================
 # PARTY SLOTS (600..699)
@@ -164,6 +247,12 @@ slot_sof_village_coexistence = 617
 slot_sof_village_refugee_count = 618
 slot_sof_village_rescue_active = 619
 slot_sof_village_weekly_profit = 620
+slot_sof_village_tax_policy = 621
+slot_sof_village_raid_pause_until_day = 622
+slot_sof_village_upgrades_mask = 623
+slot_sof_village_tournament_cd_day = 624
+slot_sof_village_supply_sent_week = 625
+slot_sof_village_expedition_flag = 626
 
 # 635..654: Aranceles, fondacos, almacenes, monopolios, subastas y 5 Maravillas
 slot_sof_center_tariff_policy = 635

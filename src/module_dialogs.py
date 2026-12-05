@@ -28632,6 +28632,13 @@ dialogs = [
 
   [plyr|anyone, "lord_talk",
     [
+      (is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1_wife"),
+    ],
+    "Hablar sobre honor caballeresco (Enemigo Digno / DLC).",
+    "sof_dlc_worthy_enemy_talk", []],
+
+  [plyr|anyone, "lord_talk",
+    [
       (ge, "$g_talk_troop_faction_relation", 0),
       (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
     ],
@@ -44747,3 +44754,7 @@ dialogs.extend(SOF_DIPLOMACY_DIALOGS)
 # --- Spec #11: campaign-acts-endgame-and-cinematics ---
 from sof_campaign import SOF_CAMPAIGN_DIALOGS
 dialogs.extend(SOF_CAMPAIGN_DIALOGS)
+
+# --- Spec #12: dlc-blood-honor-and-legacy ---
+from sof_dlc import SOF_DLC_DIALOGS
+dialogs.extend(SOF_DLC_DIALOGS)

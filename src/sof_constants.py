@@ -148,7 +148,7 @@ slot_sof_captain_loot_share = 414
 slot_sof_captain_party_id = 415
 slot_sof_captain_origin_rank = 416
 
-# 425..439: Dinastía, herederos, envejecimiento, tutoría, votos, medicina y sucesión
+# 425..439: Dinastía, herederos, envejecimiento, tutoría, votos, medicina, sucesión y agentes (Spec #9)
 slot_sof_dynasty_parent_id = 425
 slot_sof_dynasty_age = 426
 slot_sof_dynasty_tutor_id = 427
@@ -159,6 +159,11 @@ slot_sof_wound_state = 431
 slot_sof_wound_recovery_days = 432
 slot_sof_heir_designated = 433
 slot_sof_succession_generation = 434
+slot_sof_dynasty_betrothed_id = 435
+slot_sof_chapter_vote_weight = 436
+slot_sof_agent_state = 437
+slot_sof_agent_target_faction = 438
+slot_sof_intrigue_cooldown_day = 439
 
 # 440..454: Némesis, Rivalidad Caballeresca, pacto al cuerno y métricas tácticas (Spec #3)
 slot_sof_nemesis_state = 440
@@ -306,7 +311,7 @@ slot_sof_relief_lord_helper = 699
 # ===========================================================================
 # FACTION SLOTS (220..299)
 # ===========================================================================
-# 220..234: Fatiga de guerra, treguas hudna, embargos, inflación y embajadas
+# 220..234: Fatiga de guerra, treguas hudna, embargos, inflación, embajadas y diplomacia viva (Spec #9)
 slot_sof_faction_war_exhaustion = 220
 slot_sof_faction_hudna_until_day = 221
 slot_sof_faction_embargo_target = 222
@@ -316,6 +321,12 @@ slot_sof_faction_inflation_until_day = 225
 slot_sof_faction_fondaco_bonuses = 226
 slot_sof_faction_trade_season_mod = 227
 slot_sof_faction_tariff_revenue = 228
+slot_sof_faction_alliance_target = 229
+slot_sof_faction_waqf_patronage = 230
+slot_sof_faction_clergy_influence = 231
+slot_sof_faction_aman_hostage_trp = 232
+slot_sof_faction_sulh_cooldown_day = 233
+slot_sof_faction_levant_event_id = 234
 
 # 235..249: Grandes cargos de corte y votos de Capítulo en Órdenes Militares
 slot_sof_faction_seneschal = 235
@@ -324,10 +335,22 @@ slot_sof_faction_marshal_office = 237
 slot_sof_faction_chancellor = 238
 slot_sof_faction_chapter_votes = 239
 
-# 250..264: Contrainteligencia, Masyaf/Hashashin y Cruzada/Yihad por Reliquias
+# 250..264: Contrainteligencia, Masyaf/Hashashin, intriga encubierta y Capítulos de Órdenes (Spec #9)
 slot_sof_faction_counterintel_alert = 250
 slot_sof_faction_masyaf_relation = 251
 slot_sof_faction_holy_war_relic = 252
+slot_sof_faction_kidnap_cooldown_day = 253
+slot_sof_faction_kidnap_captive_trp = 254
+slot_sof_faction_sabotage_supply_days = 255
+slot_sof_faction_spy_econ_intel = 256
+slot_sof_faction_spy_mil_intel = 257
+slot_sof_faction_defection_immunity_day = 258
+slot_sof_faction_chapter_election_day = 259
+slot_sof_faction_chapter_grandmaster_cand = 260
+slot_sof_faction_exile_asylum_count = 261
+slot_sof_faction_order_commune_stance = 262
+slot_sof_faction_levant_event_until_day = 263
+slot_sof_faction_hashashin_immunity_day = 264
 
 # 265..279: Orden Militar/Ribat propia, bonos de Maravillas y mecenazgo erudito
 slot_sof_faction_own_order_charter = 265
@@ -396,4 +419,69 @@ SOF_KWF_REGROUP_COUNTER = 4
 
 # Tecla libre por defecto para shield_bash (V = 47, sin conflicto con clic izq. 224)
 SOF_KEY_SHIELD_BASH_DEFAULT = 47
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #9 (Diplomacia Viva, Dinastía e Intriga)
+# ---------------------------------------------------------------------------
+# Enfoques educativos de herederos (slot_sof_dynasty_education_focus)
+SOF_EDU_NONE = 0
+SOF_EDU_MARTIAL = 1
+SOF_EDU_DIPLOMACY = 2
+SOF_EDU_STEWARDSHIP = 3
+SOF_EDU_INTRIGUE = 4
+
+# Roles de agentes de espionaje (slot_sof_dynasty_education_focus en pool agent)
+SOF_AGENT_ROLE_NONE = 0
+SOF_AGENT_ROLE_ECONOMIC = 1
+SOF_AGENT_ROLE_MILITARY = 2
+SOF_AGENT_ROLE_COUNTERINTEL = 3
+SOF_AGENT_ROLE_SABOTAGE = 4
+
+# Estados de agentes de espionaje (slot_sof_agent_state)
+SOF_AGENT_STATE_IDLE = 0
+SOF_AGENT_STATE_DEPLOYED = 1
+SOF_AGENT_STATE_COMPROMISED = 2
+SOF_AGENT_STATE_CAPTURED = 3
+
+# Bitmask de embajadas externas y cartas de franquicia (slot_sof_faction_embassy_flags)
+SOF_EMBASSY_BYZANTIUM = 1
+SOF_EMBASSY_VENICE_ROME = 2
+SOF_EMBASSY_BAGHDAD = 4
+SOF_EMBASSY_CHARTER = 8
+
+# Eventos dinámicos y desastres del Levante (slot_sof_faction_levant_event_id)
+SOF_EVENT_NONE = 0
+SOF_EVENT_CRUSADER_FLEET = 1
+SOF_EVENT_EASTERN_COLUMN = 2
+SOF_EVENT_SYRIA_EARTHQUAKE = 3
+SOF_EVENT_LOCUST_PLAGUE = 4
+SOF_EVENT_GREAT_HAJJ = 5
+
+# Tipos de regalo cultural (#17)
+SOF_GIFT_FALCONS = 1
+SOF_GIFT_BYZANTINE_SILK = 2
+SOF_GIFT_MANUSCRIPTS = 3
+SOF_GIFT_ARABIAN_HORSE = 4
+
+# Peticiones ante Patriarcado Latino / Ulemas (#20)
+SOF_CLERGY_PEACE_ARBITRATION = 1
+SOF_CLERGY_LIFT_EMBARGO = 2
+SOF_CLERGY_LEGITIMATION = 3
+
+# Operaciones encubiertas de intriga
+SOF_COVERT_SABOTAGE_SUPPLY = 1
+SOF_COVERT_KIDNAP_NOBLE = 2
+SOF_COVERT_FOMENT_TREASON = 3
+SOF_COVERT_RANSOM_CAPTIVE = 4
+
+# Tratos con Masyaf / Hashashin (#19)
+SOF_MASYAF_INTEL = 1
+SOF_MASYAF_IMMUNITY = 2
+SOF_MASYAF_PILLOW_DAGGER = 3
+
+# Postura ante rivalidad Órdenes Militares vs. Comunas Italianas (#42)
+SOF_STANCE_NEUTRAL = 0
+SOF_STANCE_ORDERS = 1
+SOF_STANCE_COMMUNES = 2
+SOF_STANCE_MEDIATOR = 3
 

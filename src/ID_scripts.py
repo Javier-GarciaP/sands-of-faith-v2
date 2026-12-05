@@ -1259,5 +1259,10 @@ script_sof_dlc_do_daily_tick = 1257
 script_sof_dlc_do_weekly_tick = 1258
 script_sof_ui_init_defaults = 1259
 script_sof_ui_open_screen = 1260
+script_sof_dlc_ui_draw_rect = 1261
+script_sof_dlc_ui_draw_frame = 1262
+script_sof_dlc_ui_draw_bar = 1263
+script_sof_dlc_ui_draw_chrome = 1264
+script_sof_dlc_ui_handle_chrome_click = 1265
 
 

@@ -61766,3 +61766,11 @@ for _mt in mission_templates:
   if _mt[0] == "lead_charge":
     _mt[5].extend(SOF_BATTLES_MISSION_TRIGGERS)
     break
+
+# --- Spec #10: ui-and-visual-overhaul ---
+from sof_ui import SOF_UI_MISSION_TRIGGERS
+for _mt in mission_templates:
+  if _mt[0] == "lead_charge":
+    _mt[5].extend(SOF_UI_MISSION_TRIGGERS)
+    break
+

@@ -28947,3 +28947,8 @@ presentations = [
   ]),
 
 ]
+
+
+# --- Spec #10: ui-and-visual-overhaul ---
+from sof_ui import SOF_UI_PRESENTATIONS
+presentations.extend(SOF_UI_PRESENTATIONS)

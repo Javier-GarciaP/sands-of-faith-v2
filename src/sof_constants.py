@@ -139,7 +139,7 @@ slot_sof_murder_grievance_score = 407
 slot_sof_tournament_wins_count = 408
 slot_sof_tournament_last_win_day = 409
 
-# 410..424: Compañeros y capitanes plebeyos
+# 410..424: Compañeros, capitanes plebeyos, consejeros y ayudante de campamento (Specs #7 y #8)
 slot_sof_companion_trust = 410
 slot_sof_companion_respect = 411
 slot_sof_companion_bond = 412
@@ -147,8 +147,16 @@ slot_sof_captain_role = 413
 slot_sof_captain_loot_share = 414
 slot_sof_captain_party_id = 415
 slot_sof_captain_origin_rank = 416
+slot_sof_companion_favors_done = 417
+slot_sof_companion_last_favor_day = 418
+slot_sof_advisor_office = 419
+slot_sof_advisor_culture = 420
+slot_sof_advisor_wage = 421
+slot_sof_camp_aide_active = 422
+slot_sof_camp_chest_gold = 423
+slot_sof_camp_ration_policy = 424
 
-# 425..439: Dinastía, herederos, envejecimiento, tutoría, votos, medicina y sucesión
+# 425..439: Dinastía, herederos, envejecimiento, tutoría, votos, medicina, sucesión y agentes (Spec #9)
 slot_sof_dynasty_parent_id = 425
 slot_sof_dynasty_age = 426
 slot_sof_dynasty_tutor_id = 427
@@ -159,6 +167,11 @@ slot_sof_wound_state = 431
 slot_sof_wound_recovery_days = 432
 slot_sof_heir_designated = 433
 slot_sof_succession_generation = 434
+slot_sof_dynasty_betrothed_id = 435
+slot_sof_chapter_vote_weight = 436
+slot_sof_agent_state = 437
+slot_sof_agent_target_faction = 438
+slot_sof_intrigue_cooldown_day = 439
 
 # 440..454: Némesis, Rivalidad Caballeresca, pacto al cuerno y métricas tácticas (Spec #3)
 slot_sof_nemesis_state = 440
@@ -276,20 +289,40 @@ slot_sof_center_auto_order_thresholds = 652
 slot_sof_center_warehouse_stock_value = 653
 slot_sof_party_commenda_state = 654
 
-# 655..674: Asedios avanzados y Mesa de Asedio
+# 655..674: Asedios avanzados, Mesa de Asedio y Campamento Vivo (Spec #4)
 slot_sof_siege_sap_progress = 655
 slot_sof_siege_countermine_level = 656
 slot_sof_siege_blockade_provisions = 657
 slot_sof_siege_postern_known = 658
 slot_sof_siege_psywar_morale = 659
 slot_sof_siege_engine_target = 660
+slot_sof_siege_engine_count = 661
+slot_sof_siege_naffatun_stock = 662
+slot_sof_siege_night_infil_ready = 663
+slot_sof_siege_sortie_cd_day = 664
+slot_sof_siege_concentric_phase = 665
+slot_sof_siege_blockade_active = 666
+slot_sof_siege_capitulation_terms = 667
+slot_sof_siege_camp_palisade_lvl = 668
+slot_sof_siege_camp_smithy_lvl = 669
+slot_sof_siege_camp_hunt_cd_day = 670
+slot_sof_siege_camp_watchtower_cd = 671
+slot_sof_siege_camp_watch_center = 672
 
-# 675..689: Navegación portuaria, cascos, brulotes, corsarios y bloqueos marítimos
+# 675..689: Navegación portuaria, cascos, brulotes, corsarios y bloqueos marítimos (Spec #4)
 slot_sof_naval_hull_integrity = 675
 slot_sof_naval_fire_ships = 676
 slot_sof_naval_corsair_flag = 677
 slot_sof_naval_blockade_faction = 678
 slot_sof_port_fleet_capacity = 679
+slot_sof_naval_player_ships = 680
+slot_sof_naval_aux_fleet_party = 681
+slot_sof_naval_aux_fleet_until = 682
+slot_sof_naval_corsair_bounties = 683
+slot_sof_naval_blockade_party = 684
+slot_sof_naval_amphib_ready_port = 685
+slot_sof_naval_wreck_available = 686
+slot_sof_naval_coastal_support = 687
 
 # 690..699: Grandes Reliquias, columnas de socorro y trofeos tácticos (Spec #3)
 slot_sof_relic_held_id = 690
@@ -306,7 +339,7 @@ slot_sof_relief_lord_helper = 699
 # ===========================================================================
 # FACTION SLOTS (220..299)
 # ===========================================================================
-# 220..234: Fatiga de guerra, treguas hudna, embargos, inflación y embajadas
+# 220..234: Fatiga de guerra, treguas hudna, embargos, inflación, embajadas y diplomacia viva (Spec #9)
 slot_sof_faction_war_exhaustion = 220
 slot_sof_faction_hudna_until_day = 221
 slot_sof_faction_embargo_target = 222
@@ -316,18 +349,46 @@ slot_sof_faction_inflation_until_day = 225
 slot_sof_faction_fondaco_bonuses = 226
 slot_sof_faction_trade_season_mod = 227
 slot_sof_faction_tariff_revenue = 228
+slot_sof_faction_alliance_target = 229
+slot_sof_faction_waqf_patronage = 230
+slot_sof_faction_clergy_influence = 231
+slot_sof_faction_aman_hostage_trp = 232
+slot_sof_faction_sulh_cooldown_day = 233
+slot_sof_faction_levant_event_id = 234
 
-# 235..249: Grandes cargos de corte y votos de Capítulo en Órdenes Militares
+# 235..249: Grandes cargos de corte, consejero proactivo, audiencias y votos de Capítulo (Specs #7 y #8)
 slot_sof_faction_seneschal = 235
 slot_sof_faction_constable = 236
 slot_sof_faction_marshal_office = 237
 slot_sof_faction_chancellor = 238
 slot_sof_faction_chapter_votes = 239
+slot_sof_faction_chamberlain = 240
+slot_sof_faction_court_culture = 241
+slot_sof_faction_advisor_rec_1 = 242
+slot_sof_faction_advisor_rec_2 = 243
+slot_sof_faction_active_recruiters = 244
+slot_sof_faction_active_patrols = 245
+slot_sof_faction_active_captains = 246
+slot_sof_faction_audience_pending = 247
+slot_sof_faction_coexistence_policy = 248
+slot_sof_faction_office_power_cd_day = 249
 
-# 250..264: Contrainteligencia, Masyaf/Hashashin y Cruzada/Yihad por Reliquias
+# 250..264: Contrainteligencia, Masyaf/Hashashin, intriga encubierta y Capítulos de Órdenes (Spec #9)
 slot_sof_faction_counterintel_alert = 250
 slot_sof_faction_masyaf_relation = 251
 slot_sof_faction_holy_war_relic = 252
+slot_sof_faction_kidnap_cooldown_day = 253
+slot_sof_faction_kidnap_captive_trp = 254
+slot_sof_faction_sabotage_supply_days = 255
+slot_sof_faction_spy_econ_intel = 256
+slot_sof_faction_spy_mil_intel = 257
+slot_sof_faction_defection_immunity_day = 258
+slot_sof_faction_chapter_election_day = 259
+slot_sof_faction_chapter_grandmaster_cand = 260
+slot_sof_faction_exile_asylum_count = 261
+slot_sof_faction_order_commune_stance = 262
+slot_sof_faction_levant_event_until_day = 263
+slot_sof_faction_hashashin_immunity_day = 264
 
 # 265..279: Orden Militar/Ribat propia, bonos de Maravillas y mecenazgo erudito
 slot_sof_faction_own_order_charter = 265
@@ -396,4 +457,147 @@ SOF_KWF_REGROUP_COUNTER = 4
 
 # Tecla libre por defecto para shield_bash (V = 47, sin conflicto con clic izq. 224)
 SOF_KEY_SHIELD_BASH_DEFAULT = 47
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #4 (Asedios Avanzados, Guerra Naval y Campamento)
+# ---------------------------------------------------------------------------
+# Blancos de contrabatería de máquinas de asedio (#54)
+SOF_SIEGE_TARGET_NONE = 0
+SOF_SIEGE_TARGET_WALLS = 1
+SOF_SIEGE_TARGET_GRANARIES = 2
+
+# Términos de capitulación bajo bandera blanca (#18/#57)
+SOF_CAPITULATION_NONE = 0
+SOF_CAPITULATION_HONORABLE = 1
+SOF_CAPITULATION_LENIENT = 2
+SOF_CAPITULATION_STRICT = 3
+
+# Capacidad portuaria (#61)
+SOF_PORT_NONE = 0
+SOF_PORT_ANCHORAGE = 1
+SOF_PORT_MINOR = 2
+SOF_PORT_MAJOR = 3
+
+# Flotas auxiliares contratables (#66)
+SOF_AUX_FLEET_GENOA = 1
+SOF_AUX_FLEET_VENICE = 2
+SOF_AUX_FLEET_PISA = 3
+SOF_AUX_FLEET_EGYPT = 4
+
+# Constantes simbólicas de Specs #7 y #8 (Corte Cultural, Guarniciones y Capitanes)
+# ---------------------------------------------------------------------------
+# Cultura de corte (slot_sof_faction_court_culture / slot_sof_advisor_culture)
+SOF_COURT_CULTURE_CRUSADER = 0
+SOF_COURT_CULTURE_ISLAMIC = 1
+
+# Grandes cargos de corte (1..5)
+SOF_OFFICE_NONE = 0
+SOF_OFFICE_SENESCHAL_WAZIR = 1
+SOF_OFFICE_CONSTABLE_ATABEG = 2
+SOF_OFFICE_MARSHAL_HAJIB = 3
+SOF_OFFICE_CHANCELLOR_QADI = 4
+SOF_OFFICE_CHAMBERLAIN_MUHTASIB = 5
+
+# Políticas de raciones del Ayudante de Campamento (slot_sof_camp_ration_policy)
+SOF_RATION_NORMAL = 0
+SOF_RATION_GENEROUS = 1
+SOF_RATION_STRICT = 2
+
+# Políticas de convivencia cultural (slot_sof_faction_coexistence_policy)
+SOF_COEXIST_BALANCED = 0
+SOF_COEXIST_TOLERANT = 1
+SOF_COEXIST_STRICT = 2
+
+# Recomendaciones proactivas del consejero (slot_sof_faction_advisor_rec_1/2)
+SOF_ADVISOR_REC_NONE = 0
+SOF_ADVISOR_REC_REINFORCE_GARRISON = 1
+SOF_ADVISOR_REC_SEND_RECRUITER = 2
+SOF_ADVISOR_REC_HOLD_AUDIENCE = 3
+SOF_ADVISOR_REC_COEXISTENCE_REFUGEES = 4
+SOF_ADVISOR_REC_DEPLOY_PATROL = 5
+SOF_ADVISOR_REC_MOBILIZE_CAPTAIN = 6
+SOF_ADVISOR_REC_RESUPPLY_CAMP = 7
+SOF_ADVISOR_REC_USE_OFFICE_POWER = 8
+
+# Casos de audiencia Cour des Bourgeois / Mazalim (slot_sof_faction_audience_pending)
+SOF_AUDIENCE_NONE = 0
+SOF_AUDIENCE_IRRIGATION = 1
+SOF_AUDIENCE_MARKET_FRAUD = 2
+SOF_AUDIENCE_REFUGEES = 3
+SOF_AUDIENCE_SETTLER_FRICTION = 4
+
+# Roles tácticos de capitanes plebeyos (slot_sof_captain_role)
+SOF_CAPTAIN_ROLE_NONE = 0
+SOF_CAPTAIN_ROLE_PATROL = 1
+SOF_CAPTAIN_ROLE_FORAGE = 2
+SOF_CAPTAIN_ROLE_RELIEF = 3
+
+# Origen del capitán (slot_sof_captain_origin_rank)
+SOF_CAPTAIN_ORIGIN_COMMONER = 0
+SOF_CAPTAIN_ORIGIN_COMPANION = 1
+SOF_CAPTAIN_ORIGIN_BARON = 2
+
+# Constantes simbólicas de Spec #9 (Diplomacia Viva, Dinastía e Intriga)
+# ---------------------------------------------------------------------------
+# Enfoques educativos de herederos (slot_sof_dynasty_education_focus)
+SOF_EDU_NONE = 0
+SOF_EDU_MARTIAL = 1
+SOF_EDU_DIPLOMACY = 2
+SOF_EDU_STEWARDSHIP = 3
+SOF_EDU_INTRIGUE = 4
+
+# Roles de agentes de espionaje (slot_sof_dynasty_education_focus en pool agent)
+SOF_AGENT_ROLE_NONE = 0
+SOF_AGENT_ROLE_ECONOMIC = 1
+SOF_AGENT_ROLE_MILITARY = 2
+SOF_AGENT_ROLE_COUNTERINTEL = 3
+SOF_AGENT_ROLE_SABOTAGE = 4
+
+# Estados de agentes de espionaje (slot_sof_agent_state)
+SOF_AGENT_STATE_IDLE = 0
+SOF_AGENT_STATE_DEPLOYED = 1
+SOF_AGENT_STATE_COMPROMISED = 2
+SOF_AGENT_STATE_CAPTURED = 3
+
+# Bitmask de embajadas externas y cartas de franquicia (slot_sof_faction_embassy_flags)
+SOF_EMBASSY_BYZANTIUM = 1
+SOF_EMBASSY_VENICE_ROME = 2
+SOF_EMBASSY_BAGHDAD = 4
+SOF_EMBASSY_CHARTER = 8
+
+# Eventos dinámicos y desastres del Levante (slot_sof_faction_levant_event_id)
+SOF_EVENT_NONE = 0
+SOF_EVENT_CRUSADER_FLEET = 1
+SOF_EVENT_EASTERN_COLUMN = 2
+SOF_EVENT_SYRIA_EARTHQUAKE = 3
+SOF_EVENT_LOCUST_PLAGUE = 4
+SOF_EVENT_GREAT_HAJJ = 5
+
+# Tipos de regalo cultural (#17)
+SOF_GIFT_FALCONS = 1
+SOF_GIFT_BYZANTINE_SILK = 2
+SOF_GIFT_MANUSCRIPTS = 3
+SOF_GIFT_ARABIAN_HORSE = 4
+
+# Peticiones ante Patriarcado Latino / Ulemas (#20)
+SOF_CLERGY_PEACE_ARBITRATION = 1
+SOF_CLERGY_LIFT_EMBARGO = 2
+SOF_CLERGY_LEGITIMATION = 3
+
+# Operaciones encubiertas de intriga
+SOF_COVERT_SABOTAGE_SUPPLY = 1
+SOF_COVERT_KIDNAP_NOBLE = 2
+SOF_COVERT_FOMENT_TREASON = 3
+SOF_COVERT_RANSOM_CAPTIVE = 4
+
+# Tratos con Masyaf / Hashashin (#19)
+SOF_MASYAF_INTEL = 1
+SOF_MASYAF_IMMUNITY = 2
+SOF_MASYAF_PILLOW_DAGGER = 3
+
+# Postura ante rivalidad Órdenes Militares vs. Comunas Italianas (#42)
+SOF_STANCE_NEUTRAL = 0
+SOF_STANCE_ORDERS = 1
+SOF_STANCE_COMMUNES = 2
+SOF_STANCE_MEDIATOR = 3
 

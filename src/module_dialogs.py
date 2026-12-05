@@ -3310,13 +3310,11 @@ dialogs = [
       (neg|is_between, "$g_talk_troop", "trp_knight_1_1", "trp_kingdom_1_pretender"),
       (neg|is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1"),
       (neg|is_between, "$g_talk_troop", "trp_kingdom_1_pretender", "trp_knight_1_1_wife"),
-      (assign, reg0, 49),
-      (try_begin),
-        (is_between, "$players_kingdom", "fac_kingdom_1", "fac_kingdoms_end"),
-        (call_script, "script_dplmc_get_troop_standing_in_faction", "trp_player", "$players_kingdom"),
-      (end_try),
-      (this_or_next|ge, reg0, 50),
+      # Spec #8: solo Rey/Sultan/Gran Maestre (Rango 6 o lider de reino) y vinculo >= 80 (o conyuge)
+      (this_or_next|troop_slot_ge, "trp_player", slot_sof_player_rank, SOF_RANK_MONARCH),
       (faction_slot_eq, "$players_kingdom", 11, "trp_player"),
+      (this_or_next|troop_slot_ge, "$g_talk_troop", slot_sof_companion_bond, 80),
+      (troop_slot_eq, "trp_player", 30, "$g_talk_troop"),
     ],
     "Would you be interested in holding a fief?",
     "member_fief_grant_1",
@@ -4289,7 +4287,7 @@ dialogs = [
         (val_sub, ":var2", "$g_companions_banner_id"),
         (store_add, ":var1", "spr_banner_a", ":var2"),
         (troop_set_slot, "$g_talk_troop", 13, ":var1"),
-        (val_add, "$g_companions_banner_id", 0),
+        (val_add, "$g_companions_banner_id", 1),
         (troop_set_slot, "$g_talk_troop", 2, 2),
       (end_try),
       (troop_set_slot, "$g_talk_troop", 82, 6),
@@ -28627,6 +28625,13 @@ dialogs = [
 
   [plyr|anyone, "lord_talk",
     [
+      (is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1_wife"),
+    ],
+    "Tratar diplomacia viva (hudna, alianza, regalos o Aman).",
+    "sof_diplomacy_lord_hub", []],
+
+  [plyr|anyone, "lord_talk",
+    [
       (ge, "$g_talk_troop_faction_relation", 0),
       (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
     ],
@@ -44720,3 +44725,15 @@ dialogs.extend(SOF_BATTLES_DIALOGS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_DIALOGS
 dialogs.extend(SOF_VILLAGES_DIALOGS)
+
+# --- Spec #4: sieges-naval-and-levant-warfare ---
+from sof_sieges import SOF_SIEGES_DIALOGS
+dialogs.extend(SOF_SIEGES_DIALOGS)
+
+# --- Specs #7 y #8: household-court-and-captains ---
+from sof_court import SOF_COURT_DIALOGS
+dialogs.extend(SOF_COURT_DIALOGS)
+
+# --- Spec #9: living-diplomacy-dynasty-intrigue ---
+from sof_diplomacy import SOF_DIPLOMACY_DIALOGS
+dialogs.extend(SOF_DIPLOMACY_DIALOGS)

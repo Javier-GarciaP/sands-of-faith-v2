@@ -1033,6 +1033,7 @@ sof_econ_lord_hub
 sof_battles_warcouncil_hub
 sof_villages_lord_hub
 sof_diplomacy_lord_hub
+sof_dlc_worthy_enemy_talk
 lord_leave_give_quest
 enemy_lord_tell_mission
 lady_journey_1

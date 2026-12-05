@@ -207,7 +207,7 @@ slot_sof_civic_contract_type = 467
 slot_sof_civic_contract_due_day = 468
 slot_sof_lord_pledge_enforced = 469
 
-# 470..484: Guardia Juramentada, veteranos, Orden propia, arma de linaje y Loadout
+# 470..484: Guardia Juramentada, veteranos, Orden propia, arma de linaje, Loadout y DLC (Spec #12)
 slot_sof_sworn_guard_slot = 470
 slot_sof_veteran_nickname_id = 471
 slot_sof_veteran_battles = 472
@@ -215,6 +215,14 @@ slot_sof_own_order_rank = 473
 slot_sof_lineage_weapon_item = 474
 slot_sof_lineage_weapon_kills = 475
 slot_sof_active_loadout_index = 476
+slot_sof_sworn_guard_doctrine = 477
+slot_sof_sworn_guard_heraldry = 478
+slot_sof_lineage_forge_ready_day = 479
+slot_sof_lineage_forge_tier = 480
+slot_sof_st_lazarus_vow = 481
+slot_sof_solemn_vow_target = 482
+slot_sof_heroic_event_cd_day = 483
+slot_sof_furusiya_champion_rank = 484
 
 # 485..499: Espionaje personal, gremios, epítetos y margen libre
 slot_sof_spy_network_level = 485
@@ -390,11 +398,22 @@ slot_sof_faction_order_commune_stance = 262
 slot_sof_faction_levant_event_until_day = 263
 slot_sof_faction_hashashin_immunity_day = 264
 
-# 265..279: Orden Militar/Ribat propia, bonos de Maravillas y mecenazgo erudito
+# 265..279: Orden Militar/Ribat propia, bonos de Maravillas, mecenazgo erudito y estado DLC (Spec #12)
 slot_sof_faction_own_order_charter = 265
 slot_sof_faction_own_order_doctrine = 266
 slot_sof_faction_wonder_bonus_flags = 267
 slot_sof_faction_scholar_patronage = 268
+slot_sof_faction_own_order_center = 269
+slot_sof_faction_own_order_strength = 270
+slot_sof_faction_heroic_event_type = 271
+slot_sof_faction_heroic_event_bonus = 272
+slot_sof_faction_infiltration_center = 273
+slot_sof_faction_infiltration_cover = 274
+slot_sof_faction_fidai_threat_level = 275
+slot_sof_faction_mutiny_risk = 276
+slot_sof_faction_banquet_cd_day = 277
+slot_sof_faction_furusiya_next_day = 278
+slot_sof_faction_trial_combat_target = 279
 
 # 280..299: Actos I-IV, 4 Vías de Victoria, Crisis Final y Cinemáticas (Spec #11)
 slot_sof_campaign_act = 280
@@ -683,4 +702,91 @@ SOF_VOICE_ACT_III_CROWN = 3
 SOF_VOICE_ACT_IV_CRISIS = 4
 SOF_VOICE_CRISIS_CALL_TO_ARMS = 5
 SOF_VOICE_EPILOGUE_VICTORY = 6
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #12 (DLC Sangre, Honor y Legado de Outremer)
+# ---------------------------------------------------------------------------
+# #151 Guardia Juramentada y Loadouts
+SOF_SWORN_DOCTRINE_NONE = 0
+SOF_SWORN_DOCTRINE_PROTECT = 1
+SOF_SWORN_DOCTRINE_AVENGE = 2
+
+SOF_LOADOUT_HEAVY_FIELD = 1
+SOF_LOADOUT_SIEGE_ASSAULT = 2
+SOF_LOADOUT_DESERT_LIGHT = 3
+
+# #152 Eventos heroicos en vivo
+SOF_HEROIC_EVENT_NONE = 0
+SOF_HEROIC_EVENT_KING_FALLEN = 1
+SOF_HEROIC_EVENT_BREACH_DUEL = 2
+SOF_HEROIC_EVENT_DESPERATE_CHARGE = 3
+
+# #154 Grandes Reliquias Sagradas (1..6 mapeadas a itm_sof_pool_relic_01..06)
+SOF_RELIC_NONE = 0
+SOF_RELIC_TRUE_CROSS = 1
+SOF_RELIC_BANNER_OF_PROPHET = 2
+SOF_RELIC_HOLY_LANCE = 3
+SOF_RELIC_SWORD_OF_KHALID = 4
+SOF_RELIC_RELIQUARY_ST_GEORGE = 5
+SOF_RELIC_MANTLE_OF_DAMASCUS = 6
+
+# #157 Guerra psicológica en asedios
+SOF_PSYWAR_NAQQARA_DRUMS = 1
+SOF_PSYWAR_SAFE_CONDUCT_ARROWS = 2
+SOF_PSYWAR_TERROR_PROCLAMATION = 3
+
+# #160 Votos solemnes de Cruzada / Nadr
+SOF_VOW_NONE = 0
+SOF_VOW_CONQUER_FORTRESS = 1
+SOF_VOW_LIBERATE_CAPTIVE = 2
+SOF_VOW_PILGRIMAGE_JERUSALEM = 3
+SOF_VOW_DEFEAT_RIVAL = 4
+
+# #162 Infiltración urbana real (disfraces y operaciones)
+SOF_INFIL_COVER_NONE = 0
+SOF_INFIL_COVER_PILGRIM = 1
+SOF_INFIL_COVER_MERCHANT = 2
+SOF_INFIL_COVER_MINSTREL = 3
+
+SOF_INFIL_OP_BRIBE_GUARD = 1
+SOF_INFIL_OP_SABOTAGE_CISTERN = 2
+SOF_INFIL_OP_EXTRACT_INTEL = 3
+
+# #163 Medicina de campaña, heridas persistentes y Orden de San Lázaro
+SOF_WOUND_NONE = 0
+SOF_WOUND_LIGHT_CUT = 1
+SOF_WOUND_DEEP_INFECTION = 2
+SOF_WOUND_HEAT_FEVER = 3
+SOF_WOUND_LEPROSY_MARK = 4
+
+# #164 Motines pos-asedio y disciplina de saqueo
+SOF_MUTINY_PAY_GOLD = 1
+SOF_MUTINY_IRON_DISCIPLINE = 2
+SOF_MUTINY_HONORABLE_SHARE = 3
+
+# #166 Regla de Orden Militar / Hermandad Ribat propia
+SOF_ORDER_RULE_NONE = 0
+SOF_ORDER_RULE_HOSPITALLER = 1
+SOF_ORDER_RULE_DESERT_CAVALRY = 2
+SOF_ORDER_RULE_SIEGE_ENGINEERS = 3
+
+# #168 Disciplinas del Gran Torneo Internacional Furusiya
+SOF_FURUSIYA_JOUST = 1
+SOF_FURUSIYA_QABAQ = 2
+SOF_FURUSIYA_GRAND_MELEE = 3
+
+# #170 5 Maravillas Históricas de Tierra Santa (ID 1..5 y bitmask de bonos)
+SOF_WONDER_NONE = 0
+SOF_WONDER_ACRE_CHAIN_HARBOR = 1
+SOF_WONDER_JERUSALEM_HOSPITAL = 2
+SOF_WONDER_DAMASCUS_BIMARISTAN = 3
+SOF_WONDER_ALEXANDRIA_PHAROS = 4
+SOF_WONDER_KRAK_TRIPLE_WALL = 5
+
+SOF_WONDER_BIT_ACRE = 1
+SOF_WONDER_BIT_JERUSALEM = 2
+SOF_WONDER_BIT_DAMASCUS = 4
+SOF_WONDER_BIT_ALEXANDRIA = 8
+SOF_WONDER_BIT_KRAK = 16
+
 

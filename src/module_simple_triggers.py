@@ -7802,3 +7802,7 @@ simple_triggers.extend(SOF_DIPLOMACY_SIMPLE_TRIGGERS)
 # --- Spec #11: campaign-acts-endgame-and-cinematics ---
 from sof_campaign import SOF_CAMPAIGN_SIMPLE_TRIGGERS
 simple_triggers.extend(SOF_CAMPAIGN_SIMPLE_TRIGGERS)
+
+# --- Spec #12: dlc-blood-honor-and-legacy ---
+from sof_dlc import SOF_DLC_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_DLC_SIMPLE_TRIGGERS)

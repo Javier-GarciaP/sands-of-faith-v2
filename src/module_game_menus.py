@@ -2254,6 +2254,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_dlc",
+      [],
+      "DLC_Sangre,_Honor_y_Legado_(Spec_#12).",
+      [
+        (jump_to_menu, "mnu_sof_dlc_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -27652,3 +27660,7 @@ game_menus.extend(SOF_DIPLOMACY_MENUS)
 # --- Spec #11: campaign-acts-endgame-and-cinematics ---
 from sof_campaign import SOF_CAMPAIGN_MENUS
 game_menus.extend(SOF_CAMPAIGN_MENUS)
+
+# --- Spec #12: dlc-blood-honor-and-legacy ---
+from sof_dlc import SOF_DLC_MENUS
+game_menus.extend(SOF_DLC_MENUS)

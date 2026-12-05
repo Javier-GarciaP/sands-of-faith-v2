@@ -900,6 +900,7 @@ scripts = [
       (end_try),
       (call_script, "script_tpe_initialize_player_settings"),
     (end_try),
+    (call_script, "script_sof_economy_do_init_world"),
   ]),
 
   ("game_get_use_string",
@@ -3425,6 +3426,9 @@ scripts = [
     (store_add, ":var4", 100, ":var2"),
     (val_mul, ":var1", ":var4"),
     (val_div, ":var1", 100),
+    (call_script, "script_sof_economy_get_price_modifier", ":var0", "$g_encountered_party", 0),
+    (val_mul, ":var1", reg0),
+    (val_div, ":var1", 100),
     (assign, reg0, ":var1"),
     (set_trigger_result, reg0),
   ]),
@@ -3512,6 +3516,9 @@ scripts = [
       (val_add, ":var1", reg0),
     (end_try),
     (val_div, ":var1", ":var11"),
+    (call_script, "script_sof_economy_get_price_modifier", ":var0", "$g_encountered_party", 1),
+    (val_mul, ":var1", reg0),
+    (val_div, ":var1", 100),
     (assign, reg0, ":var1"),
     (set_trigger_result, reg0),
   ]),
@@ -13221,6 +13228,9 @@ scripts = [
     (faction_get_slot, ":var15", ":var9", 202),
     (val_mul, ":var15", -5),
     (val_add, ":var7", ":var15"),
+    (call_script, "script_sof_economy_get_tariff_and_safety_mod", ":var1"),
+    (val_mul, ":var7", reg0),
+    (val_div, ":var7", 100),
     (val_mul, ":var6", ":var7"),
     (val_add, ":var6", 50),
     (val_div, ":var6", 100),
@@ -18621,6 +18631,7 @@ scripts = [
       (val_max, ":var2", 0),
       (troop_set_slot, ":var0", 11, ":var2"),
     (end_try),
+    (call_script, "script_sof_economy_do_process_lord_loan_tick", ":var0"),
   ]),
 
   ("cf_reinforce_party",
@@ -41237,6 +41248,7 @@ scripts = [
     (assign, reg4, ":var6"),
     (assign, reg5, ":var10"),
     (assign, reg10, ":var14"),
+    (call_script, "script_sof_economy_do_adjust_enterprise_regs", ":var0", ":var1"),
   ]),
 
   ("replace_scene_items_with_spawn_items_before_ms",
@@ -83910,3 +83922,7 @@ scripts = [
   ]),
 
 ]
+
+# --- Spec #5: levant-economy-and-honorable-wealth ---
+from sof_economy import SOF_ECONOMY_SCRIPTS
+scripts.extend(SOF_ECONOMY_SCRIPTS)

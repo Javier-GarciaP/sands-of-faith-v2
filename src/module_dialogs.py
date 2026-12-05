@@ -28602,6 +28602,15 @@ dialogs = [
     [
       (ge, "$g_talk_troop_faction_relation", 0),
       (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
+      (is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1_wife"),
+    ],
+    "Tratar prestamos privados y prendas de credito.",
+    "sof_econ_lord_hub", []],
+
+  [plyr|anyone, "lord_talk",
+    [
+      (ge, "$g_talk_troop_faction_relation", 0),
+      (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
     ],
     "I must beg my leave.",
     "lord_leave",
@@ -32511,6 +32520,14 @@ dialogs = [
       (call_script, "script_set_player_relation_with_faction", "$g_encountered_party_faction", ":var0"),
       (call_script, "script_diplomacy_party_attacks_neutral", "p_main_party", "$g_encountered_party"),
     ]],
+
+  [plyr|anyone, "merchant_talk",
+    [
+      (party_slot_eq, "$g_encountered_party", 0, 11),
+      (eq, "$talk_context", 2),
+    ],
+    "Consultar seguridad de la ruta, commenda y viaje escoltado.",
+    "sof_econ_caravan_hub", []],
 
   [plyr|anyone, "merchant_talk",
     [],
@@ -38419,6 +38436,11 @@ dialogs = [
 
   [plyr|anyone, "mayor_talk",
     [],
+    "Tratar contratos civicos, ingenieria y talleres gremiales.",
+    "sof_econ_mayor_hub", []],
+
+  [plyr|anyone, "mayor_talk",
+    [],
     "[Leave]",
     "close_window",
     []],
@@ -41010,6 +41032,11 @@ dialogs = [
     "What goods should I buy here to trade with other towns?",
     "trade_info_request",
     []],
+
+  [plyr|anyone, "goods_merchant_talk",
+    [],
+    "Consultar mercados del Levante, commenda, subastas y caravanas.",
+    "sof_econ_goods_merchant_hub", []],
 
   [plyr|anyone, "goods_merchant_talk",
     [],
@@ -44653,3 +44680,7 @@ dialogs = [
     ]],
 
 ]
+
+# --- Spec #5: levant-economy-and-honorable-wealth ---
+from sof_economy import SOF_ECONOMY_DIALOGS
+dialogs.extend(SOF_ECONOMY_DIALOGS)

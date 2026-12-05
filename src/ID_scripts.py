@@ -1190,5 +1190,25 @@ script_sof_diplomacy_do_covert_operation = 1188
 script_sof_diplomacy_do_masyaf_deal = 1189
 script_sof_diplomacy_do_daily_tick = 1190
 script_sof_diplomacy_do_weekly_tick = 1191
+script_sof_campaign_do_init_world = 1192
+script_sof_campaign_get_overview = 1193
+script_sof_campaign_get_victory_scores = 1194
+script_sof_campaign_get_act_requirements = 1195
+script_sof_campaign_get_crisis_status = 1196
+script_sof_campaign_get_chronicle_entry = 1197
+script_sof_campaign_get_living_rumor = 1198
+script_sof_campaign_get_audio_state = 1199
+script_sof_campaign_do_set_mode = 1200
+script_sof_campaign_do_recalculate_scores = 1201
+script_sof_campaign_do_evaluate_act_progression = 1202
+script_sof_campaign_do_trigger_crisis = 1203
+script_sof_campaign_do_crisis_countermeasure = 1204
+script_sof_campaign_do_claim_victory = 1205
+script_sof_campaign_do_trigger_chronicle = 1206
+script_sof_campaign_do_advance_rumor_queue = 1207
+script_sof_campaign_do_update_music = 1208
+script_sof_campaign_do_dispatch_voice_hook = 1209
+script_sof_campaign_do_daily_tick = 1210
+script_sof_campaign_do_weekly_tick = 1211
 
 

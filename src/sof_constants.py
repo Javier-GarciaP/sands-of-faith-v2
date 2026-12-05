@@ -396,13 +396,27 @@ slot_sof_faction_own_order_doctrine = 266
 slot_sof_faction_wonder_bonus_flags = 267
 slot_sof_faction_scholar_patronage = 268
 
-# 280..299: Actos I-IV, 4 Vías de Victoria y Crisis Final
+# 280..299: Actos I-IV, 4 Vías de Victoria, Crisis Final y Cinemáticas (Spec #11)
 slot_sof_campaign_act = 280
 slot_sof_victory_military_score = 281
 slot_sof_victory_economic_score = 282
 slot_sof_victory_diplomatic_score = 283
 slot_sof_victory_legacy_score = 284
 slot_sof_final_crisis_state = 285
+slot_sof_faction_campaign_mode = 286
+slot_sof_faction_act_rewards_mask = 287
+slot_sof_faction_crisis_phase = 288
+slot_sof_faction_crisis_start_day = 289
+slot_sof_faction_crisis_deadline_day = 290
+slot_sof_faction_crisis_strength = 291
+slot_sof_faction_crisis_target_center = 292
+slot_sof_faction_victory_achieved_type = 293
+slot_sof_faction_victory_achieved_day = 294
+slot_sof_faction_chronicle_entries_mask = 295
+slot_sof_faction_last_chronicle_id = 296
+slot_sof_faction_rumor_queue_index = 297
+slot_sof_faction_music_situation_id = 298
+slot_sof_faction_voice_hook_id = 299
 
 # ---------------------------------------------------------------------------
 # Constantes simbólicas de Spec #3 (Batallas Tácticas y Guerra Épica)
@@ -600,4 +614,73 @@ SOF_STANCE_NEUTRAL = 0
 SOF_STANCE_ORDERS = 1
 SOF_STANCE_COMMUNES = 2
 SOF_STANCE_MEDIATOR = 3
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #11 (Actos I-IV, Victoria, Crisis y Cinemáticas)
+# ---------------------------------------------------------------------------
+# Modo de campaña (slot_sof_faction_campaign_mode)
+SOF_CAMPAIGN_MODE_NARRATIVE = 0
+SOF_CAMPAIGN_MODE_SANDBOX = 1
+
+# Actos de campaña (slot_sof_campaign_act)
+SOF_ACT_I_PILGRIM = 1
+SOF_ACT_II_BANNER = 2
+SOF_ACT_III_CROWN = 3
+SOF_ACT_IV_RECKONING = 4
+
+# Vías de victoria (slot_sof_faction_victory_achieved_type)
+SOF_VICTORY_NONE = 0
+SOF_VICTORY_MILITARY = 1
+SOF_VICTORY_ECONOMIC = 2
+SOF_VICTORY_DIPLOMATIC = 3
+SOF_VICTORY_LEGACY = 4
+
+# Estados de Crisis Final (slot_sof_final_crisis_state)
+SOF_CRISIS_DORMANT = 0
+SOF_CRISIS_WARNING = 1
+SOF_CRISIS_ACTIVE = 2
+SOF_CRISIS_DESPERATE = 3
+SOF_CRISIS_VICTORY = 4
+SOF_CRISIS_FALLBACK = 5
+
+# Fases de Crisis Final (slot_sof_faction_crisis_phase)
+SOF_CRISIS_PHASE_NONE = 0
+SOF_CRISIS_PHASE_HERALD = 1
+SOF_CRISIS_PHASE_INVASION = 2
+SOF_CRISIS_PHASE_COUNTER = 3
+SOF_CRISIS_PHASE_RESOLVED = 4
+
+# Contramedidas de Crisis Final
+SOF_CRISIS_ACTION_MILITARY = 1
+SOF_CRISIS_ACTION_DIPLOMATIC = 2
+SOF_CRISIS_ACTION_LOGISTICS = 3
+
+# IDs de manuscritos iluminados / crónicas y cinemáticas 3D in-engine (1..10)
+SOF_CHRONICLE_ACT_I = 1
+SOF_CHRONICLE_ACT_II = 2
+SOF_CHRONICLE_ACT_III = 3
+SOF_CHRONICLE_ACT_IV = 4
+SOF_CHRONICLE_CRISIS_DAWN = 5
+SOF_CHRONICLE_CRISIS_CLIMAX = 6
+SOF_CHRONICLE_EPILOGUE_MILITARY = 7
+SOF_CHRONICLE_EPILOGUE_ECONOMIC = 8
+SOF_CHRONICLE_EPILOGUE_DIPLOMATIC = 9
+SOF_CHRONICLE_EPILOGUE_LEGACY = 10
+
+# Situaciones musicales dinámicas por Acto / Crisis (slot_sof_faction_music_situation_id)
+SOF_MUSIC_ACT_I_PILGRIM = 1
+SOF_MUSIC_ACT_II_RISE = 2
+SOF_MUSIC_ACT_III_WAR = 3
+SOF_MUSIC_ACT_IV_RECKONING = 4
+SOF_MUSIC_CRISIS_SIEGE = 5
+SOF_MUSIC_VICTORY_EPILOGUE = 6
+
+# Ganchos opcionales de voz .ogg (ElevenLabs — preparados sin exigir archivos aún)
+SOF_VOICE_NONE = 0
+SOF_VOICE_ACT_I_INTRO = 1
+SOF_VOICE_ACT_II_BANNER = 2
+SOF_VOICE_ACT_III_CROWN = 3
+SOF_VOICE_ACT_IV_CRISIS = 4
+SOF_VOICE_CRISIS_CALL_TO_ARMS = 5
+SOF_VOICE_EPILOGUE_VICTORY = 6
 

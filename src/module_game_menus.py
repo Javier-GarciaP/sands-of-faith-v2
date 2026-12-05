@@ -2246,6 +2246,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_campaign",
+      [],
+      "Campana,_Actos_y_Victoria_(Spec_#11).",
+      [
+        (jump_to_menu, "mnu_sof_campaign_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -27640,3 +27648,7 @@ game_menus.extend(SOF_COURT_MENUS)
 # --- Spec #9: living-diplomacy-dynasty-intrigue ---
 from sof_diplomacy import SOF_DIPLOMACY_MENUS
 game_menus.extend(SOF_DIPLOMACY_MENUS)
+
+# --- Spec #11: campaign-acts-endgame-and-cinematics ---
+from sof_campaign import SOF_CAMPAIGN_MENUS
+game_menus.extend(SOF_CAMPAIGN_MENUS)

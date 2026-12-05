@@ -2222,6 +2222,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_sieges",
+      [],
+      "Campamento_Vivo_y_Flota_(Spec_#4).",
+      [
+        (jump_to_menu, "mnu_sof_sieges_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -8577,6 +8585,14 @@ game_menus = [
       (end_try),
     ],
     [
+      ("siege_sof_advanced",
+      [],
+      "Operaciones_de_Asedio_Avanzado_(Spec_#4).",
+      [
+        (jump_to_menu, "mnu_sof_sieges_siege_hub"),
+      ]
+      ),
+
       ("siege_request_meeting",
       [
         (eq, "$cant_talk_to_enemy", 0),
@@ -13603,6 +13619,17 @@ game_menus = [
       "{reg5?Continue_collecting_taxes:Collect_taxes}_due_to_{s1}.",
       [
         (jump_to_menu, "mnu_collect_taxes"),
+      ]
+      ),
+
+      ("town_sof_port",
+      [
+        (party_get_slot, ":port_cap", "$current_town", 679), # slot_sof_port_fleet_capacity
+        (gt, ":port_cap", 0),
+      ],
+      "Capitania_de_Puerto_y_Flotas_(Spec_#4).",
+      [
+        (jump_to_menu, "mnu_sof_sieges_port_hub"),
       ]
       ),
 
@@ -27585,3 +27612,7 @@ game_menus.extend(SOF_BATTLES_MENUS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_MENUS
 game_menus.extend(SOF_VILLAGES_MENUS)
+
+# --- Spec #4: sieges-naval-and-levant-warfare ---
+from sof_sieges import SOF_SIEGES_MENUS
+game_menus.extend(SOF_SIEGES_MENUS)

@@ -44720,3 +44720,7 @@ dialogs.extend(SOF_BATTLES_DIALOGS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_DIALOGS
 dialogs.extend(SOF_VILLAGES_DIALOGS)
+
+# --- Spec #4: sieges-naval-and-levant-warfare ---
+from sof_sieges import SOF_SIEGES_DIALOGS
+dialogs.extend(SOF_SIEGES_DIALOGS)

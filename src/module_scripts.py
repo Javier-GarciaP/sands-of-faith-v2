@@ -903,6 +903,7 @@ scripts = [
     (call_script, "script_sof_economy_do_init_world"),
     (call_script, "script_sof_battles_do_init"),
     (call_script, "script_sof_villages_do_init_world"),
+    (call_script, "script_sof_sieges_do_init_world"),
   ]),
 
   ("game_get_use_string",
@@ -83939,3 +83940,7 @@ scripts.extend(SOF_BATTLES_SCRIPTS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_SCRIPTS
 scripts.extend(SOF_VILLAGES_SCRIPTS)
+
+# --- Spec #4: sieges-naval-and-levant-warfare ---
+from sof_sieges import SOF_SIEGES_SCRIPTS
+scripts.extend(SOF_SIEGES_SCRIPTS)

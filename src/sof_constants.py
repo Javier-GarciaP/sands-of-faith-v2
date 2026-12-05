@@ -23,6 +23,95 @@ spt_sof_outpost = 35
 spt_sof_fort = 53
 
 # ---------------------------------------------------------------------------
+# Constantes de dominio Spec #5 (Economía levantina y riqueza honorable)
+# ---------------------------------------------------------------------------
+# Políticas arancelarias (#9 — acotado a 3 políticas simples por ciudad)
+SOF_TARIFF_BALANCED = 0
+SOF_TARIFF_FREE_TRADE = 1
+SOF_TARIFF_PROTECTIONIST = 2
+
+# Repúblicas Marítimas para concesiones de Fondacos (#3)
+SOF_REPUBLIC_NONE = 0
+SOF_REPUBLIC_VENICE = 1
+SOF_REPUBLIC_GENOA = 2
+SOF_REPUBLIC_PISA = 3
+
+# Flags bitmask de infraestructura regional (#10)
+SOF_INFRA_KHAN = 1
+SOF_INFRA_CISTERN = 2
+SOF_INFRA_ROAD = 4
+
+# ---------------------------------------------------------------------------
+# Constantes de dominio Spec #6 (Ascenso plebeyo, aldeas, torneos y contratos)
+# ---------------------------------------------------------------------------
+# Política fiscal de aldeas
+SOF_VILLAGE_TAX_BALANCED = 0
+SOF_VILLAGE_TAX_LOW = 1
+SOF_VILLAGE_TAX_HIGH = 2
+
+# Bitmask de mejoras productivas medievales de aldea (cuadrícula 2x3)
+SOF_VILLAGE_UPG_IRRIGATION = 1
+SOF_VILLAGE_UPG_MILL = 2
+SOF_VILLAGE_UPG_MARKET = 4
+SOF_VILLAGE_UPG_SMITHY = 8
+SOF_VILLAGE_UPG_GRANARY = 16
+SOF_VILLAGE_UPG_MILITIA_HALL = 32
+
+# Títulos menores honoríficos de torneo
+SOF_TOURNAMENT_TITLE_NONE = 0
+SOF_TOURNAMENT_TITLE_CHAMPION = 1
+SOF_TOURNAMENT_TITLE_ROYAL_JOUSTER = 2
+SOF_TOURNAMENT_TITLE_LAUREATE = 3
+SOF_TOURNAMENT_TITLE_GRAND_PALADIN = 4
+
+# Legados personales (#28)
+SOF_LEGACY_NONE = 0
+SOF_LEGACY_FINANCIER = 1
+SOF_LEGACY_POLYGLOT = 2
+SOF_LEGACY_ARTISAN_PATRON = 3
+SOF_LEGACY_MEDIATOR = 4
+
+# Epítetos dinámicos (#27)
+SOF_EPITHET_NONE = 0
+SOF_EPITHET_THE_JUST = 1
+SOF_EPITHET_THE_MERCHANT = 2
+SOF_EPITHET_THE_WISE = 3
+SOF_EPITHET_THE_OATHBREAKER = 4
+SOF_EPITHET_THE_CHAMPION = 5
+SOF_EPITHET_THE_PROTECTOR = 6
+
+# Tipos de contratos del tablón (#25, #35, #77-#88)
+SOF_CONTRACT_NONE = 0
+SOF_CONTRACT_GUILD = 1
+SOF_CONTRACT_OUTLAW_BOUNTY = 2
+SOF_CONTRACT_PILGRIM_HAJJ = 3
+SOF_CONTRACT_SPICE_CARAVAN = 4
+SOF_CONTRACT_MERCENARY = 5
+SOF_CONTRACT_PRISONER_RESCUE = 6
+SOF_CONTRACT_EXPEDITION_RELIC = 7
+SOF_CONTRACT_BORDER_PATROL = 8
+SOF_CONTRACT_MILITARY_ORDER = 9
+SOF_CONTRACT_FUTUWWA_GHAZI = 10
+SOF_CONTRACT_SUPPLY_CONVOY = 11
+SOF_CONTRACT_REGIONAL_CRISIS = 12
+
+# Bitmask de tratados traducidos (#29 Scriptorium / Bayt al-Hikma)
+SOF_TREATISE_AGRONOMY = 1
+SOF_TREATISE_MEDICINE = 2
+SOF_TREATISE_ENGINEERING = 4
+SOF_TREATISE_LAW = 8
+
+# Bitmask de hitos de campaña (#26)
+SOF_MILESTONE_FIRST_TOURNEY = 1
+SOF_MILESTONE_FIEF_HOLDER = 2
+SOF_MILESTONE_VILLAGE_PROSPERITY = 4
+SOF_MILESTONE_PILGRIM_GUARDIAN = 8
+SOF_MILESTONE_BOUNTY_HUNTER = 16
+SOF_MILESTONE_GUILD_MASTER = 32
+SOF_MILESTONE_SCHOLAR_PATRON = 64
+SOF_MILESTONE_ORDER_ALLY = 128
+
+# ---------------------------------------------------------------------------
 # Anclas posicionales de la línea base v2.3 y tamaños de pools reservados
 # ---------------------------------------------------------------------------
 SOF_BASE_TROOPS_COUNT = 992
@@ -47,6 +136,8 @@ slot_sof_fief_de_bourse_center = 404
 slot_sof_fief_de_bourse_rent = 405
 slot_sof_tournament_patron_title = 406
 slot_sof_murder_grievance_score = 407
+slot_sof_tournament_wins_count = 408
+slot_sof_tournament_last_win_day = 409
 
 # 410..424: Compañeros y capitanes plebeyos
 slot_sof_companion_trust = 410
@@ -69,7 +160,7 @@ slot_sof_wound_recovery_days = 432
 slot_sof_heir_designated = 433
 slot_sof_succession_generation = 434
 
-# 440..454: Némesis, Rivalidad Caballeresca y pacto de traición al cuerno
+# 440..454: Némesis, Rivalidad Caballeresca, pacto al cuerno y métricas tácticas (Spec #3)
 slot_sof_nemesis_state = 440
 slot_sof_nemesis_wins_vs_player = 441
 slot_sof_nemesis_losses_vs_player = 442
@@ -78,6 +169,13 @@ slot_sof_nemesis_epithet_id = 444
 slot_sof_worthy_enemy_score = 445
 slot_sof_horn_betrayal_pact_faction = 446
 slot_sof_horn_betrayal_pact_price = 447
+slot_sof_battle_veteran_rank = 448
+slot_sof_battle_veteran_kills = 449
+slot_sof_battle_fervor_aura = 450
+slot_sof_battle_fatigue_score = 451
+slot_sof_battle_chronicle_wins = 452
+slot_sof_battle_chronicle_duels = 453
+slot_sof_battle_chronicle_banners = 454
 
 # 455..469: Banca Templaria/Hawala, solvencia, préstamos y favores
 slot_sof_bank_deposit = 455
@@ -87,6 +185,14 @@ slot_sof_lord_loan_amount = 458
 slot_sof_lord_loan_due_day = 459
 slot_sof_lord_pledge_center = 460
 slot_sof_accounting_favors = 461
+slot_sof_hawala_balance = 462
+slot_sof_bank_debt_due_day = 463
+slot_sof_merchant_seal_tier = 464
+slot_sof_commenda_party_id = 465
+slot_sof_civic_contract_center = 466
+slot_sof_civic_contract_type = 467
+slot_sof_civic_contract_due_day = 468
+slot_sof_lord_pledge_enforced = 469
 
 # 470..484: Guardia Juramentada, veteranos, Orden propia, arma de linaje y Loadout
 slot_sof_sworn_guard_slot = 470
@@ -102,11 +208,22 @@ slot_sof_spy_network_level = 485
 slot_sof_spy_target_center = 486
 slot_sof_guild_reputation = 487
 slot_sof_dynamic_epithet_id = 488
+slot_sof_milestone_flags = 489
+slot_sof_active_contract_type = 490
+slot_sof_active_contract_target = 491
+slot_sof_active_contract_stage = 492
+slot_sof_active_contract_reward = 493
+slot_sof_active_contract_due_day = 494
+slot_sof_active_contract_party_id = 495
+slot_sof_guild_orders_tier = 496
+slot_sof_scholar_treatise_flags = 497
+slot_sof_regional_crisis_arc_id = 498
+slot_sof_bounty_kills_total = 499
 
 # ===========================================================================
 # PARTY SLOTS (600..699)
 # ===========================================================================
-# 600..614: Suministros de campaña, desgaste climático, doctrinas, campamento y atalayas
+# 600..614: Suministros de campaña, desgaste climático, doctrinas, campamento y atalayas (Spec #3)
 slot_sof_party_water = 600
 slot_sof_party_forage = 601
 slot_sof_party_heat_attrition = 602
@@ -114,6 +231,14 @@ slot_sof_party_doctrine = 603
 slot_sof_party_camp_fortified = 604
 slot_sof_party_watchtower_level = 605
 slot_sof_party_scouting_intel = 606
+slot_sof_party_weather_state = 607
+slot_sof_party_terrain_ambush = 608
+slot_sof_party_guide_type = 609
+slot_sof_party_war_role = 610
+slot_sof_party_baggage_dropped = 611
+slot_sof_party_banner_captured = 612
+slot_sof_party_fervor_bonus = 613
+slot_sof_party_tactic_mode = 614
 
 # 615..634: Economía de aldeas, milicias, convivencia, refugiados y rescate en vivo
 slot_sof_village_economy_tier = 615
@@ -122,6 +247,12 @@ slot_sof_village_coexistence = 617
 slot_sof_village_refugee_count = 618
 slot_sof_village_rescue_active = 619
 slot_sof_village_weekly_profit = 620
+slot_sof_village_tax_policy = 621
+slot_sof_village_raid_pause_until_day = 622
+slot_sof_village_upgrades_mask = 623
+slot_sof_village_tournament_cd_day = 624
+slot_sof_village_supply_sent_week = 625
+slot_sof_village_expedition_flag = 626
 
 # 635..654: Aranceles, fondacos, almacenes, monopolios, subastas y 5 Maravillas
 slot_sof_center_tariff_policy = 635
@@ -131,6 +262,19 @@ slot_sof_center_monopoly_good = 638
 slot_sof_center_auction_state = 639
 slot_sof_center_wonder_id = 640
 slot_sof_center_wonder_progress = 641
+slot_sof_center_guild_workshop_tier = 642
+slot_sof_center_horse_breeding_tier = 643
+slot_sof_center_infra_flags = 644
+slot_sof_center_trade_safety_memory = 645
+slot_sof_center_monopoly_until_day = 646
+slot_sof_center_auction_lot_item = 647
+slot_sof_center_auction_high_bid = 648
+slot_sof_center_auction_high_bidder = 649
+slot_sof_center_auction_end_day = 650
+slot_sof_center_auto_order_good = 651
+slot_sof_center_auto_order_thresholds = 652
+slot_sof_center_warehouse_stock_value = 653
+slot_sof_party_commenda_state = 654
 
 # 655..674: Asedios avanzados y Mesa de Asedio
 slot_sof_siege_sap_progress = 655
@@ -147,10 +291,17 @@ slot_sof_naval_corsair_flag = 677
 slot_sof_naval_blockade_faction = 678
 slot_sof_port_fleet_capacity = 679
 
-# 690..699: Grandes Reliquias, columnas de socorro y margen libre
+# 690..699: Grandes Reliquias, columnas de socorro y trofeos tácticos (Spec #3)
 slot_sof_relic_held_id = 690
 slot_sof_relief_origin_center = 691
 slot_sof_relief_target_party = 692
+slot_sof_relief_eta_seconds = 693
+slot_sof_relief_troop_count = 694
+slot_sof_relief_active_flag = 695
+slot_sof_relief_spawned_flag = 696
+slot_sof_relic_morale_aura = 697
+slot_sof_relic_trophy_count = 698
+slot_sof_relief_lord_helper = 699
 
 # ===========================================================================
 # FACTION SLOTS (220..299)
@@ -161,6 +312,10 @@ slot_sof_faction_hudna_until_day = 221
 slot_sof_faction_embargo_target = 222
 slot_sof_faction_inflation_rate = 223
 slot_sof_faction_embassy_flags = 224
+slot_sof_faction_inflation_until_day = 225
+slot_sof_faction_fondaco_bonuses = 226
+slot_sof_faction_trade_season_mod = 227
+slot_sof_faction_tariff_revenue = 228
 
 # 235..249: Grandes cargos de corte y votos de Capítulo en Órdenes Militares
 slot_sof_faction_seneschal = 235
@@ -187,3 +342,58 @@ slot_sof_victory_economic_score = 282
 slot_sof_victory_diplomatic_score = 283
 slot_sof_victory_legacy_score = 284
 slot_sof_final_crisis_state = 285
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #3 (Batallas Tácticas y Guerra Épica)
+# ---------------------------------------------------------------------------
+# Modos tácticos (slot_sof_party_tactic_mode)
+SOF_TACTIC_STANDARD = 0
+SOF_TACTIC_LA_BOITE = 1
+SOF_TACTIC_SPEARWALL = 2
+SOF_TACTIC_KARR_WA_FARR = 3
+SOF_TACTIC_VOLLEY_MASS = 4
+SOF_TACTIC_VOLLEY_ALT = 5
+SOF_TACTIC_REARGUARD = 6
+SOF_TACTIC_WEDGE = 7
+SOF_TACTIC_SHIELDWALL = 8
+
+# Doctrinas de campamento (slot_sof_party_doctrine)
+SOF_DOCTRINE_NONE = 0
+SOF_DOCTRINE_DESERT_WARFARE = 1
+SOF_DOCTRINE_FORTRESS_ASSAULT = 2
+SOF_DOCTRINE_ANTI_CAVALRY = 3
+SOF_DOCTRINE_LIGHT_AMBUSH = 4
+
+# Estados de clima y terreno táctico
+SOF_WEATHER_CLEAR = 0
+SOF_WEATHER_NOON_HEAT = 1
+SOF_WEATHER_KHAMSIN = 2
+SOF_WEATHER_NIGHT = 3
+
+SOF_TERRAIN_OPEN = 0
+SOF_TERRAIN_WADI_AMBUSH = 1
+SOF_TERRAIN_RIVER_FORD = 2
+SOF_TERRAIN_OASIS = 3
+
+# Guías de campaña (slot_sof_party_guide_type)
+SOF_GUIDE_NONE = 0
+SOF_GUIDE_BEDOUIN = 1
+SOF_GUIDE_TURCOPOLE = 2
+
+# Roles de Consejo de Guerra (slot_sof_party_war_role)
+SOF_WAR_ROLE_NONE = 0
+SOF_WAR_ROLE_VANGUARD = 1
+SOF_WAR_ROLE_FORAGE = 2
+SOF_WAR_ROLE_RESERVE = 3
+SOF_WAR_ROLE_SCREEN = 4
+
+# Estados de máquina Karr wa-Farr por división
+SOF_KWF_IDLE = 0
+SOF_KWF_APPROACH = 1
+SOF_KWF_BRIEF_CHARGE = 2
+SOF_KWF_FEIGNED_RETREAT = 3
+SOF_KWF_REGROUP_COUNTER = 4
+
+# Tecla libre por defecto para shield_bash (V = 47, sin conflicto con clic izq. 224)
+SOF_KEY_SHIELD_BASH_DEFAULT = 47
+

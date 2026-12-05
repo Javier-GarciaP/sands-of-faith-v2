@@ -1418,3 +1418,9 @@ g_last_report_control_day
 g_twice_consum_food
 g_lyx_last_random_event
 g_juicio
+g_sof_battle_rearguard_div
+g_sof_battle_warcry_cd
+g_sof_battle_volley_phase
+g_sof_battle_player_mount
+g_sof_battle_banner_alive
+g_sof_battle_enemy_banner_alive

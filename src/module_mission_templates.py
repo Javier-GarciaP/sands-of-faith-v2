@@ -9374,7 +9374,7 @@ mission_templates = [
 
     (1, 0, 5, 
     [
-      (lt, "$attacker_reinforcement_stage", 2),
+      (lt, "$attacker_reinforcement_stage", "$g_reinforcement_stage"),
       (store_mission_timer_a, ":var0"),
       (ge, ":var0", 10),
       (store_normalized_team_count, ":var1", 1),
@@ -11026,6 +11026,9 @@ mission_templates = [
         (is_between, ":var4", "fac_player_supporters_faction", "fac_kingdoms_end"),
         (try_begin),
           (this_or_next|eq, ":var4", "fac_player_supporters_faction"),
+          (this_or_next|eq, ":var4", "fac_kingdom_1"),
+          (this_or_next|eq, ":var4", "fac_kingdom_2"),
+          (this_or_next|eq, ":var4", "fac_kingdom_4"),
           (eq, ":var4", "fac_kingdom_5"),
           (try_begin),
             (team_slot_eq, ":var2", 336, 0),
@@ -11099,8 +11102,8 @@ mission_templates = [
           (end_try),
         (end_try),
         (try_begin),
-          (neq, ":var4", "fac_kingdom_1"),
-          (neq, ":var4", "fac_kingdom_5"),
+          (this_or_next|eq, ":var4", "fac_kingdom_3"),
+          (eq, ":var4", "fac_kingdom_6"),
           (try_begin),
             (store_add, ":var1", 318, 1),
             (neg|team_slot_eq, ":var2", ":var1", 1),
@@ -14187,6 +14190,9 @@ mission_templates = [
         (is_between, ":var4", "fac_player_supporters_faction", "fac_kingdoms_end"),
         (try_begin),
           (this_or_next|eq, ":var4", "fac_player_supporters_faction"),
+          (this_or_next|eq, ":var4", "fac_kingdom_1"),
+          (this_or_next|eq, ":var4", "fac_kingdom_2"),
+          (this_or_next|eq, ":var4", "fac_kingdom_4"),
           (eq, ":var4", "fac_kingdom_5"),
           (try_begin),
             (team_slot_eq, ":var2", 336, 0),
@@ -14260,8 +14266,8 @@ mission_templates = [
           (end_try),
         (end_try),
         (try_begin),
-          (neq, ":var4", "fac_kingdom_1"),
-          (neq, ":var4", "fac_kingdom_5"),
+          (this_or_next|eq, ":var4", "fac_kingdom_3"),
+          (eq, ":var4", "fac_kingdom_6"),
           (try_begin),
             (store_add, ":var1", 318, 1),
             (neg|team_slot_eq, ":var2", ":var1", 1),
@@ -16983,6 +16989,9 @@ mission_templates = [
         (is_between, ":var4", "fac_player_supporters_faction", "fac_kingdoms_end"),
         (try_begin),
           (this_or_next|eq, ":var4", "fac_player_supporters_faction"),
+          (this_or_next|eq, ":var4", "fac_kingdom_1"),
+          (this_or_next|eq, ":var4", "fac_kingdom_2"),
+          (this_or_next|eq, ":var4", "fac_kingdom_4"),
           (eq, ":var4", "fac_kingdom_5"),
           (try_begin),
             (team_slot_eq, ":var2", 336, 0),
@@ -17056,8 +17065,8 @@ mission_templates = [
           (end_try),
         (end_try),
         (try_begin),
-          (neq, ":var4", "fac_kingdom_1"),
-          (neq, ":var4", "fac_kingdom_5"),
+          (this_or_next|eq, ":var4", "fac_kingdom_3"),
+          (eq, ":var4", "fac_kingdom_6"),
           (try_begin),
             (store_add, ":var1", 318, 1),
             (neg|team_slot_eq, ":var2", ":var1", 1),
@@ -57460,7 +57469,7 @@ mission_templates = [
 
     (1, 0, 5, 
     [
-      (lt, "$attacker_reinforcement_stage", 2),
+      (lt, "$attacker_reinforcement_stage", "$g_reinforcement_stage"),
       (store_mission_timer_a, ":var0"),
       (ge, ":var0", 10),
       (store_normalized_team_count, ":var1", 1),
@@ -61749,3 +61758,11 @@ mission_templates = [
   ]),
 
 ]
+
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_MISSION_TRIGGERS
+for _mt in mission_templates:
+  if _mt[0] == "lead_charge":
+    _mt[5].extend(SOF_BATTLES_MISSION_TRIGGERS)
+    break

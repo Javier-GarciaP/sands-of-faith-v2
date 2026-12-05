@@ -130,7 +130,7 @@ def check_positional_pools(build_dir: Path, baseline_ref: str) -> list[str]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Verifica constantes, pools y compatibilidad posicional de Spec #2.")
     parser.add_argument("--build-dir", type=Path, default=REPO_ROOT / "build", help="Directorio compilado (default: build/)")
-    parser.add_argument("--baseline-ref", default="dev", help="Ref de git con la base v2.3 limpia (default: dev)")
+    parser.add_argument("--baseline-ref", default="main", help="Ref de git con la base v2.3 limpia (default: main)")
     args = parser.parse_args(argv)
 
     errors = check_constants() + check_positional_pools(args.build_dir.resolve(), args.baseline_ref)

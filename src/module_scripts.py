@@ -900,6 +900,9 @@ scripts = [
       (end_try),
       (call_script, "script_tpe_initialize_player_settings"),
     (end_try),
+    (call_script, "script_sof_economy_do_init_world"),
+    (call_script, "script_sof_battles_do_init"),
+    (call_script, "script_sof_villages_do_init_world"),
   ]),
 
   ("game_get_use_string",
@@ -3425,6 +3428,9 @@ scripts = [
     (store_add, ":var4", 100, ":var2"),
     (val_mul, ":var1", ":var4"),
     (val_div, ":var1", 100),
+    (call_script, "script_sof_economy_get_price_modifier", ":var0", "$g_encountered_party", 0),
+    (val_mul, ":var1", reg0),
+    (val_div, ":var1", 100),
     (assign, reg0, ":var1"),
     (set_trigger_result, reg0),
   ]),
@@ -3512,6 +3518,9 @@ scripts = [
       (val_add, ":var1", reg0),
     (end_try),
     (val_div, ":var1", ":var11"),
+    (call_script, "script_sof_economy_get_price_modifier", ":var0", "$g_encountered_party", 1),
+    (val_mul, ":var1", reg0),
+    (val_div, ":var1", 100),
     (assign, reg0, ":var1"),
     (set_trigger_result, reg0),
   ]),
@@ -13221,6 +13230,9 @@ scripts = [
     (faction_get_slot, ":var15", ":var9", 202),
     (val_mul, ":var15", -5),
     (val_add, ":var7", ":var15"),
+    (call_script, "script_sof_economy_get_tariff_and_safety_mod", ":var1"),
+    (val_mul, ":var7", reg0),
+    (val_div, ":var7", 100),
     (val_mul, ":var6", ":var7"),
     (val_add, ":var6", 50),
     (val_div, ":var6", 100),
@@ -18621,6 +18633,7 @@ scripts = [
       (val_max, ":var2", 0),
       (troop_set_slot, ":var0", 11, ":var2"),
     (end_try),
+    (call_script, "script_sof_economy_do_process_lord_loan_tick", ":var0"),
   ]),
 
   ("cf_reinforce_party",
@@ -19269,6 +19282,7 @@ scripts = [
       (party_set_extra_text, ":var0", "@(Looted)"),
       (party_set_slot, ":var0", 34, -1),
       (call_script, "script_change_center_prosperity", ":var0", -60),
+      (call_script, "script_sof_villages_do_on_village_raided", ":var0"),
       (val_add, "$newglob_total_prosperity_from_villageloot", -60),
       (try_begin),
         (eq, 5, 0),
@@ -29682,14 +29696,14 @@ scripts = [
       (assign, reg0, 8000),
     (else_try),
       (eq, ":var0", 129),
-      (str_store_string, s0, "@Gold mine"),
-      (str_store_string, s1, "@A gold mine increases village prosperity by 4% every month. Income 100-1000 denars per week."),
-      (assign, reg0, 5500),
+      (str_store_string, s0, "@Acequias e Irrigacion"),
+      (str_store_string, s1, "@Mejora productiva medieval: aumenta prosperidad y beneficio semanal real de la aldea."),
+      (assign, reg0, 3200),
     (else_try),
       (eq, ":var0", 128),
-      (str_store_string, s0, "@Iron mine"),
-      (str_store_string, s1, "@An iron mine increases village prosperity by 1% every month and allows iron to be purchased from the village."),
-      (assign, reg0, 4500),
+      (str_store_string, s0, "@Herreria y Taller Artesanal"),
+      (str_store_string, s1, "@Mejora productiva medieval: impulsa ingresos artesanales y equipamiento de milicia."),
+      (assign, reg0, 3400),
     (else_try),
       (eq, ":var0", 130),
       (str_store_string, s0, "@Mill"),
@@ -29745,6 +29759,7 @@ scripts = [
     (neg|party_slot_eq, "$current_town", 35, 2),
     (neg|party_slot_eq, "$current_town", 35, 1),
     (neg|party_slot_ge, "$current_town", 39, 1),
+    (neg|troop_slot_ge, "trp_player", 407, 60),
     (store_faction_of_party, ":var0", "$current_town"),
     (party_get_slot, ":var1", "$current_town", 26),
     (store_relation, ":var2", ":var0", "fac_player_faction"),
@@ -41237,6 +41252,7 @@ scripts = [
     (assign, reg4, ":var6"),
     (assign, reg5, ":var10"),
     (assign, reg10, ":var14"),
+    (call_script, "script_sof_economy_do_adjust_enterprise_regs", ":var0", ":var1"),
   ]),
 
   ("replace_scene_items_with_spawn_items_before_ms",
@@ -68172,6 +68188,7 @@ scripts = [
   [
     (store_script_param_1, ":var0"),
     (store_script_param_2, ":var1"),
+    (set_fixed_point_multiplier, 100),
     (store_add, ":var2", ":var0", 12),
     (call_script, "script_order_set_team_slot", ":var2", ":var1"),
     (try_begin),
@@ -68229,7 +68246,7 @@ scripts = [
       (set_show_messages, 1),
     (else_try),
       (eq, ":var0", 1),
-      (call_script, "script_order_weapon_type_switch", 5, ":var1"),
+      (call_script, "script_order_weapon_type_switch", 3, ":var1"),
       (try_for_range, ":var5", 0, 9),
         (class_is_listening_order, ":var1", ":var5"),
         (store_add, ":var8", 185, ":var5"),
@@ -68605,7 +68622,7 @@ scripts = [
     (troop_set_slot, "trp_temp_array_c", 12, 68),
     (troop_set_slot, "trp_temp_array_c", 13, 48),
     (troop_set_slot, "trp_temp_array_c", 14, 50),
-    (troop_set_slot, "trp_temp_array_c", 15, 224),
+    (troop_set_slot, "trp_temp_array_c", 15, 47),
     (troop_set_slot, "trp_temp_array_c", 64, 2),
     (troop_set_slot, "trp_temp_array_c", 65, 3),
     (troop_set_slot, "trp_temp_array_c", 66, 4),
@@ -83910,3 +83927,15 @@ scripts = [
   ]),
 
 ]
+
+# --- Spec #5: levant-economy-and-honorable-wealth ---
+from sof_economy import SOF_ECONOMY_SCRIPTS
+scripts.extend(SOF_ECONOMY_SCRIPTS)
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_SCRIPTS
+scripts.extend(SOF_BATTLES_SCRIPTS)
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_SCRIPTS
+scripts.extend(SOF_VILLAGES_SCRIPTS)

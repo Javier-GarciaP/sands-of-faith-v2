@@ -83975,3 +83975,6 @@ scripts.extend(SOF_DLC_SCRIPTS)
 from sof_ui import SOF_UI_SCRIPTS
 scripts.extend(SOF_UI_SCRIPTS)
 
+# --- Spec #13: dlc-tactical-and-court-ui ---
+from sof_dlc_ui import SOF_DLC_UI_SCRIPTS
+scripts.extend(SOF_DLC_UI_SCRIPTS)

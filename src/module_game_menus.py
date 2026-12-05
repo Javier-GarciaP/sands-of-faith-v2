@@ -2270,6 +2270,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_dlc_ui_hub",
+      [],
+      "UI_Tactica,_Cortesana_y_Legado_DLC_(Spec_#13,_#171-#190).",
+      [
+        (jump_to_menu, "mnu_sof_dlc_ui_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -27677,3 +27685,6 @@ game_menus.extend(SOF_DLC_MENUS)
 from sof_ui import SOF_UI_MENUS
 game_menus.extend(SOF_UI_MENUS)
 
+# --- Spec #13: dlc-tactical-and-court-ui ---
+from sof_dlc_ui import SOF_DLC_UI_MENUS
+game_menus.extend(SOF_DLC_UI_MENUS)

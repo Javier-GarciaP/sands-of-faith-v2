@@ -1276,6 +1276,7 @@ deserter_barter_3b
 deserter_barter_2
 deserter_barter_3a
 tavernkeeper_talk
+sof_campaign_tavern_rumors
 tavernkeeper_deliver_wine
 tavernkeeper_pretalk
 tavernkeeper_deliver_wine_incomplete

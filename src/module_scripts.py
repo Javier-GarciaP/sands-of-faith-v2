@@ -83970,3 +83970,7 @@ scripts.extend(SOF_CAMPAIGN_SCRIPTS)
 # --- Spec #12: dlc-blood-honor-and-legacy ---
 from sof_dlc import SOF_DLC_SCRIPTS
 scripts.extend(SOF_DLC_SCRIPTS)
+
+# --- Spec #13: dlc-tactical-and-court-ui ---
+from sof_dlc_ui import SOF_DLC_UI_SCRIPTS
+scripts.extend(SOF_DLC_UI_SCRIPTS)

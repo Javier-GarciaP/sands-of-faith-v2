@@ -1257,5 +1257,10 @@ script_sof_dlc_do_execute_succession = 1255
 script_sof_dlc_do_invest_wonder = 1256
 script_sof_dlc_do_daily_tick = 1257
 script_sof_dlc_do_weekly_tick = 1258
+script_sof_dlc_ui_draw_rect = 1259
+script_sof_dlc_ui_draw_frame = 1260
+script_sof_dlc_ui_draw_bar = 1261
+script_sof_dlc_ui_draw_chrome = 1262
+script_sof_dlc_ui_handle_chrome_click = 1263
 
 

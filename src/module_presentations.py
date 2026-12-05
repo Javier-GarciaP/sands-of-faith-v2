@@ -28947,3 +28947,8 @@ presentations = [
   ]),
 
 ]
+
+
+# --- Spec #13: dlc-tactical-and-court-ui ---
+from sof_dlc_ui import SOF_DLC_UI_PRESENTATIONS
+presentations.extend(SOF_DLC_UI_PRESENTATIONS)

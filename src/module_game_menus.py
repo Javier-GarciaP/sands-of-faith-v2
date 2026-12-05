@@ -2198,6 +2198,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_villages",
+      [],
+      "Casa,_Escalafon_y_Contratos_(Spec_#6).",
+      [
+        (jump_to_menu, "mnu_sof_villages_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -10774,6 +10782,17 @@ game_menus = [
       ]
       ),
 
+      ("village_sof_manage",
+      [
+        (party_slot_eq, "$current_town", 35, 0),
+        (neg|party_slot_ge, "$current_town", 39, 1),
+      ],
+      "Gestion_de_Aldea,_Mejoras_y_Milicia_(Spec_#6).",
+      [
+        (jump_to_menu, "mnu_sof_villages_manage_village"),
+      ]
+      ),
+
       ("village_leave",
       [],
       "Leave...",
@@ -11499,9 +11518,8 @@ game_menus = [
         (eq, reg6, 0),
         (party_slot_eq, "$g_encountered_party", 0, 4),
         (party_slot_eq, "$g_encountered_party", 128, 0),
-        (party_slot_eq, "$g_encountered_party", 557, 1),
       ],
-      "Build_an_iron_mine.",
+      "Construir_Herreria_y_Taller_Artesanal.",
       [
         (assign, "$g_improvement_type", 128),
         (jump_to_menu, "mnu_center_improve"),
@@ -11513,9 +11531,8 @@ game_menus = [
         (eq, reg6, 0),
         (party_slot_eq, "$g_encountered_party", 0, 4),
         (party_slot_eq, "$g_encountered_party", 129, 0),
-        (party_slot_eq, "$g_encountered_party", 555, 1),
       ],
-      "Build_a_gold_mine.",
+      "Construir_Acequias_e_Irrigacion.",
       [
         (assign, "$g_improvement_type", 129),
         (jump_to_menu, "mnu_center_improve"),
@@ -13780,6 +13797,7 @@ game_menus = [
       (val_max, ":var2", 250),
       (party_set_slot, "$current_town", 51, ":var2"),
       (call_script, "script_play_victorious_sound"),
+      (call_script, "script_sof_villages_do_record_tournament_win", "$current_town"),
       (unlock_achievement, 33),
     ],
     [
@@ -27510,3 +27528,7 @@ game_menus = [
   ),
 
 ]
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_MENUS
+game_menus.extend(SOF_VILLAGES_MENUS)

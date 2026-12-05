@@ -900,6 +900,7 @@ scripts = [
       (end_try),
       (call_script, "script_tpe_initialize_player_settings"),
     (end_try),
+    (call_script, "script_sof_villages_do_init_world"),
   ]),
 
   ("game_get_use_string",
@@ -19269,6 +19270,7 @@ scripts = [
       (party_set_extra_text, ":var0", "@(Looted)"),
       (party_set_slot, ":var0", 34, -1),
       (call_script, "script_change_center_prosperity", ":var0", -60),
+      (call_script, "script_sof_villages_do_on_village_raided", ":var0"),
       (val_add, "$newglob_total_prosperity_from_villageloot", -60),
       (try_begin),
         (eq, 5, 0),
@@ -29682,14 +29684,14 @@ scripts = [
       (assign, reg0, 8000),
     (else_try),
       (eq, ":var0", 129),
-      (str_store_string, s0, "@Gold mine"),
-      (str_store_string, s1, "@A gold mine increases village prosperity by 4% every month. Income 100-1000 denars per week."),
-      (assign, reg0, 5500),
+      (str_store_string, s0, "@Acequias e Irrigacion"),
+      (str_store_string, s1, "@Mejora productiva medieval: aumenta prosperidad y beneficio semanal real de la aldea."),
+      (assign, reg0, 3200),
     (else_try),
       (eq, ":var0", 128),
-      (str_store_string, s0, "@Iron mine"),
-      (str_store_string, s1, "@An iron mine increases village prosperity by 1% every month and allows iron to be purchased from the village."),
-      (assign, reg0, 4500),
+      (str_store_string, s0, "@Herreria y Taller Artesanal"),
+      (str_store_string, s1, "@Mejora productiva medieval: impulsa ingresos artesanales y equipamiento de milicia."),
+      (assign, reg0, 3400),
     (else_try),
       (eq, ":var0", 130),
       (str_store_string, s0, "@Mill"),
@@ -29745,6 +29747,7 @@ scripts = [
     (neg|party_slot_eq, "$current_town", 35, 2),
     (neg|party_slot_eq, "$current_town", 35, 1),
     (neg|party_slot_ge, "$current_town", 39, 1),
+    (neg|troop_slot_ge, "trp_player", 407, 60),
     (store_faction_of_party, ":var0", "$current_town"),
     (party_get_slot, ":var1", "$current_town", 26),
     (store_relation, ":var2", ":var0", "fac_player_faction"),
@@ -83910,3 +83913,7 @@ scripts = [
   ]),
 
 ]
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_SCRIPTS
+scripts.extend(SOF_VILLAGES_SCRIPTS)

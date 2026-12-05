@@ -28602,6 +28602,15 @@ dialogs = [
     [
       (ge, "$g_talk_troop_faction_relation", 0),
       (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
+      (is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1_wife"),
+    ],
+    "Tratar Fief de Bourse / Iqta y servicio de armas.",
+    "sof_villages_lord_hub", []],
+
+  [plyr|anyone, "lord_talk",
+    [
+      (ge, "$g_talk_troop_faction_relation", 0),
+      (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
     ],
     "I must beg my leave.",
     "lord_leave",
@@ -38419,6 +38428,11 @@ dialogs = [
 
   [plyr|anyone, "mayor_talk",
     [],
+    "Tratar prisioneros de guerra y escoltas de peregrinos / Hajj.",
+    "sof_villages_mayor_hub", []],
+
+  [plyr|anyone, "mayor_talk",
+    [],
     "[Leave]",
     "close_window",
     []],
@@ -40244,6 +40258,11 @@ dialogs = [
     "Well, I guess that was all.",
     "village_elder_pretalk",
     []],
+
+  [plyr|anyone, "village_elder_talk",
+    [],
+    "Consultar rumores de expediciones y milicia local.",
+    "sof_villages_elder_hub", []],
 
   [plyr|anyone, "village_elder_talk",
     [
@@ -44653,3 +44672,7 @@ dialogs = [
     ]],
 
 ]
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_DIALOGS
+dialogs.extend(SOF_VILLAGES_DIALOGS)

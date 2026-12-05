@@ -921,3 +921,7 @@ triggers = [
   ]),
 
 ]
+
+# --- Spec #6: commoner-ascent-villages-tournaments ---
+from sof_villages import SOF_VILLAGES_TRIGGERS
+triggers.extend(SOF_VILLAGES_TRIGGERS)

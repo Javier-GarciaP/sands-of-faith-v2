@@ -933,3 +933,7 @@ triggers.extend(SOF_BATTLES_TRIGGERS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_TRIGGERS
 triggers.extend(SOF_VILLAGES_TRIGGERS)
+
+# --- Specs #7 y #8: household-court-and-captains ---
+from sof_court import SOF_COURT_TRIGGERS
+triggers.extend(SOF_COURT_TRIGGERS)

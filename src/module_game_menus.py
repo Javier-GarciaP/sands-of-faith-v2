@@ -2222,6 +2222,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_court",
+      [],
+      "Corte_Cultural,_Guarniciones_y_Capitanes_(Specs_#7-#8).",
+      [
+        (jump_to_menu, "mnu_sof_court_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -27585,3 +27593,7 @@ game_menus.extend(SOF_BATTLES_MENUS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_MENUS
 game_menus.extend(SOF_VILLAGES_MENUS)
+
+# --- Specs #7 y #8: household-court-and-captains ---
+from sof_court import SOF_COURT_MENUS
+game_menus.extend(SOF_COURT_MENUS)

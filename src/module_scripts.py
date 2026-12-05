@@ -900,6 +900,7 @@ scripts = [
       (end_try),
       (call_script, "script_tpe_initialize_player_settings"),
     (end_try),
+    (call_script, "script_sof_battles_do_init"),
   ]),
 
   ("game_get_use_string",
@@ -83911,3 +83912,8 @@ scripts = [
   ]),
 
 ]
+
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_SCRIPTS
+scripts.extend(SOF_BATTLES_SCRIPTS)

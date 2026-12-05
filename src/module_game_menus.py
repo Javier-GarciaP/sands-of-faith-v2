@@ -2198,6 +2198,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_battles",
+      [],
+      "Mando_Tactico_y_Logistica_de_Campana_(Spec_#3).",
+      [
+        (jump_to_menu, "mnu_sof_battles_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -4414,6 +4422,16 @@ game_menus = [
       [
         (assign, "$g_next_menu", "mnu_simple_encounter"),
         (start_presentation, "prsnt_prebattle_custom_deployment"),
+      ]
+      ),
+
+      ("encounter_sof_battles",
+      [
+        (eq, "$encountered_party_friendly", 0),
+      ],
+      "Reconocimiento,_Socorro_y_Parlamento_(Spec_#3).",
+      [
+        (jump_to_menu, "mnu_sof_battles_encounter_hub"),
       ]
       ),
 
@@ -27510,3 +27528,7 @@ game_menus = [
   ),
 
 ]
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_MENUS
+game_menus.extend(SOF_BATTLES_MENUS)

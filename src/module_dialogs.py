@@ -28602,6 +28602,15 @@ dialogs = [
     [
       (ge, "$g_talk_troop_faction_relation", 0),
       (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
+      (is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1_wife"),
+    ],
+    "Asignar_rol_tactico_en_el_Consejo_de_Guerra_(Spec_#3).",
+    "sof_battles_warcouncil_hub", []],
+
+  [plyr|anyone, "lord_talk",
+    [
+      (ge, "$g_talk_troop_faction_relation", 0),
+      (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
     ],
     "I must beg my leave.",
     "lord_leave",
@@ -44653,3 +44662,7 @@ dialogs = [
     ]],
 
 ]
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_DIALOGS
+dialogs.extend(SOF_BATTLES_DIALOGS)

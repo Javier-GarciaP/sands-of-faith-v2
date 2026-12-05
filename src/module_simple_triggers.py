@@ -7775,3 +7775,8 @@ simple_triggers = [
   ]),
 
 ]
+
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_BATTLES_SIMPLE_TRIGGERS)

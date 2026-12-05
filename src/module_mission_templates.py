@@ -61758,3 +61758,11 @@ mission_templates = [
   ]),
 
 ]
+
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_MISSION_TRIGGERS
+for _mt in mission_templates:
+  if _mt[0] == "lead_charge":
+    _mt[5].extend(SOF_BATTLES_MISSION_TRIGGERS)
+    break

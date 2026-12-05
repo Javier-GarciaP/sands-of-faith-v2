@@ -901,6 +901,7 @@ scripts = [
       (call_script, "script_tpe_initialize_player_settings"),
     (end_try),
     (call_script, "script_sof_economy_do_init_world"),
+    (call_script, "script_sof_battles_do_init"),
   ]),
 
   ("game_get_use_string",
@@ -68184,6 +68185,7 @@ scripts = [
   [
     (store_script_param_1, ":var0"),
     (store_script_param_2, ":var1"),
+    (set_fixed_point_multiplier, 100),
     (store_add, ":var2", ":var0", 12),
     (call_script, "script_order_set_team_slot", ":var2", ":var1"),
     (try_begin),
@@ -68241,7 +68243,7 @@ scripts = [
       (set_show_messages, 1),
     (else_try),
       (eq, ":var0", 1),
-      (call_script, "script_order_weapon_type_switch", 5, ":var1"),
+      (call_script, "script_order_weapon_type_switch", 3, ":var1"),
       (try_for_range, ":var5", 0, 9),
         (class_is_listening_order, ":var1", ":var5"),
         (store_add, ":var8", 185, ":var5"),
@@ -68617,7 +68619,7 @@ scripts = [
     (troop_set_slot, "trp_temp_array_c", 12, 68),
     (troop_set_slot, "trp_temp_array_c", 13, 48),
     (troop_set_slot, "trp_temp_array_c", 14, 50),
-    (troop_set_slot, "trp_temp_array_c", 15, 224),
+    (troop_set_slot, "trp_temp_array_c", 15, 47),
     (troop_set_slot, "trp_temp_array_c", 64, 2),
     (troop_set_slot, "trp_temp_array_c", 65, 3),
     (troop_set_slot, "trp_temp_array_c", 66, 4),
@@ -83926,3 +83928,7 @@ scripts = [
 # --- Spec #5: levant-economy-and-honorable-wealth ---
 from sof_economy import SOF_ECONOMY_SCRIPTS
 scripts.extend(SOF_ECONOMY_SCRIPTS)
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_SCRIPTS
+scripts.extend(SOF_BATTLES_SCRIPTS)

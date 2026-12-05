@@ -925,3 +925,7 @@ triggers = [
 # --- Spec #5: levant-economy-and-honorable-wealth ---
 from sof_economy import SOF_ECONOMY_TRIGGERS
 triggers.extend(SOF_ECONOMY_TRIGGERS)
+
+# --- Spec #3: tactical-battles-and-epic-war ---
+from sof_battles import SOF_BATTLES_TRIGGERS
+triggers.extend(SOF_BATTLES_TRIGGERS)

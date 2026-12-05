@@ -28627,6 +28627,13 @@ dialogs = [
 
   [plyr|anyone, "lord_talk",
     [
+      (is_between, "$g_talk_troop", "trp_kingdom_1_lord", "trp_knight_1_1_wife"),
+    ],
+    "Tratar diplomacia viva (hudna, alianza, regalos o Aman).",
+    "sof_diplomacy_lord_hub", []],
+
+  [plyr|anyone, "lord_talk",
+    [
       (ge, "$g_talk_troop_faction_relation", 0),
       (neg|troop_slot_ge, "$g_talk_troop", 8, 0),
     ],
@@ -44720,3 +44727,7 @@ dialogs.extend(SOF_BATTLES_DIALOGS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_DIALOGS
 dialogs.extend(SOF_VILLAGES_DIALOGS)
+
+# --- Spec #9: living-diplomacy-dynasty-intrigue ---
+from sof_diplomacy import SOF_DIPLOMACY_DIALOGS
+dialogs.extend(SOF_DIPLOMACY_DIALOGS)

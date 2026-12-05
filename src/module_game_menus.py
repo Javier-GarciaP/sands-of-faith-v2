@@ -2222,6 +2222,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_diplomacy",
+      [],
+      "Diplomacia,_Dinastia_e_Intriga_(Spec_#9).",
+      [
+        (jump_to_menu, "mnu_sof_diplomacy_camp_hub"),
+      ]
+      ),
+
       ("camp_read_treasure_map",
       [
         (player_has_item, "itm_book_treasure_map"),
@@ -27585,3 +27593,7 @@ game_menus.extend(SOF_BATTLES_MENUS)
 # --- Spec #6: commoner-ascent-villages-tournaments ---
 from sof_villages import SOF_VILLAGES_MENUS
 game_menus.extend(SOF_VILLAGES_MENUS)
+
+# --- Spec #9: living-diplomacy-dynasty-intrigue ---
+from sof_diplomacy import SOF_DIPLOMACY_MENUS
+game_menus.extend(SOF_DIPLOMACY_MENUS)

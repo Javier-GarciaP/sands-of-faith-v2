@@ -1257,5 +1257,7 @@ script_sof_dlc_do_execute_succession = 1255
 script_sof_dlc_do_invest_wonder = 1256
 script_sof_dlc_do_daily_tick = 1257
 script_sof_dlc_do_weekly_tick = 1258
+script_sof_ui_init_defaults = 1259
+script_sof_ui_open_screen = 1260
 
 

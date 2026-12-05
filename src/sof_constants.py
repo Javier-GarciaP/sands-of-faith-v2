@@ -69,7 +69,7 @@ slot_sof_wound_recovery_days = 432
 slot_sof_heir_designated = 433
 slot_sof_succession_generation = 434
 
-# 440..454: Némesis, Rivalidad Caballeresca y pacto de traición al cuerno
+# 440..454: Némesis, Rivalidad Caballeresca, pacto al cuerno y métricas tácticas (Spec #3)
 slot_sof_nemesis_state = 440
 slot_sof_nemesis_wins_vs_player = 441
 slot_sof_nemesis_losses_vs_player = 442
@@ -78,6 +78,13 @@ slot_sof_nemesis_epithet_id = 444
 slot_sof_worthy_enemy_score = 445
 slot_sof_horn_betrayal_pact_faction = 446
 slot_sof_horn_betrayal_pact_price = 447
+slot_sof_battle_veteran_rank = 448
+slot_sof_battle_veteran_kills = 449
+slot_sof_battle_fervor_aura = 450
+slot_sof_battle_fatigue_score = 451
+slot_sof_battle_chronicle_wins = 452
+slot_sof_battle_chronicle_duels = 453
+slot_sof_battle_chronicle_banners = 454
 
 # 455..469: Banca Templaria/Hawala, solvencia, préstamos y favores
 slot_sof_bank_deposit = 455
@@ -106,7 +113,7 @@ slot_sof_dynamic_epithet_id = 488
 # ===========================================================================
 # PARTY SLOTS (600..699)
 # ===========================================================================
-# 600..614: Suministros de campaña, desgaste climático, doctrinas, campamento y atalayas
+# 600..614: Suministros de campaña, desgaste climático, doctrinas, campamento y atalayas (Spec #3)
 slot_sof_party_water = 600
 slot_sof_party_forage = 601
 slot_sof_party_heat_attrition = 602
@@ -114,6 +121,14 @@ slot_sof_party_doctrine = 603
 slot_sof_party_camp_fortified = 604
 slot_sof_party_watchtower_level = 605
 slot_sof_party_scouting_intel = 606
+slot_sof_party_weather_state = 607
+slot_sof_party_terrain_ambush = 608
+slot_sof_party_guide_type = 609
+slot_sof_party_war_role = 610
+slot_sof_party_baggage_dropped = 611
+slot_sof_party_banner_captured = 612
+slot_sof_party_fervor_bonus = 613
+slot_sof_party_tactic_mode = 614
 
 # 615..634: Economía de aldeas, milicias, convivencia, refugiados y rescate en vivo
 slot_sof_village_economy_tier = 615
@@ -147,10 +162,17 @@ slot_sof_naval_corsair_flag = 677
 slot_sof_naval_blockade_faction = 678
 slot_sof_port_fleet_capacity = 679
 
-# 690..699: Grandes Reliquias, columnas de socorro y margen libre
+# 690..699: Grandes Reliquias, columnas de socorro y trofeos tácticos (Spec #3)
 slot_sof_relic_held_id = 690
 slot_sof_relief_origin_center = 691
 slot_sof_relief_target_party = 692
+slot_sof_relief_eta_seconds = 693
+slot_sof_relief_troop_count = 694
+slot_sof_relief_active_flag = 695
+slot_sof_relief_spawned_flag = 696
+slot_sof_relic_morale_aura = 697
+slot_sof_relic_trophy_count = 698
+slot_sof_relief_lord_helper = 699
 
 # ===========================================================================
 # FACTION SLOTS (220..299)
@@ -187,3 +209,58 @@ slot_sof_victory_economic_score = 282
 slot_sof_victory_diplomatic_score = 283
 slot_sof_victory_legacy_score = 284
 slot_sof_final_crisis_state = 285
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #3 (Batallas Tácticas y Guerra Épica)
+# ---------------------------------------------------------------------------
+# Modos tácticos (slot_sof_party_tactic_mode)
+SOF_TACTIC_STANDARD = 0
+SOF_TACTIC_LA_BOITE = 1
+SOF_TACTIC_SPEARWALL = 2
+SOF_TACTIC_KARR_WA_FARR = 3
+SOF_TACTIC_VOLLEY_MASS = 4
+SOF_TACTIC_VOLLEY_ALT = 5
+SOF_TACTIC_REARGUARD = 6
+SOF_TACTIC_WEDGE = 7
+SOF_TACTIC_SHIELDWALL = 8
+
+# Doctrinas de campamento (slot_sof_party_doctrine)
+SOF_DOCTRINE_NONE = 0
+SOF_DOCTRINE_DESERT_WARFARE = 1
+SOF_DOCTRINE_FORTRESS_ASSAULT = 2
+SOF_DOCTRINE_ANTI_CAVALRY = 3
+SOF_DOCTRINE_LIGHT_AMBUSH = 4
+
+# Estados de clima y terreno táctico
+SOF_WEATHER_CLEAR = 0
+SOF_WEATHER_NOON_HEAT = 1
+SOF_WEATHER_KHAMSIN = 2
+SOF_WEATHER_NIGHT = 3
+
+SOF_TERRAIN_OPEN = 0
+SOF_TERRAIN_WADI_AMBUSH = 1
+SOF_TERRAIN_RIVER_FORD = 2
+SOF_TERRAIN_OASIS = 3
+
+# Guías de campaña (slot_sof_party_guide_type)
+SOF_GUIDE_NONE = 0
+SOF_GUIDE_BEDOUIN = 1
+SOF_GUIDE_TURCOPOLE = 2
+
+# Roles de Consejo de Guerra (slot_sof_party_war_role)
+SOF_WAR_ROLE_NONE = 0
+SOF_WAR_ROLE_VANGUARD = 1
+SOF_WAR_ROLE_FORAGE = 2
+SOF_WAR_ROLE_RESERVE = 3
+SOF_WAR_ROLE_SCREEN = 4
+
+# Estados de máquina Karr wa-Farr por división
+SOF_KWF_IDLE = 0
+SOF_KWF_APPROACH = 1
+SOF_KWF_BRIEF_CHARGE = 2
+SOF_KWF_FEIGNED_RETREAT = 3
+SOF_KWF_REGROUP_COUNTER = 4
+
+# Tecla libre por defecto para shield_bash (V = 47, sin conflicto con clic izq. 224)
+SOF_KEY_SHIELD_BASH_DEFAULT = 47
+

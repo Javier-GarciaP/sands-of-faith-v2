@@ -941,3 +941,7 @@ triggers.extend(SOF_SIEGES_TRIGGERS)
 # --- Specs #7 y #8: household-court-and-captains ---
 from sof_court import SOF_COURT_TRIGGERS
 triggers.extend(SOF_COURT_TRIGGERS)
+
+# --- Spec #9: living-diplomacy-dynasty-intrigue ---
+from sof_diplomacy import SOF_DIPLOMACY_TRIGGERS
+triggers.extend(SOF_DIPLOMACY_TRIGGERS)

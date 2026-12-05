@@ -910,6 +910,12 @@ scripts = [
 
   ("game_get_use_string",
   [
+
+    (call_script, "script_sof_diplomacy_do_init_world"),
+  ]),
+
+  ("game_get_use_string",
+  [
     (store_script_param, ":var0", 1),
     (prop_instance_get_scene_prop_kind, ":var1", ":var0"),
     (try_begin),
@@ -83950,3 +83956,7 @@ scripts.extend(SOF_SIEGES_SCRIPTS)
 # --- Specs #7 y #8: household-court-and-captains ---
 from sof_court import SOF_COURT_SCRIPTS
 scripts.extend(SOF_COURT_SCRIPTS)
+
+# --- Spec #9: living-diplomacy-dynasty-intrigue ---
+from sof_diplomacy import SOF_DIPLOMACY_SCRIPTS
+scripts.extend(SOF_DIPLOMACY_SCRIPTS)

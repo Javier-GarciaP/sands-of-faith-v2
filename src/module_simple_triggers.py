@@ -7798,3 +7798,7 @@ simple_triggers.extend(SOF_COURT_SIMPLE_TRIGGERS)
 # --- Spec #9: living-diplomacy-dynasty-intrigue ---
 from sof_diplomacy import SOF_DIPLOMACY_SIMPLE_TRIGGERS
 simple_triggers.extend(SOF_DIPLOMACY_SIMPLE_TRIGGERS)
+
+# --- Spec #11: campaign-acts-endgame-and-cinematics ---
+from sof_campaign import SOF_CAMPAIGN_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_CAMPAIGN_SIMPLE_TRIGGERS)

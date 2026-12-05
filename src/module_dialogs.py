@@ -34426,6 +34426,12 @@ dialogs = [
     []],
 
   [plyr|anyone, "tavernkeeper_talk",
+    [],
+    "Que se comenta por el Levante ultimamente? (Rumores vivos - Spec #11)",
+    "sof_campaign_tavern_rumors",
+    []],
+
+  [plyr|anyone, "tavernkeeper_talk",
     [
       (check_quest_active, "qst_deliver_wine"),
       (quest_slot_eq, "qst_deliver_wine", 1, "$g_encountered_party"),
@@ -44737,3 +44743,7 @@ dialogs.extend(SOF_COURT_DIALOGS)
 # --- Spec #9: living-diplomacy-dynasty-intrigue ---
 from sof_diplomacy import SOF_DIPLOMACY_DIALOGS
 dialogs.extend(SOF_DIPLOMACY_DIALOGS)
+
+# --- Spec #11: campaign-acts-endgame-and-cinematics ---
+from sof_campaign import SOF_CAMPAIGN_DIALOGS
+dialogs.extend(SOF_CAMPAIGN_DIALOGS)

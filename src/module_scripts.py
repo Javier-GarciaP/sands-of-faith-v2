@@ -906,6 +906,7 @@ scripts = [
     (call_script, "script_sof_sieges_do_init_world"),
 
     (call_script, "script_sof_court_do_init_world"),
+    (call_script, "script_sof_campaign_do_init_world"),
   ]),
 
   ("game_get_use_string",
@@ -83960,3 +83961,7 @@ scripts.extend(SOF_COURT_SCRIPTS)
 # --- Spec #9: living-diplomacy-dynasty-intrigue ---
 from sof_diplomacy import SOF_DIPLOMACY_SCRIPTS
 scripts.extend(SOF_DIPLOMACY_SCRIPTS)
+
+# --- Spec #11: campaign-acts-endgame-and-cinematics ---
+from sof_campaign import SOF_CAMPAIGN_SCRIPTS
+scripts.extend(SOF_CAMPAIGN_SCRIPTS)

@@ -1029,6 +1029,9 @@ ask_return_from_leave
 lord_leave_prison
 prisoner_chat_let_go
 dplmc_prisoner_chat_let_go
+sof_econ_lord_hub
+sof_battles_warcouncil_hub
+sof_villages_lord_hub
 lord_leave_give_quest
 enemy_lord_tell_mission
 lady_journey_1
@@ -1181,6 +1184,7 @@ caravan_offer_protection_5
 caravan_offer_protection_6
 caravan_offer_protection_4b
 talk_caravan_enemy_2
+sof_econ_caravan_hub
 prison_guard_players
 prison_guard_talk
 prison_guard_ask_prisoners
@@ -1472,6 +1476,8 @@ investment_choose_enterprise
 investment_summary
 mayor_investment_confirm
 mayor_investment_purchase
+sof_econ_mayor_hub
+sof_villages_mayor_hub
 mayor_info_talk
 mayor_info_lord
 mayor_political_questions
@@ -1564,6 +1570,7 @@ village_elder_trade
 village_elder_buy_cattle
 village_elder_ask_enemies
 village_elder_tell_enemies
+sof_villages_elder_hub
 village_elder_ask_set_fire
 village_elder_ask_set_fire_1
 village_elder_ask_set_fire_5
@@ -1601,6 +1608,7 @@ goods_merchant_talk
 goods_trade_requested
 goods_trade_completed
 trade_info_request
+sof_econ_goods_merchant_hub
 trade_info_request_2
 goods_merchant_pretalk
 arena_intro_1
@@ -1751,3 +1759,19 @@ merchant_trade_rethink
 merchant_trade_force_2
 merchant_trade_rethink_2
 lord_request_enlistment_confirm
+sof_econ_mayor_menu
+sof_econ_mayor_done
+sof_econ_lord_menu
+sof_econ_lord_done
+sof_econ_goods_merchant_menu
+sof_econ_goods_merchant_done
+sof_econ_goods_merchant_travel_done
+sof_econ_caravan_menu
+sof_econ_caravan_done
+sof_battles_warcouncil_opts
+sof_villages_lord_options
+sof_villages_lord_fdb_reply
+sof_villages_mayor_options
+sof_villages_mayor_reply
+sof_villages_elder_options
+sof_villages_elder_reply

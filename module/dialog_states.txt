@@ -1032,6 +1032,7 @@ dplmc_prisoner_chat_let_go
 sof_econ_lord_hub
 sof_battles_warcouncil_hub
 sof_villages_lord_hub
+sof_diplomacy_lord_hub
 lord_leave_give_quest
 enemy_lord_tell_mission
 lady_journey_1
@@ -1775,3 +1776,10 @@ sof_villages_mayor_options
 sof_villages_mayor_reply
 sof_villages_elder_options
 sof_villages_elder_reply
+sof_sieges_capitulation_reply
+sof_sieges_capitulation_confirm
+sof_court_companion_hub
+sof_court_companion_options
+sof_court_companion_reply
+sof_diplomacy_lord_options
+sof_diplomacy_lord_reply

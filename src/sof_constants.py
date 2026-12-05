@@ -276,20 +276,40 @@ slot_sof_center_auto_order_thresholds = 652
 slot_sof_center_warehouse_stock_value = 653
 slot_sof_party_commenda_state = 654
 
-# 655..674: Asedios avanzados y Mesa de Asedio
+# 655..674: Asedios avanzados, Mesa de Asedio y Campamento Vivo (Spec #4)
 slot_sof_siege_sap_progress = 655
 slot_sof_siege_countermine_level = 656
 slot_sof_siege_blockade_provisions = 657
 slot_sof_siege_postern_known = 658
 slot_sof_siege_psywar_morale = 659
 slot_sof_siege_engine_target = 660
+slot_sof_siege_engine_count = 661
+slot_sof_siege_naffatun_stock = 662
+slot_sof_siege_night_infil_ready = 663
+slot_sof_siege_sortie_cd_day = 664
+slot_sof_siege_concentric_phase = 665
+slot_sof_siege_blockade_active = 666
+slot_sof_siege_capitulation_terms = 667
+slot_sof_siege_camp_palisade_lvl = 668
+slot_sof_siege_camp_smithy_lvl = 669
+slot_sof_siege_camp_hunt_cd_day = 670
+slot_sof_siege_camp_watchtower_cd = 671
+slot_sof_siege_camp_watch_center = 672
 
-# 675..689: Navegación portuaria, cascos, brulotes, corsarios y bloqueos marítimos
+# 675..689: Navegación portuaria, cascos, brulotes, corsarios y bloqueos marítimos (Spec #4)
 slot_sof_naval_hull_integrity = 675
 slot_sof_naval_fire_ships = 676
 slot_sof_naval_corsair_flag = 677
 slot_sof_naval_blockade_faction = 678
 slot_sof_port_fleet_capacity = 679
+slot_sof_naval_player_ships = 680
+slot_sof_naval_aux_fleet_party = 681
+slot_sof_naval_aux_fleet_until = 682
+slot_sof_naval_corsair_bounties = 683
+slot_sof_naval_blockade_party = 684
+slot_sof_naval_amphib_ready_port = 685
+slot_sof_naval_wreck_available = 686
+slot_sof_naval_coastal_support = 687
 
 # 690..699: Grandes Reliquias, columnas de socorro y trofeos tácticos (Spec #3)
 slot_sof_relic_held_id = 690
@@ -396,4 +416,30 @@ SOF_KWF_REGROUP_COUNTER = 4
 
 # Tecla libre por defecto para shield_bash (V = 47, sin conflicto con clic izq. 224)
 SOF_KEY_SHIELD_BASH_DEFAULT = 47
+
+# ---------------------------------------------------------------------------
+# Constantes simbólicas de Spec #4 (Asedios Avanzados, Guerra Naval y Campamento)
+# ---------------------------------------------------------------------------
+# Blancos de contrabatería de máquinas de asedio (#54)
+SOF_SIEGE_TARGET_NONE = 0
+SOF_SIEGE_TARGET_WALLS = 1
+SOF_SIEGE_TARGET_GRANARIES = 2
+
+# Términos de capitulación bajo bandera blanca (#18/#57)
+SOF_CAPITULATION_NONE = 0
+SOF_CAPITULATION_HONORABLE = 1
+SOF_CAPITULATION_LENIENT = 2
+SOF_CAPITULATION_STRICT = 3
+
+# Capacidad portuaria (#61)
+SOF_PORT_NONE = 0
+SOF_PORT_ANCHORAGE = 1
+SOF_PORT_MINOR = 2
+SOF_PORT_MAJOR = 3
+
+# Flotas auxiliares contratables (#66)
+SOF_AUX_FLEET_GENOA = 1
+SOF_AUX_FLEET_VENICE = 2
+SOF_AUX_FLEET_PISA = 3
+SOF_AUX_FLEET_EGYPT = 4
 

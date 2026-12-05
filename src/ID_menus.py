@@ -395,3 +395,4 @@ menu_sof_court_audience = 393
 menu_sof_diplomacy_camp_hub = 394
 menu_sof_campaign_camp_hub = 395
 menu_sof_campaign_chronicle_view = 396
+menu_sof_dlc_camp_hub = 397

@@ -1,7 +1,7 @@
 # Sands of Faith V2 — Estado del Roadmap y Backlog de UI (Spec #10)
 
-> **Actualizado:** 2026-12-05 (rama `feature/dlc-blood-honor-and-legacy` sobre `dev`).
-> **Propósito:** Referencia maestra del avance del [roadmap-v2.md](roadmap-v2.md) y el inventario exacto de APIs que deben conectar **Spec #10** y **Spec #13** sobre las 5 pantallas de [ui-rules-v2.md](ui-rules-v2.md).
+> **Actualizado:** 2026-12-05 (rama `feature/ui-v2-and-dlc-integration` sobre `dev`).
+> **Propósito:** Referencia maestra del avance del [roadmap-v2.md](roadmap-v2.md) — **13/13 Specs completadas (100 % V2 Base + DLC)**.
 
 ---
 
@@ -18,9 +18,9 @@
 | **#7–#8** | `household-advisors-and-garrisons` + `companions-and-captains` | **Hecho y en `dev`** (`PR #4`, Oleada 2) | `src/sof_court.py` (`23` APIs) |
 | **#9** | `living-diplomacy-dynasty-intrigue` | **Hecho y en `dev`** (`PR #4`, Oleada 2) | `src/sof_diplomacy.py` (`28` APIs) |
 | **#11** | `campaign-acts-endgame-and-cinematics` | **Hecho y en `dev`** (`PR #5`, Oleada 3) | `src/sof_campaign.py` (`20` APIs, `faction 280–299`) |
-| **#10** | `ui-and-visual-overhaul` | **Pendiente — Oleada 3** *(OpenPencil previo)* | `src/module_presentations.py` (5 pantallas `1000x750`) |
-| **#12** | `dlc-blood-honor-and-legacy` | **Hecho en Oleada 4 (DLC)** *(rama `feature/dlc-blood-honor-and-legacy`)* | `src/sof_dlc.py` (`47` scripts `script_sof_dlc_*`, `#151–#170`) |
-| **#13** | `dlc-tactical-and-court-ui` | **Pendiente — Oleada 4 (DLC)** | 20 pantallas tácticas/cortesanas `#171–#190` |
+| **#10** | `ui-and-visual-overhaul` | **Hecho en Integración UI** *(rama `feature/ui-and-visual-overhaul`)* | `src/sof_ui_kit.py`, `src/sof_ui.py` (`6` presentaciones `1000x750`) |
+| **#12** | `dlc-blood-honor-and-legacy` | **Hecho y en `dev`** (`PR #6`, DLC lógica) | `src/sof_dlc.py` (`47` scripts `script_sof_dlc_*`, `#151–#170`) |
+| **#13** | `dlc-tactical-and-court-ui` | **Hecho en Integración UI** *(rama `feature/dlc-tactical-and-court-ui`)* | `src/sof_dlc_ui.py` (`6` presentaciones `1000x750`, `#171–#190`) |
 
 ---
 
@@ -39,8 +39,8 @@ Ninguna spec funcional (Oleadas 1, 2, Spec #11 ni Spec #12) tocó `src/module_pr
 
 ---
 
-## 3. Pendientes para Cerrar Oleadas 3 y 4
+## 3. Cierre y Prueba Final en Warband
 
-1. **Spec #10** (`ui-and-visual-overhaul`): prototipar las 5 pantallas exactas `1000x750` en **OpenPencil** para revisión de José Javier y conectar las APIs en `src/module_presentations.py`.
-2. Mergear `feature/dlc-blood-honor-and-legacy` (Spec #12) → `dev` vía PR.
-3. **Spec #13** (`dlc-tactical-and-court-ui`): conectar las 20 pantallas tácticas/cortesanas `#171–#190` sobre las APIs `script_sof_dlc_*`.
+1. **13/13 Specs completadas** (`Specs #1–#13`: lógica completa + 12 presentaciones `1000x750` en estándar oscuro pulido `docs/ui-rules-v2.md`).
+2. Sincronizar `module/` al juego (`tools/sync.sh`) y probar en Warband (`rgl_log.txt` limpio + verificación visual de las pantallas en `mnu_camp` y batalla `[U]` / `[H]`).
+3. Abrir PR de `feature/ui-v2-and-dlc-integration` → `dev` y preparar release estable en `main`.

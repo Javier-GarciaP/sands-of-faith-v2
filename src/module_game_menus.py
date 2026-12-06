@@ -2198,6 +2198,14 @@ game_menus = [
       ]
       ),
 
+      ("camp_sof_ui_hub",
+      [],
+      "Paneles_de_Mando_y_UI_(Sands_of_Faith_V2).",
+      [
+        (jump_to_menu, "mnu_sof_ui_hub"),
+      ]
+      ),
+
       ("camp_sof_economy",
       [],
       "Economia_Levantina_y_Banca_(Spec_#5).",
@@ -2259,6 +2267,14 @@ game_menus = [
       "DLC_Sangre,_Honor_y_Legado_(Spec_#12).",
       [
         (jump_to_menu, "mnu_sof_dlc_camp_hub"),
+      ]
+      ),
+
+      ("camp_sof_dlc_ui_hub",
+      [],
+      "UI_Tactica,_Cortesana_y_Legado_DLC_(Spec_#13,_#171-#190).",
+      [
+        (jump_to_menu, "mnu_sof_dlc_ui_hub"),
       ]
       ),
 
@@ -27664,3 +27680,11 @@ game_menus.extend(SOF_CAMPAIGN_MENUS)
 # --- Spec #12: dlc-blood-honor-and-legacy ---
 from sof_dlc import SOF_DLC_MENUS
 game_menus.extend(SOF_DLC_MENUS)
+
+# --- Spec #10: ui-and-visual-overhaul ---
+from sof_ui import SOF_UI_MENUS
+game_menus.extend(SOF_UI_MENUS)
+
+# --- Spec #13: dlc-tactical-and-court-ui ---
+from sof_dlc_ui import SOF_DLC_UI_MENUS
+game_menus.extend(SOF_DLC_UI_MENUS)

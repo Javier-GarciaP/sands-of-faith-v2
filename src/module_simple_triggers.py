@@ -7806,3 +7806,7 @@ simple_triggers.extend(SOF_CAMPAIGN_SIMPLE_TRIGGERS)
 # --- Spec #12: dlc-blood-honor-and-legacy ---
 from sof_dlc import SOF_DLC_SIMPLE_TRIGGERS
 simple_triggers.extend(SOF_DLC_SIMPLE_TRIGGERS)
+
+# --- Spec #10: ui-and-visual-overhaul (atajos K/J en mapa) ---
+from sof_ui import SOF_UI_SIMPLE_TRIGGERS
+simple_triggers.extend(SOF_UI_SIMPLE_TRIGGERS)

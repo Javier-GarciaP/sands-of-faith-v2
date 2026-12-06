@@ -124,6 +124,14 @@ def check_positional_pools(build_dir: Path, baseline_ref: str) -> list[str]:
         if bad_pool:
             errors.append(f"{filename}: IDs fuera de convención sof_pool_: {bad_pool[:3]}")
 
+    # 3) Preservación 100 % exacta de los 1022 índices base de scripts.txt (evita shifts por merges)
+    base_scripts = [ln.split()[0] for ln in load_baseline_text("scripts.txt", baseline_ref).splitlines()[2::2] if ln.strip()]
+    new_scripts = [ln.split()[0] for ln in (build_dir / "scripts.txt").read_text(encoding="utf-8").splitlines()[2::2] if ln.strip()]
+    for idx, (old_s, cur_s) in enumerate(zip(base_scripts, new_scripts)):
+        if old_s != cur_s:
+            errors.append(f"scripts.txt[{idx}]: desplazado {old_s} -> {cur_s}")
+            break
+
     return errors
 
 

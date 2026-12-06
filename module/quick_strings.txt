@@ -1,4 +1,4 @@
-3570
+3576
 qstr_{reg61}.0{reg62} {reg61}.0{reg62}
 qstr_{reg61}.{reg62} {reg61}.{reg62}
 qstr_Shot_distance:_{s1}_ Shot_distance:_{s1}_meters.
@@ -3566,6 +3566,12 @@ qstr_Nautica_Sombras Nautica_Sombras
 qstr_Corte_Subasta Corte_Subasta
 qstr_Legado_Despacho Legado_Despacho
 qstr_Tesoro:_{reg10}d____ Tesoro:_{reg10}d__|__Moral_Hueste:_{reg11}%__|__DLC_Sangre,_Honor_y_Legado_(#171-#190)
+qstr_Rango_{reg0}/6:_{s0}1 Rango_{reg0}/6:_{s0}
+qstr__1 -
+qstr__1 -
+qstr_Rango_{reg0}/6:_{s0}1 Rango_{reg0}/6:_{s0}
+qstr__1 -
+qstr__1 -
 qstr_Rango_{reg0}/6:_{s0}1 Rango_{reg0}/6:_{s0}
 qstr__1 -
 qstr__1 -

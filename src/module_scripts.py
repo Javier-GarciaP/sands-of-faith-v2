@@ -906,14 +906,9 @@ scripts = [
     (call_script, "script_sof_sieges_do_init_world"),
 
     (call_script, "script_sof_court_do_init_world"),
+    (call_script, "script_sof_diplomacy_do_init_world"),
     (call_script, "script_sof_campaign_do_init_world"),
     (call_script, "script_sof_dlc_do_init_world"),
-  ]),
-
-  ("game_get_use_string",
-  [
-
-    (call_script, "script_sof_diplomacy_do_init_world"),
   ]),
 
   ("game_get_use_string",

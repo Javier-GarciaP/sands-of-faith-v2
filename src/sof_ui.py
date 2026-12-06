@@ -1354,3 +1354,22 @@ SOF_UI_MENUS = [
          ]),
      ]),
 ]
+
+
+# ===========================================================================
+# 6. ATAJOS DIRECTOS EN MAPA DE CAMPANA (`SOF_UI_SIMPLE_TRIGGERS`)
+# ===========================================================================
+SOF_UI_SIMPLE_TRIGGERS = [
+    # Tecla K en el mapa de campana: abrir Panel de Campana V2 directamente
+    (0, [
+        (map_free),
+        (key_clicked, key_k),
+        (start_presentation, "prsnt_sof_campaign_hud"),
+    ]),
+    # Tecla J en el mapa de campana: abrir Hub de UI Táctica y Cortesana DLC
+    (0, [
+        (map_free),
+        (key_clicked, key_j),
+        (jump_to_menu, "mnu_sof_dlc_ui_hub"),
+    ]),
+]
